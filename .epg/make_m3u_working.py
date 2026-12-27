@@ -57,7 +57,7 @@ SKY_CHANNELS = {
     "485": 8667, "44": 1302, "12043": 1306, "57": 1160, "48": 651, "627": 168,
     "70": 829, "66": 1204, "12045": 48, "453": 130, "626": 2026, "47": 635,
     "551": 8680, "146": 605, "54": 4911, "55": 4912, "757": 3308, "759": 3309,
-    "194": 609, "40": 1301, "783": 1304, "402": 5303, "PULS24": 5304, "52": 654,
+    "194": 609, "40": 1301, "783": 1304, "402": 5303,     "PULS24": 5304, "52": 654,
     "771": 3019, "552": 518, "38": 1200, "41": 1205, "763": 1951, "12033": 1206,
     "39": 1300, "338": 2500, "770": 4913, "694": 1303, "767": 110, "613": 116,
     "614": 107, "610": 131, "603": 13, "12148": 112, "615": 23, "12147": 118,
@@ -66,6 +66,11 @@ SKY_CHANNELS = {
     "12125": 1207, "12035": 136, "633": 140, "590": 123, "46": 8332, "175": 1108,
     "37": 1110, "276": 1170, "659": 1130,
 }
+
+# tvg-ids, die in den EPG-Quellen (make_guide.py) abgedeckt werden:
+SKY_CHANNELS_KEYS = set(SKY_CHANNELS.keys())
+MAGENTA_CHANNELS_KEYS = {"18", "4005"}
+EPG_KNOWN_IDS = SKY_CHANNELS_KEYS | MAGENTA_CHANNELS_KEYS
 
 # Kanonische Sender -> alle Vavoo-Namen
 CANONICAL_MAP = {
@@ -629,12 +634,25 @@ def assign_tvg_id(
 ) -> str | None:
     name = display_name(channel["name"])
     norm = slug_name(name)
+    canon = find_canonical(channel["name"])
+
+    # 1. Bestehende ID aus der alten tv.m3u beibehalten
     for tvg_id, (ex_name, _logo) in existing.items():
         if slug_name(ex_name) == norm:
             return tvg_id
+
+    # 2. Für EPG-relevante Sender die richtige ID aus SKY_CHANNELS oder MAGENTA_CHANNELS verwenden
+    if canon in SKY_CHANNELS_KEYS:
+        return canon  # tvg-id ist der Schlüssel in SKY_CHANNELS
+    if canon in MAGENTA_CHANNELS_KEYS:
+        return canon
+
+    # 3. Vavoo ids.tvg als Fallback
     tvg = channel.get("ids", {}).get("tvg")
     if tvg:
         return tvg
+
+    # 4. Sinnvolle ID vergeben
     slug = re.sub(r"[^a-z0-9]+", "", name.lower())
     return slug or None
 
