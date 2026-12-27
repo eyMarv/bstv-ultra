@@ -167,6 +167,8 @@ CANONICAL_MAP = {
     "AUTO MOTOR SPORT": ["AUTO MOTOR SPORT", "AUTO MOTO SPORT"],
     "TERRA MATER WILD": ["TERRA MATER WILD"],
     "GEO TELEVISION": ["GEO TELEVISION", "GEO TV", "GEO HD", "GEO TELEVISION HD", "GEO TV HD"],
+    "DF1 TV": ["DF1 TV", "DF1TV"],
+    "BBC TOP GEAR GERMANY": ["BBC TOP GEAR GERMANY"],
 }
 
 
@@ -296,12 +298,28 @@ def is_sky_sport_1(name: str) -> bool:
     return upper == "SKY SPORT 1" or upper.startswith("SKY SPORT 1 ")
 
 
+# Favoriten-Sender: wichtige Sender oben, vor Mainstream
+FAVORITEN_PRIORITY = {
+    "ZDF": 1, "3SAT": 2, "PHOENIX": 3, "WDR": 4, "NTv": 5, "WELT": 6,
+    "DISCOVERY": 7, "EUROSPORT 1": 8, "DF1 TV": 9,
+    "BBC TOP GEAR GERMANY": 10,
+}
+
+FAVORITEN_NAMES = {
+    "ZDF", "3SAT", "PHOENIX", "WDR", "NTV", "WELT",
+    "DISCOVERY", "EUROSPORT 1", "DF1 TV", "BBC TOP GEAR GERMANY",
+}
+
+# Sender, die aus Öffentlich-rechtlich nach unten sollen (unwichtig)
+UNWICHTIG_OEFFENTLICH = ("ARD ALPHA", "BR", "HR", "TAGESSCHAU 24", "DW", "EURONEWS")
+
+
 # Mainstream-Sender: wichtige Sender, die als eigene Gruppe über den Spezialsendern stehen
 MAINSTREAM_PRIORITY = {
     "RTL": 1, "RTL 2": 2, "SAT 1": 3, "VOX": 4, "KABEL 1": 5, "DMAX": 6,
-    "PRO 7": 7, "SERVUS TV": 8, "DISCOVERY": 9, "ANIMAL PLANET": 10,
-    "HISTORY": 11, "AUTO MOTOR SPORT": 12, "TERRA MATER WILD": 13,
-    "GEO TELEVISION": 14,
+    "PRO 7": 7, "SERVUS TV": 8, "ANIMAL PLANET": 9, "HISTORY": 10,
+    "AUTO MOTOR SPORT": 11, "TERRA MATER WILD": 12,
+    "GEO TELEVISION": 13,
 }
 
 MAINSTREAM_NAMES = {
@@ -336,6 +354,31 @@ def is_mainstream(name: str, canonical: str | None) -> bool:
     return slug_name(upper) in {slug_name(s) for s in MAINSTREAM_NAMES}
 
 
+def is_favoriten(name: str, canonical: str | None) -> bool:
+    if canonical in FAVORITEN_NAMES:
+        return True
+    upper = name.upper()
+    for suf in (" HD", " HD+", " RAW", " BACKUP", " BACKUP 2", " BACKUP 3",
+                " FHD", " SD", " HEVC", " (LOCAL)", " (MATCH TIME)",
+                " [LIVE DURING EVENTS ONLY]", " [ONLY DURING EVENTS]",
+                " [SPIELTAG]", " (BACKUP)", " (BACKUP 2)", " (BACKUP 3)",
+                " (1)", " (2)", " (3)", " (4)", " (5)", " (6)", " (7)",
+                " (8)", " (9)", " (10)", " (ONLY DURING EVENTS)",
+                "(MATCH TIME)", "(SPIELTAG)", " []", " (DE)", " (AT)", " (CH)"):
+        if upper.endswith(suf):
+            upper = upper[: -len(suf)].strip()
+    for suf in (" HD", " HD+", " RAW", " BACKUP", " BACKUP 2", " BACKUP 3",
+                " FHD", " SD", " HEVC", " (LOCAL)", " (MATCH TIME)",
+                " [LIVE DURING EVENTS ONLY]", " [ONLY DURING EVENTS]",
+                " [SPIELTAG]", " (BACKUP)", " (BACKUP 2)", " (BACKUP 3)",
+                " (1)", " (2)", " (3)", " (4)", " (5)", " (6)", " (7)",
+                " (8)", " (9)", " (10)", " (ONLY DURING EVENTS)",
+                "(MATCH TIME)", "(SPIELTAG)", " []", " (DE)", " (AT)", " (CH)"):
+        if upper.endswith(suf):
+            upper = upper[: -len(suf)].strip()
+    return slug_name(upper) in {slug_name(s) for s in FAVORITEN_NAMES}
+
+
 def is_special(name: str) -> bool:
     upper = name.upper()
     return upper.startswith("SERIE 24/7") or upper.startswith("FILM 24/7")
@@ -343,6 +386,9 @@ def is_special(name: str) -> bool:
 
 def group_for(name: str, canonical: str | None, tvg_id: str | None) -> str:
     upper = name.upper()
+
+    if is_favoriten(name, canonical):
+        return "Favoriten"
 
     if is_mainstream(name, canonical):
         return "Mainstream"
@@ -356,6 +402,9 @@ def group_for(name: str, canonical: str | None, tvg_id: str | None) -> str:
                    "KIKA", "BR", "WDR", "NDR", "SWR", "HR", "MDR", "RBB", "DW",
                    "ONE", "TAGESSCHAU 24", "EURONEWS")
     if canonical in oeffentlich:
+        # Unwichtige Sender nach "Sonstige" schieben
+        if canonical in UNWICHTIG_OEFFENTLICH:
+            return "Sonstige"
         return "Öffentlich-rechtlich"
 
     privat = ("RTL", "RTL 2", "SAT 1", "PRO 7", "VOX", "KABEL 1", "DMAX",
@@ -591,6 +640,7 @@ def assign_tvg_id(
 
 
 CATEGORY_ORDER = [
+    "Favoriten",
     "Öffentlich-rechtlich",
     "Privat Deutschland",
     "Dokumentation",
@@ -604,6 +654,7 @@ CATEGORY_ORDER = [
     "Sport",
     "Österreich / Schweiz",
     "Shopping",
+    "Sonstige",
     "Deutschland",
     "Special",
     "Spam",
@@ -618,21 +669,31 @@ PRIVAT_PRIORITY = {
 }
 
 OEFFENTLICH_PRIORITY = {
-    "DAS ERSTE": 1, "ARD": 2, "ZDF": 3, "3SAT": 4, "ARD ALPHA": 5,
-    "BR": 6, "WDR": 7, "NDR": 8, "SWR": 9, "HR": 10, "MDR": 11, "RBB": 12,
-    "PHOENIX": 13, "KIKA": 14, "ARTE": 15, "ONE": 16, "TAGESSCHAU 24": 17,
-    "DW": 18, "EURONEWS": 19,
+    "DAS ERSTE": 1, "ZDF": 2, "3SAT": 3, "ARTE": 4, "ONE": 5,
+    "PHOENIX": 6, "WDR": 7, "NDR": 8, "SWR": 9, "MDR": 10, "RBB": 11,
+    "KIKA": 12,
+    # Unwichtige Sender mit hoher Nummer (stehen unten in Öffentlich-rechtlich)
+    "ARD ALPHA": 20, "BR": 21, "HR": 22, "TAGESSCHAU 24": 23, "DW": 24, "EURONEWS": 25,
+}
+
+# Sender, die in "Sonstige" (nach unten) geschoben werden
+SONSTIGE_PRIORITY = {
+    "ARD ALPHA": 1, "BR": 2, "HR": 3, "TAGESSCHAU 24": 4, "DW": 5, "EURONEWS": 6,
 }
 
 
 def sort_key_for(name: str, canonical: str | None, tvg_id: str | None) -> tuple:
     if canonical:
+        if canonical in FAVORITEN_PRIORITY:
+            return (0, FAVORITEN_PRIORITY[canonical], name)
         if canonical in OEFFENTLICH_PRIORITY:
             return (0, OEFFENTLICH_PRIORITY[canonical], name)
         if canonical in PRIVAT_PRIORITY:
             return (0, PRIVAT_PRIORITY[canonical], name)
         if canonical in MAINSTREAM_PRIORITY:
             return (0, MAINSTREAM_PRIORITY[canonical], name)
+        if canonical in SONSTIGE_PRIORITY:
+            return (0, SONSTIGE_PRIORITY[canonical], name)
     if tvg_id and tvg_id in SKY_CHANNELS:
         return (0, 100 + SKY_CHANNELS[tvg_id], name)
     return (1, 0, name)
