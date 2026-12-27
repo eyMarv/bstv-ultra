@@ -96,7 +96,7 @@ CANONICAL_MAP = {
     "RTL 2": ["RTL 2", "RTL ZWEI", "RTLII"],
     "SAT 1": ["SAT 1", "SAT.1"],
     "PRO 7": ["PRO 7", "PROSIEBEN"],
-    "VOX": ["VOX"],
+    "VOX": ["VOX", "VOX UP", "VOXUP"],
     "KABEL 1": ["KABEL 1", "KABEL EINS"],
     "DMAX": ["DMAX"],
     "NITRO": ["NITRO", "RTL NITRO"],
@@ -113,7 +113,7 @@ CANONICAL_MAP = {
     "VOX UP": ["VOX UP", "VOXUP"],
     "KABEL 1 CLASSICS": ["KABEL 1 CLASSICS", "KABEL EINS CLASSICS"],
     "KABEL 1 DOKU": ["KABEL 1 DOKU", "KABEL EINS DOKU"],
-    "DISCOVERY": ["DISCOVERY", "DISCOVERY CHANNEL"],
+    "DISCOVERY CHANNEL": ["DISCOVERY CHANNEL", "DISCOVERY"],
     "HISTORY": ["HISTORY", "HISTORY CHANNEL", "THE HISTORY CHANNEL"],
     "NAT GEO": ["NAT GEO", "NATIONAL GEOGRAPHIC", "NATGEO"],
     "NAT GEO WILD": ["NAT GEO WILD", "NATIONAL GEOGRAPHIC WILD"],
@@ -184,17 +184,24 @@ def slug_name(name: str) -> str:
 
 
 def find_canonical(name: str) -> str | None:
+    """Finde den kanonischen Namen für einen Vavoo-Sendernamen."""
     upper = name.upper().strip()
     clean = upper
-    for suf in (" HD", " HD+", " RAW", " BACKUP", " BACKUP 2", " BACKUP 3",
-                " FHD", " SD", " HEVC", " (LOCAL)", " (MATCH TIME)",
-                " [LIVE DURING EVENTS ONLY]", " [ONLY DURING EVENTS]",
-                " [SPIELTAG]", " (BACKUP)", " (BACKUP 2)", " (BACKUP 3)",
-                " (1)", " (2)", " (3)", " (4)", " (5)", " (6)", " (7)",
-                " (8)", " (9)", " (10)", " (ONLY DURING EVENTS)",
-                "(MATCH TIME)", "(SPIELTAG)", " []", " (DE)", " (AT)", " (CH)"):
-        if clean.endswith(suf):
-            clean = clean[: -len(suf)].strip()
+    changed = True
+    while changed:
+        changed = False
+        for suf in (" HD", " HD+", " RAW", " BACKUP", " BACKUP 2", " BACKUP 3",
+                    " FHD", " SD", " HEVC", " (LOCAL)", " (MATCH TIME)",
+                    " [LIVE DURING EVENTS ONLY]", " [ONLY DURING EVENTS]",
+                    " [SPIELTAG]", " (BACKUP)", " (BACKUP 2)", " (BACKUP 3)",
+                    " (1)", " (2)", " (3)", " (4)", " (5)", " (6)", " (7)",
+                    " (8)", " (9)", " (10)", " (ONLY DURING EVENTS)",
+                    "(MATCH TIME)", "(SPIELTAG)", " []", " (DE)", " (AT)", " (CH)"):
+            if clean.endswith(suf):
+                clean = clean[: -len(suf)].strip()
+                changed = True
+                break
+    clean = re.sub(r"\s+(DE|AT|CH)$", "", clean).strip()
     for canonical, variants in CANONICAL_MAP.items():
         for v in variants:
             if clean == v.upper():
@@ -419,7 +426,7 @@ def group_for(name: str, canonical: str | None, tvg_id: str | None) -> str:
     if canonical in privat:
         return "Privat Deutschland"
 
-    dokumentation = ("DISCOVERY", "HISTORY", "NAT GEO", "NAT GEO WILD",
+    dokumentation = ("DISCOVERY CHANNEL", "HISTORY", "NAT GEO", "NAT GEO WILD",
                      "SPIEGEL GESCHICHTE", "ANIMAL PLANET", "MOTORVISION",
                      "WELT DER WUNDER")
     if canonical in dokumentation:
@@ -721,15 +728,19 @@ def build_m3u(channels: list[dict], existing: dict[str, tuple[str, str]]) -> str
     categorized: dict[str, list[tuple]] = {cat: [] for cat in CATEGORY_ORDER}
 
     for ch in channels:
-        name = display_name(ch["name"])
-        tvg_id = assign_tvg_id(ch, existing)
         canon = find_canonical(ch["name"])
-        group = group_for(name, canon, tvg_id)
+        # Anzeigename: kanonischer Name bevorzugen, sonst Vavoo-Namen normalisiert
+        if canon:
+            display = canon
+        else:
+            display = display_name(ch["name"])
+        tvg_id = assign_tvg_id(ch, existing)
+        group = group_for(display, canon, tvg_id)
 
         if group not in categorized:
             categorized[group] = []
 
-        categorized[group].append((sort_key_for(name, canon, tvg_id), ch, tvg_id))
+        categorized[group].append((sort_key_for(display, canon, tvg_id), ch, tvg_id))
 
     for cat in categorized:
         categorized[cat].sort(key=lambda x: x[0])
@@ -737,16 +748,21 @@ def build_m3u(channels: list[dict], existing: dict[str, tuple[str, str]]) -> str
     lines = ["#EXTM3U"]
     for cat in CATEGORY_ORDER:
         for _, ch, tvg_id in categorized[cat]:
-            name = display_name(ch["name"])
-            logo = logo_url_for(name, tvg_id)
+            canon = find_canonical(ch["name"])
+            if canon:
+                display = canon
+            else:
+                display = display_name(ch["name"])
+            logo = logo_url_for(display, tvg_id)
 
-            stream_name = quote(display_name(ch["name"]), safe="")
+            # Stream-URL nutzt den ursprünglichen Vavoo-Namen
+            stream_name = quote(ch["name"], safe="")
             stream_url = f"plugin://plugin.video.vavooto/?name={stream_name}&type=vavoo"
 
             tvg_id_attr = f'tvg-id="{tvg_id}"' if tvg_id else 'tvg-id=""'
             logo_attr = f'tvg-logo="{logo}"' if logo else 'tvg-logo=""'
             lines.append(
-                f'#EXTINF:-1 {tvg_id_attr} group-title="{cat}" {logo_attr},{name}'
+                f'#EXTINF:-1 {tvg_id_attr} group-title="{group}" {logo_attr},{display}'
             )
             lines.append(stream_url)
 
