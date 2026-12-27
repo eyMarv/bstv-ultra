@@ -1,215 +1,2053 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="471" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/13thstreet.png",13TH Street
-plugin://plugin.video.vavooto/?name=13TH+STREET
-#EXTINF:-1 tvg-id="56" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/3sat.png",3 Sat
-plugin://plugin.video.vavooto/?name=3+SAT
-#EXTINF:-1 tvg-id="1183" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/animalplanet.png",Animal Planet
-plugin://plugin.video.vavooto/?name=ANIMAL+PLANET
-#EXTINF:-1 tvg-id="537" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/anixe.png",Anixe
-plugin://plugin.video.vavooto/?name=ANIXE
-#EXTINF:-1 tvg-id="71" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/ard.png",ARD
-plugin://plugin.video.vavooto/?name=ARD
-#EXTINF:-1 tvg-id="104" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/ardalpha.png",ARD ALPHA
-plugin://plugin.video.vavooto/?name=ARD+ALPHA
-#EXTINF:-1 tvg-id="58" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/arte.png",Arte
-plugin://plugin.video.vavooto/?name=ARTE
-#EXTINF:-1 tvg-id="115" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/atv.png",ATV
-plugin://plugin.video.joyn/?mode=play_video&video_id=atv&stream_type=LIVE
-#EXTINF:-1 tvg-id="761" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/atv2.png",ATV2
-plugin://plugin.video.joyn/?mode=play_video&video_id=atv2&stream_type=LIVE
-#EXTINF:-1 tvg-id="656" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/automotorsport.png",Auto Motor Sport
-plugin://plugin.video.vavooto/?name=AUTO+MOTOR+SPORT
-#EXTINF:-1 tvg-id="468" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/axnblack.png",AXN BLACK
-plugin://plugin.video.vavooto/?name=AXN+BLACK
-#EXTINF:-1 tvg-id="778" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/axnwhite.png",AXN WHITE
-plugin://plugin.video.vavooto/?name=AXN+WHITE
-#EXTINF:-1 tvg-id="51" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/br.png",BR
-plugin://plugin.video.vavooto/?name=BR
-#EXTINF:-1 tvg-id="531" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/cartoonnetwork.png",Cartoon Network
-plugin://plugin.video.vavooto/?name=CARTOON+NETWORK
-#EXTINF:-1 tvg-id="148" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/cartoonito.png",Cartoonito
-plugin://plugin.video.vavooto/?name=CARTOONITO
-#EXTINF:-1 tvg-id="532" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/comedycentral.png",Comedy Central
-plugin://plugin.video.joyn/?mode=play_video&video_id=comedy-central-de&stream_type=LIVE
-#EXTINF:-1 tvg-id="4004" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/crime+investigation.png",CRIME + INVESTIGATION
-plugin://plugin.video.vavooto/?name=CRIME+%2b+INVESTIGATION
-#EXTINF:-1 tvg-id="756" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/curiositychannel.png",Curiosity Channel
-plugin://plugin.video.vavooto/?name=CURIOSITY+CHANNEL
-#EXTINF:-1 tvg-id="511" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/deluxemusic.png",DELUXE MUSIC
-plugin://plugin.video.vavooto/?name=DELUXE+MUSIC
-#EXTINF:-1 tvg-id="138" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/discovery.png",Discovery
-plugin://plugin.video.vavooto/?name=DISCOVERY
-#EXTINF:-1 tvg-id="12188" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/dazn1.png",DAZN 1
-plugin://plugin.video.vavooto/?name=DAZN+1
-#EXTINF:-1 tvg-id="12189" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/dazn2.png",DAZN 2
-plugin://plugin.video.vavooto/?name=DAZN+2
-#EXTINF:-1 tvg-id="507" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/dmax.png",DMAX
-plugin://plugin.video.joyn/?mode=play_video&video_id=dmax-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="389" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/eurosport1.png",Eurosport 1
-plugin://plugin.video.joyn/?mode=play_video&video_id=eurosport1-de&stream_type=LIVE
-#EXTINF:-1 tvg-id="18" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/eurosport2.png",Eurosport 2
-plugin://plugin.video.vavooto/?name=EUROSPORT+2
-#EXTINF:-1 tvg-id="568" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/fix&foxi.png",Fix und Foxi
-plugin://plugin.video.vavooto/?name=FIX+%26+FOXI
-#EXTINF:-1 tvg-id="4002" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/geotv.png",Geo
-plugin://plugin.video.vavooto/?name=GEO+TV
-#EXTINF:-1 tvg-id="154" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/heimatkanal.png",Heimatkanal
-plugin://plugin.video.vavooto/?name=HEIMATKANAL
-#EXTINF:-1 tvg-id="452" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/history.png",History
-plugin://plugin.video.vavooto/?name=HISTORY
-#EXTINF:-1 tvg-id="49" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/hr.png",HR
-plugin://plugin.video.vavooto/?name=HR
-#EXTINF:-1 tvg-id="218" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/jukebox.png",Jukebox
-plugin://plugin.video.vavooto/?name=JUKEBOX
-#EXTINF:-1 tvg-id="485" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/nickjunior.png",Junior
-plugin://plugin.video.vavooto/?name=NICK+JUNIOR
-#EXTINF:-1 tvg-id="44" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/kabel1.png",Kabel 1
-plugin://plugin.video.joyn/?mode=play_video&video_id=kabeleins-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="492" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/kabel1classics.png",Kabel 1 Classics
-plugin://plugin.video.vavooto/?name=KABEL+1+CLASSICS
-#EXTINF:-1 tvg-id="12043" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/kabel1doku.png",Kabel 1 Doku
-plugin://plugin.video.joyn/?mode=play_video&video_id=kabeleinsdoku-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="57" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/kika.png",KiKA
-plugin://plugin.video.vavooto/?name=KiKA
-#EXTINF:-1 tvg-id="450" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/kinowelt.png",Kinowelt
-plugin://plugin.video.vavooto/?name=KINOWELT
-#EXTINF:-1 tvg-id="48" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/mdr.png",MDR
-plugin://plugin.video.vavooto/?name=MDR
-#EXTINF:-1 tvg-id="627" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/motorvision.png",Motorvision
-plugin://plugin.video.joyn/?mode=play_video&video_id=motorvision-de-hd&stream_type=LIVE
-#EXTINF:-1 tvg-id="70" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/mtv.png",MTV
-plugin://plugin.video.joyn/?mode=play_video&video_id=mtv-de&stream_type=LIVE
-#EXTINF:-1 tvg-id="66" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/ntv.png",N-TV
-plugin://plugin.video.vavooto/?name=NTV
-#EXTINF:-1 tvg-id="12045" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/n24doku.png",N24 Doku
-plugin://plugin.video.joyn/?mode=play_video&video_id=n24-de&stream_type=LIVE
-#EXTINF:-1 tvg-id="453" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/nationalgeographic.png",Nat Geo
-plugin://plugin.video.vavooto/?name=NATIONAL+GEOGRAPHIC
-#EXTINF:-1 tvg-id="626" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/natgeowild.png",Nat Geo Wild
-plugin://plugin.video.vavooto/?name=NAT+GEO+WILD
-#EXTINF:-1 tvg-id="47" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/ndr.png",NDR
-plugin://plugin.video.vavooto/?name=NDR
-#EXTINF:-1 tvg-id="551" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/nickelodeon.png",Nickelodeon
-plugin://plugin.video.joyn/?mode=play_video&video_id=nickelodeon-de-hd&stream_type=LIVE
-#EXTINF:-1 tvg-id="146" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/one.png",ONE
-plugin://plugin.video.vavooto/?name=ONE
-#EXTINF:-1 tvg-id="54" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/orf1.png",ORF 1
-plugin://plugin.video.joyn/?mode=play_video&video_id=orf1-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="55" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/orf2.png",ORF 2
-plugin://plugin.video.joyn/?mode=play_video&video_id=orf2-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="757" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/orf3.png",ORF 3
-plugin://plugin.video.joyn/?mode=play_video&video_id=orf3-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="759" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/orfsportplus.png",ORF Sport
-plugin://plugin.video.joyn/?mode=play_video&video_id=orf-sport-plus-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="194" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/phoenix.png",PHOENIX
-plugin://plugin.video.vavooto/?name=PHOENIX
-#EXTINF:-1 tvg-id="40" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/pro7.png",ProSieben
-plugin://plugin.video.joyn/?mode=play_video&video_id=prosieben-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="765" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/pro7fun.png",ProSieben Fun
-plugin://plugin.video.vavooto/?name=PRO+7+FUN
-#EXTINF:-1 tvg-id="783" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/pro7maxx.png",ProSieben MAXX
-plugin://plugin.video.joyn/?mode=play_video&video_id=prosiebenmaxx-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="402" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/puls4.png",PULS 4
-plugin://plugin.video.joyn/?mode=play_video&video_id=puls4-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="PULS24" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/puls24.png",PULS 24
-plugin://plugin.video.joyn/?mode=play_video&video_id=puls24-at-hd&stream_type=LIVE
-#EXTINF:-1 tvg-id="52" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/rbb.png",RBB
-plugin://plugin.video.vavooto/?name=RBB
-#EXTINF:-1 tvg-id="771" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/ric.png",RiC
-plugin://plugin.video.joyn/?mode=play_video&video_id=ric&stream_type=LIVE
-#EXTINF:-1 tvg-id="552" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/romancetv.png",Romance
-plugin://plugin.video.vavooto/?name=ROMANCE+TV
-#EXTINF:-1 tvg-id="38" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/rtl.png",RTL
-plugin://plugin.video.vavooto/?name=RTL
-#EXTINF:-1 tvg-id="41" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/rtl2.png",RTL 2
-plugin://plugin.video.vavooto/?name=RTL+2
-#EXTINF:-1 tvg-id="527" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/rtlcrime.png",RTL Crime
-plugin://plugin.video.vavooto/?name=RTL+CRIME
-#EXTINF:-1 tvg-id="528" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/rtlliving.png",RTL Living
-plugin://plugin.video.vavooto/?name=RTL+LIVING
-#EXTINF:-1 tvg-id="763" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/nitro.png",RTL Nitro
-plugin://plugin.video.vavooto/?name=NITRO
-#EXTINF:-1 tvg-id="529" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/rtlpassion.png",RTL Passion
-plugin://plugin.video.vavooto/?name=RTL+PASSION
-#EXTINF:-1 tvg-id="12033" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/rtlup.png",RTL up
-plugin://plugin.video.vavooto/?name=RTL+UP
-#EXTINF:-1 tvg-id="39" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/sat1.png",Sat 1
-plugin://plugin.video.joyn/?mode=play_video&video_id=sat1-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="766" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/sat1emotions.png",Sat 1 Emotions
-plugin://plugin.video.vavooto/?name=SAT+1+EMOTIONS
-#EXTINF:-1 tvg-id="338" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/sat1gold.png",Sat 1 Gold
-plugin://plugin.video.joyn/?mode=play_video&video_id=sat1gold-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="770" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/servustv.png",Servus TV
-https://stvlvstrm.redbullmediahouse.com/hls/live/2031011/lingeoSTVATwebPri/master.m3u8
-#EXTINF:-1 tvg-id="451" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/silverline.png",Silverline
-plugin://plugin.video.vavooto/?name=SILVERLINE
-#EXTINF:-1 tvg-id="694" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/sixx.png",Sixx
-plugin://plugin.video.joyn/?mode=play_video&video_id=sixx-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="767" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/skyatlantic.png",Sky Atlantic
-plugin://plugin.video.vavooto/?name=SKY+ATLANTIC
-#EXTINF:-1 tvg-id="613" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/skycinemaaction.png",Sky Cinema Action
-plugin://plugin.video.vavooto/?name=SKY+CINEMA+ACTION
-#EXTINF:-1 tvg-id="614" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/skycinemaclassics.png",Sky Cinema Classics
-plugin://plugin.video.vavooto/?name=SKY+CINEMA+CLASSICS
-#EXTINF:-1 tvg-id="12042" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/skycinemafamily.png",Sky Cinema Family
-plugin://plugin.video.vavooto/?name=SKY+CINEMA+FAMILY
-#EXTINF:-1 tvg-id="12195" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/skycinemahighlights.png",Sky Cinema Highlights
-plugin://plugin.video.vavooto/?name=SKY+CINEMA+HIGHLIGHTS
-#EXTINF:-1 tvg-id="610" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/skycinemapremieren.png",Sky Cinema Premieren
-plugin://plugin.video.vavooto/?name=SKY+CINEMA+PREMIEREN
-#EXTINF:-1 tvg-id="603" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/skycrime.png",Sky Crime
-plugin://plugin.video.vavooto/?name=SKY+CRIME
-#EXTINF:-1 tvg-id="12148" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/skydocumentaries.png",Sky Documentaries
-plugin://plugin.video.vavooto/?name=SKY+DOCUMENTARIES
-#EXTINF:-1 tvg-id="615" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/skykrimi.png",Sky Krimi
-plugin://plugin.video.vavooto/?name=SKY+KRIMI
-#EXTINF:-1 tvg-id="12147" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/skynature.png",Sky Nature
-plugin://plugin.video.vavooto/?name=SKY+NATURE
-#EXTINF:-1 tvg-id="12046" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/sky1.png",Sky ONE
-plugin://plugin.video.vavooto/?name=SKY+ONE
-#EXTINF:-1 tvg-id="12184" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/skyshowcase.png",Sky Showcase
-plugin://plugin.video.vavooto/?name=SKY+SHOWCASE
-#EXTINF:-1 tvg-id="625" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/spiegelgeschichte.png",Spiegel Geschichte
-plugin://plugin.video.vavooto/?name=SPIEGEL+GESCHICHTE
-#EXTINF:-1 tvg-id="64" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/sport1.png",Sport 1
-plugin://plugin.video.joyn/?mode=play_video&video_id=sport1-de&stream_type=LIVE
-#EXTINF:-1 tvg-id="564" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/sportdigital.png",Sport digital
-plugin://plugin.video.vavooto/?name=SPORT+DIGITAL
-#EXTINF:-1 tvg-id="43" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/superrtl.png",Super RTL
-plugin://plugin.video.vavooto/?name=SUPER+RTL
-#EXTINF:-1 tvg-id="50" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/swr.png",SWR
-plugin://plugin.video.vavooto/?name=SWR
-#EXTINF:-1 tvg-id="472" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/syfy.png",Syfy
-plugin://plugin.video.vavooto/?name=SYFY
-#EXTINF:-1 tvg-id="100" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/tagesschau24.png",Tagesschau 24
-plugin://plugin.video.vavooto/?name=TAGESSCHAU+24
-#EXTINF:-1 tvg-id="277" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/tele5.png",Tele 5
-plugin://plugin.video.joyn/?mode=play_video&video_id=tele5-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="4003" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/tlc.png",TLC
-plugin://plugin.video.joyn/?mode=play_video&video_id=tlc-at&stream_type=LIVE
-#EXTINF:-1 tvg-id="601" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/toggoplus.png",Toggo
-plugin://plugin.video.vavooto/?name=TOGGO+PLUS
-#EXTINF:-1 tvg-id="782" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/universaltv.png",Universal Channel
-plugin://plugin.video.vavooto/?name=UNIVERSAL+TV
-#EXTINF:-1 tvg-id="42" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/vox.png",VOX
-plugin://plugin.video.vavooto/?name=VOX
-#EXTINF:-1 tvg-id="12125" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/voxup.png",Vox UP
-plugin://plugin.video.vavooto/?name=VOX+UP
-#EXTINF:-1 tvg-id="12035" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/warnertvcomedy.png",WarnerTV Comedy
-plugin://plugin.video.vavooto/?name=WARNER+TV+COMEDY
-#EXTINF:-1 tvg-id="633" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/warnertvfilm.png",WarnerTV Film
-plugin://plugin.video.vavooto/?name=WARNER+TV+FILM
-#EXTINF:-1 tvg-id="590" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/warnertvserie.png",WarnerTV Serie
-plugin://plugin.video.vavooto/?name=WARNER+TV+SERIE
-#EXTINF:-1 tvg-id="46" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/wdr.png",WDR
-plugin://plugin.video.vavooto/?name=WDR
-#EXTINF:-1 tvg-id="175" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/welt.png",WELT
-plugin://plugin.video.joyn/?mode=play_video&video_id=welt-de&stream_type=LIVE
-#EXTINF:-1 tvg-id="4005" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/weltderwunder.png",WELT DER WUNDER
-plugin://plugin.video.vavooto/?name=WELT+DER+WUNDER
-#EXTINF:-1 tvg-id="37" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/zdf.png",ZDF
-plugin://plugin.video.vavooto/?name=ZDF
-#EXTINF:-1 tvg-id="276" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/zdfinfo.png",ZDF info
-plugin://plugin.video.vavooto/?name=ZDF+INFO
-#EXTINF:-1 tvg-id="659" group-title="Standard" tvg-logo="https://michaz1988.github.io/logos/zdfneo.png",ZDF neo
-plugin://plugin.video.vavooto/?name=ZDF+NEO
+#EXTINF:-1 tvg-id="4003" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/tlc.png",TLC
+plugin://plugin.video.vavooto/?name=TLC+(1)
+#EXTINF:-1 tvg-id="12189" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/dazn2.png",DAZN 2
+plugin://plugin.video.vavooto/?name=DAZN+2+(7)
+#EXTINF:-1 tvg-id="12188" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/dazn1.png",DAZN 1
+plugin://plugin.video.vavooto/?name=DAZN+1+(7)
+#EXTINF:-1 tvg-id="104" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/ardalpha.png",ARD ALPHA
+plugin://plugin.video.vavooto/?name=ARD+ALPHA+(1)
+#EXTINF:-1 tvg-id="4004" group-title="Filme & Serien" tvg-logo="",CRIME + INVESTIGATION
+plugin://plugin.video.vavooto/?name=CRIME+++INVESTIGATION+HD++(1)
+#EXTINF:-1 tvg-id="146" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/one.png",ONE
+plugin://plugin.video.vavooto/?name=ONE+(1)
+#EXTINF:-1 tvg-id="194" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/phoenix.png",PHOENIX
+plugin://plugin.video.vavooto/?name=PHOENIX+(1)
+#EXTINF:-1 tvg-id="51" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/br.png",BR
+plugin://plugin.video.vavooto/?name=BR+(1)
+#EXTINF:-1 tvg-id="47" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/ndr.png",NDR
+plugin://plugin.video.vavooto/?name=NDR+(7)
+#EXTINF:-1 tvg-id="50" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/swr.png",SWR
+plugin://plugin.video.vavooto/?name=SWR+(7)
+#EXTINF:-1 tvg-id="49" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/hr.png",HR
+plugin://plugin.video.vavooto/?name=HR+(1)
+#EXTINF:-1 tvg-id="48" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/mdr.png",MDR
+plugin://plugin.video.vavooto/?name=MDR+(1)
+#EXTINF:-1 tvg-id="52" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/rbb.png",RBB
+plugin://plugin.video.vavooto/?name=RBB+(7)
+#EXTINF:-1 tvg-id="70" group-title="Musik" tvg-logo="https://eymarv.github.io/logos/mtv.png",MTV
+plugin://plugin.video.vavooto/?name=MTV+(1)
+#EXTINF:-1 tvg-id="175" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/welt.png",WELT
+plugin://plugin.video.vavooto/?name=WELT+(1)
+#EXTINF:-1 tvg-id="37" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/zdf.png",ZDF
+plugin://plugin.video.vavooto/?name=ZDF+(6)
+#EXTINF:-1 tvg-id="38" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/rtl.png",RTL
+plugin://plugin.video.vavooto/?name=RTL+(6)
+#EXTINF:-1 tvg-id="42" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/vox.png",VOX
+plugin://plugin.video.vavooto/?name=VOX+(1)
+#EXTINF:-1 tvg-id="66" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/ntv.png",N-TV
+plugin://plugin.video.vavooto/?name=N-TV+(6)
+#EXTINF:-1 tvg-id="41" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/rtl2.png",RTL 2
+plugin://plugin.video.vavooto/?name=RTL+2+HD+(1)
+#EXTINF:-1 tvg-id="468" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/axnblack.png",AXN BLACK
+plugin://plugin.video.vavooto/?name=AXN+BLACK+(6)
+#EXTINF:-1 tvg-id="778" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/axnwhite.png",AXN WHITE
+plugin://plugin.video.vavooto/?name=AXN+WHITE+(6)
+#EXTINF:-1 tvg-id="115" group-title="Österreich" tvg-logo="https://eymarv.github.io/logos/atv.png",ATV
+plugin://plugin.video.vavooto/?name=ATV+HEVC+(1)
+#EXTINF:-1 tvg-id="757" group-title="Österreich" tvg-logo="https://eymarv.github.io/logos/orf3.png",ORF 3
+plugin://plugin.video.vavooto/?name=ORF+3+(6)
+#EXTINF:-1 tvg-id="54" group-title="Österreich" tvg-logo="https://eymarv.github.io/logos/orf1.png",ORF 1
+plugin://plugin.video.vavooto/?name=ORF+1+(6)
+#EXTINF:-1 tvg-id="55" group-title="Österreich" tvg-logo="https://eymarv.github.io/logos/orf2.png",ORF 2
+plugin://plugin.video.vavooto/?name=ORF+2+(6)
+#EXTINF:-1 tvg-id="PULS24" group-title="Österreich" tvg-logo="https://eymarv.github.io/logos/puls24.png",PULS 24
+plugin://plugin.video.vavooto/?name=PULS+24+(1)
+#EXTINF:-1 tvg-id="507" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/dmax.png",DMAX
+plugin://plugin.video.vavooto/?name=DMAX+(1)
+#EXTINF:-1 tvg-id="511" group-title="Musik" tvg-logo="https://eymarv.github.io/logos/deluxemusic.png",DELUXE MUSIC
+plugin://plugin.video.vavooto/?name=DELUXE+MUSIC+(1)
+#EXTINF:-1 tvg-id="46" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/wdr.png",WDR
+plugin://plugin.video.vavooto/?name=WDR+(6)
+#EXTINF:-1 tvg-id="Sky1.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/sky1.png",SKY 1
+plugin://plugin.video.vavooto/?name=SKY+1+(7)
+#EXTINF:-1 tvg-id="Sky24.de" group-title="Sky" tvg-logo="",SKY 24
+plugin://plugin.video.vavooto/?name=SKY+24+(1)
+#EXTINF:-1 tvg-id="SkyCinemaAction.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycinemaaction.png",SKY ACTION
+plugin://plugin.video.vavooto/?name=SKY+ACTION+(1)
+#EXTINF:-1 tvg-id="SkyArts.de" group-title="Sky" tvg-logo="",SKY ARTS
+plugin://plugin.video.vavooto/?name=SKY+ARTS+(6)
+#EXTINF:-1 tvg-id="SkyAtlantic.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skyatlantic.png",SKY ATLANTIC
+plugin://plugin.video.vavooto/?name=SKY+ATLANTIC+(7)
+#EXTINF:-1 tvg-id="SkyBestOf.de" group-title="Sky" tvg-logo="",SKY BEST OF
+plugin://plugin.video.vavooto/?name=SKY+BEST+OF+(1)
+#EXTINF:-1 tvg-id="SkySportBundesliga.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+(6)
+#EXTINF:-1 tvg-id="SkySportBundesliga1.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA 1
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+1+(1)
+#EXTINF:-1 tvg-id="SkyBundesliga10.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA 10
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+10+(MATCH+TIME)+(7)
+#EXTINF:-1 tvg-id="SkySportBundesliga2.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA 2
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+2+(1)
+#EXTINF:-1 tvg-id="SkySportBundesliga3.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA 3
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+3+(1)
+#EXTINF:-1 tvg-id="SkySportBundesliga4.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA 4
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+4+(1)
+#EXTINF:-1 tvg-id="SkySportBundesliga5.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA 5
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+5+(1)
+#EXTINF:-1 tvg-id="SkySportBundesliga6.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA 6
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+6+(1)
+#EXTINF:-1 tvg-id="SkyBundesliga7.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA 7
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+7+(7)
+#EXTINF:-1 tvg-id="skysportbundesligauhd.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA 8
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+8+(MATCH+TIME)+(7)
+#EXTINF:-1 tvg-id="SkyBundesliga9Spieltag.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA 9
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+9+[SPIELTAG]+(6)
+#EXTINF:-1 tvg-id="SkySportBundesliga.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA UHD
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+UHD+(1)
+#EXTINF:-1 tvg-id="SkyBundesligaHdr.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA UHD HDR
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA+UHD+HDR+(1)
+#EXTINF:-1 tvg-id="SkySportBundesliga1.de" group-title="Sky" tvg-logo="",SKY BUNDESLIGA1
+plugin://plugin.video.vavooto/?name=SKY+BUNDESLIGA1+(1)
+#EXTINF:-1 tvg-id="SkyCinemaPremieren.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycinemapremieren.png",SKY CINEMA
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+(6)
+#EXTINF:-1 tvg-id="SkyCinema1.de" group-title="Sky" tvg-logo="",SKY CINEMA 1
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+1+(7)
+#EXTINF:-1 tvg-id="SkyCinema1.de" group-title="Sky" tvg-logo="",SKY CINEMA 1+
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+1++(7)
+#EXTINF:-1 tvg-id="SkyCinema24.de" group-title="Sky" tvg-logo="",SKY CINEMA 24
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+24+(6)
+#EXTINF:-1 tvg-id="SkyCinemaAction.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycinemaaction.png",SKY CINEMA ACTION
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+ACTION+(6)
+#EXTINF:-1 tvg-id="SkyCinemaBestOf.de" group-title="Sky" tvg-logo="",SKY CINEMA BEST OF
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+BEST+OF+(6)
+#EXTINF:-1 tvg-id="SkyCinemaBlockbuster.de" group-title="Sky" tvg-logo="",SKY CINEMA BLOCKBUSTER
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+BLOCKBUSTER+(6)
+#EXTINF:-1 tvg-id="SkyCinemaClassics.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycinemaclassics.png",SKY CINEMA CLASSICS
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+CLASSICS+(1)
+#EXTINF:-1 tvg-id="SkyCinemaCrime.de" group-title="Sky" tvg-logo="",SKY CINEMA CRIME
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+CRIME+(7)
+#EXTINF:-1 tvg-id="SkyCinemaDocumentaries.de" group-title="Sky" tvg-logo="",SKY CINEMA DOCUMENTARIES
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+DOCUMENTARIES+(7)
+#EXTINF:-1 tvg-id="SkyCinemaEmotion.de" group-title="Sky" tvg-logo="",SKY CINEMA EMOTION
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+EMOTION+(6)
+#EXTINF:-1 tvg-id="SkyCinemaFamily.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycinemafamily.png",SKY CINEMA FAMILY
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+FAMILY+(1)
+#EXTINF:-1 tvg-id="SkyCinemaFun.de" group-title="Sky" tvg-logo="",SKY CINEMA FUN
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+FUN+(1)
+#EXTINF:-1 tvg-id="SkyCinemaHighlights.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycinemahighlights.png",SKY CINEMA HIGHLIGHTS
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+HIGHLIGHTS+(6)
+#EXTINF:-1 tvg-id="SkyCinemaBestOf.de" group-title="Sky" tvg-logo="",SKY CINEMA HITS
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+HITS+(6)
+#EXTINF:-1 tvg-id="SkyCinemaKrimi.de" group-title="Sky" tvg-logo="",SKY CINEMA KRIMI
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+KRIMI+(6)
+#EXTINF:-1 tvg-id="SkyCinemaClassics.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycinemaclassics.png",SKY CINEMA NOSTALGIE
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+NOSTALGIE+(7)
+#EXTINF:-1 tvg-id="SkyCinemaPremieren.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycinemapremieren.png",SKY CINEMA PREMIEREN
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+PREMIEREN+(6)
+#EXTINF:-1 tvg-id="skycinemapremieren.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycinemapremieren.png",SKY CINEMA PREMIEREN +24
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+PREMIEREN++24+(6)
+#EXTINF:-1 tvg-id="SkyCinemaPremieren24.de" group-title="Sky" tvg-logo="",SKY CINEMA PREMIEREN 24
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+PREMIEREN+24+(7)
+#EXTINF:-1 tvg-id="SkyCinemaSpecial.de" group-title="Sky" tvg-logo="",SKY CINEMA SPECIAL
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+SPECIAL+(6)
+#EXTINF:-1 tvg-id="SkyCinemaThriller.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycinemathriller.png",SKY CINEMA THRILLER
+plugin://plugin.video.vavooto/?name=SKY+CINEMA+THRILLER+(6)
+#EXTINF:-1 tvg-id="SkyClassics.de" group-title="Sky" tvg-logo="",SKY CLASSICS
+plugin://plugin.video.vavooto/?name=SKY+CLASSICS+(1)
+#EXTINF:-1 tvg-id="SkyCinemaFun.de" group-title="Sky" tvg-logo="",SKY COMEDY
+plugin://plugin.video.vavooto/?name=SKY+COMEDY+(1)
+#EXTINF:-1 tvg-id="SkyCrime.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycrime.png",SKY CRIME
+plugin://plugin.video.vavooto/?name=SKY+CRIME+HD+(1)
+#EXTINF:-1 tvg-id="SkyDocumentaries.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skydocumentaries.png",SKY DOCUMENTARIES
+plugin://plugin.video.vavooto/?name=SKY+DOCUMENTARIES+(6)
+#EXTINF:-1 tvg-id="SkyFamily.de" group-title="Sky" tvg-logo="",SKY FAMILY
+plugin://plugin.video.vavooto/?name=SKY+FAMILY+(1)
+#EXTINF:-1 tvg-id="SkyFormula1.de" group-title="Sky" tvg-logo="",SKY FORMULA 1
+plugin://plugin.video.vavooto/?name=SKY+FORMULA+1+HD+(1)
+#EXTINF:-1 tvg-id="SkyFormula1.de" group-title="Sky" tvg-logo="",SKY FORMULA 1 UHD
+plugin://plugin.video.vavooto/?name=SKY+FORMULA+1+UHD+(1)
+#EXTINF:-1 tvg-id="SkyFun.de" group-title="Sky" tvg-logo="",SKY FUN
+plugin://plugin.video.vavooto/?name=SKY+FUN+(1)
+#EXTINF:-1 tvg-id="SkyKrimi.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skykrimi.png",SKY KRIMI
+plugin://plugin.video.vavooto/?name=SKY+KRIMI+(7)
+#EXTINF:-1 tvg-id="SkyNature.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skynature.png",SKY NATURE
+plugin://plugin.video.vavooto/?name=SKY+NATURE+(7)
+#EXTINF:-1 tvg-id="SkyCinemaClassics.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skycinemaclassics.png",SKY NOSTALGIE
+plugin://plugin.video.vavooto/?name=SKY+NOSTALGIE+(7)
+#EXTINF:-1 tvg-id="SkyOne.de" group-title="Sky" tvg-logo="",SKY ONE
+plugin://plugin.video.vavooto/?name=SKY+ONE+(6)
+#EXTINF:-1 tvg-id="SkyPopcornSelect1.de" group-title="Sky" tvg-logo="",SKY POPCORN SELECT 1
+plugin://plugin.video.vavooto/?name=SKY+POPCORN+SELECT+1+(7)
+#EXTINF:-1 tvg-id="SkyPopcornSelect2.de" group-title="Sky" tvg-logo="",SKY POPCORN SELECT 2
+plugin://plugin.video.vavooto/?name=SKY+POPCORN+SELECT+2+(7)
+#EXTINF:-1 tvg-id="SkyPopcornSelect3.de" group-title="Sky" tvg-logo="",SKY POPCORN SELECT 3
+plugin://plugin.video.vavooto/?name=SKY+POPCORN+SELECT+3+(7)
+#EXTINF:-1 tvg-id="SkyPopcornSelect4.de" group-title="Sky" tvg-logo="",SKY POPCORN SELECT 4
+plugin://plugin.video.vavooto/?name=SKY+POPCORN+SELECT+4+(7)
+#EXTINF:-1 tvg-id="SkyPopcornSelect5.de" group-title="Sky" tvg-logo="",SKY POPCORN SELECT 5
+plugin://plugin.video.vavooto/?name=SKY+POPCORN+SELECT+5+(7)
+#EXTINF:-1 tvg-id="SkyReplay.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skyreplay.png",SKY REPLAY
+plugin://plugin.video.vavooto/?name=SKY+REPLAY+(6)
+#EXTINF:-1 tvg-id="SkyReplay.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skyreplay.png",SKY REPLAY HD (FOX)
+plugin://plugin.video.vavooto/?name=SKY+REPLAY+HD+(FOX)+(1)
+#EXTINF:-1 tvg-id="SkyReplay.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skyreplay.png",SKY REPLAY RAW (FOX)
+plugin://plugin.video.vavooto/?name=SKY+REPLAY+RAW+(FOX)+(1)
+#EXTINF:-1 tvg-id="SkyShowcase.de" group-title="Sky" tvg-logo="https://eymarv.github.io/logos/skyshowcase.png",SKY SHOWCASE
+plugin://plugin.video.vavooto/?name=SKY+SHOWCASE+(6)
+#EXTINF:-1 tvg-id="SkySpecial.de" group-title="Sky" tvg-logo="",SKY SPECIAL
+plugin://plugin.video.vavooto/?name=SKY+SPECIAL+HD+(1)
+#EXTINF:-1 tvg-id="SkySportNews.de" group-title="Sky" tvg-logo="",SKY SPORT NEWS
+plugin://plugin.video.vavooto/?name=SKY+SPORT+NEWS+(1)
+#EXTINF:-1 tvg-id="SkySportsF1.de" group-title="Sky" tvg-logo="",SKY SPORTS F1
+plugin://plugin.video.vavooto/?name=SKY+SPORTS+F1+(7)
+#EXTINF:-1 tvg-id="SkySportsGolf.de" group-title="Sky" tvg-logo="",SKY SPORTS GOLF UHD
+plugin://plugin.video.vavooto/?name=SKY+SPORTS+GOLF+UHD+(1)
+#EXTINF:-1 tvg-id="SkyThriller.de" group-title="Sky" tvg-logo="",SKY THRILLER
+plugin://plugin.video.vavooto/?name=SKY+THRILLER+HD+(1)
+#EXTINF:-1 tvg-id="123tv.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/123tv.png",1-2-3.TV
+plugin://plugin.video.vavooto/?name=1-2-3.TV+(6)
+#EXTINF:-1 tvg-id="123tv.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/123tv.png",1.2.3 TV
+plugin://plugin.video.vavooto/?name=1.2.3+TV+(7)
+#EXTINF:-1 tvg-id="13thStreetUniversal.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/13thstreet.png",13TH STREET
+plugin://plugin.video.vavooto/?name=13TH+STREET+(6)
+#EXTINF:-1 tvg-id="3sat.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/3sat.png",3 SAT
+plugin://plugin.video.vavooto/?name=3+SAT+(7)
+#EXTINF:-1 tvg-id="3sat.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/3sat.png",3SAT
+plugin://plugin.video.vavooto/?name=3SAT+(1)
+#EXTINF:-1 tvg-id="6eren.dk" group-title="Normal" tvg-logo="",6EREN
+plugin://plugin.video.vavooto/?name=6EREN+(1)
+#EXTINF:-1 tvg-id="Allgau.de" group-title="Normal" tvg-logo="",ALLGAU
+plugin://plugin.video.vavooto/?name=ALLGAU+(7)
+#EXTINF:-1 tvg-id="AllgauTV.de" group-title="Normal" tvg-logo="",ALLGAU TV
+plugin://plugin.video.vavooto/?name=ALLGAU+TV+(6)
+#EXTINF:-1 tvg-id="AltenburgTV.de" group-title="Normal" tvg-logo="",ALTENBURG TV
+plugin://plugin.video.vavooto/?name=ALTENBURG+TV+(6)
+#EXTINF:-1 tvg-id="Amasia.de" group-title="Normal" tvg-logo="",AMASIA
+plugin://plugin.video.vavooto/?name=AMASIA+(6)
+#EXTINF:-1 tvg-id="AmazonPrMeSport.de" group-title="Normal" tvg-logo="",AMAZON PR ME SPORT
+plugin://plugin.video.vavooto/?name=AMAZON+PR+ME+SPORT+(1)
+#EXTINF:-1 tvg-id="AmazonPrime.de" group-title="Normal" tvg-logo="",AMAZON PRIME
+plugin://plugin.video.vavooto/?name=AMAZON+PRIME+HD+(1)
+#EXTINF:-1 tvg-id="AmazonPrimeSportNurLiveStreaming.de" group-title="Normal" tvg-logo="",AMAZON PRIME SPORT [NUR LIVE STREAMING]
+plugin://plugin.video.vavooto/?name=AMAZON+PRIME+SPORT+[NUR+LIVE+STREAMING]+(6)
+#EXTINF:-1 tvg-id="AnimalPlanet.de" group-title="Dokumentation" tvg-logo="https://eymarv.github.io/logos/animalplanet.png",ANIMAL PLANET
+plugin://plugin.video.vavooto/?name=ANIMAL+PLANET+(6)
+#EXTINF:-1 tvg-id="AnixePlus.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/anixe.png",ANIXE
+plugin://plugin.video.vavooto/?name=ANIXE+(1)
+#EXTINF:-1 tvg-id="AnixeHDSerie.de" group-title="Normal" tvg-logo="",ANIXE SERIE
+plugin://plugin.video.vavooto/?name=ANIXE+SERIE+(6)
+#EXTINF:-1 tvg-id="AnixeSeries.de" group-title="Normal" tvg-logo="",ANIXE SERIES
+plugin://plugin.video.vavooto/?name=ANIXE+SERIES+(7)
+#EXTINF:-1 tvg-id="AnixePlus.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/anixe.png",ANIXE+
+plugin://plugin.video.vavooto/?name=ANIXE++(6)
+#EXTINF:-1 tvg-id="AntenneKaernten.at" group-title="Normal" tvg-logo="",ANTENNE KAERNTEN
+plugin://plugin.video.vavooto/?name=ANTENNE+KAERNTEN+(6)
+#EXTINF:-1 tvg-id="AntenneSteiermark.at" group-title="Normal" tvg-logo="",ANTENNE STEIERMARK
+plugin://plugin.video.vavooto/?name=ANTENNE+STEIERMARK+(6)
+#EXTINF:-1 tvg-id="ApartTv.de" group-title="Normal" tvg-logo="",APART TV
+plugin://plugin.video.vavooto/?name=APART+TV+(6)
+#EXTINF:-1 tvg-id="ArdDasErste.de" group-title="Öffentlich-rechtlich" tvg-logo="",ARD DAS ERSTE
+plugin://plugin.video.vavooto/?name=ARD+DAS+ERSTE+(7)
+#EXTINF:-1 tvg-id="ArdPlusKrimi.de" group-title="Öffentlich-rechtlich" tvg-logo="",ARD PLUS KRIMI
+plugin://plugin.video.vavooto/?name=ARD+PLUS+KRIMI+(6)
+#EXTINF:-1 tvg-id="arte.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/arte.png",ARTE
+plugin://plugin.video.vavooto/?name=ARTE+(1)
+#EXTINF:-1 tvg-id="Atv1.de" group-title="Österreich" tvg-logo="",ATV 1
+plugin://plugin.video.vavooto/?name=ATV+1+(1)
+#EXTINF:-1 tvg-id="ATV2.at" group-title="Österreich" tvg-logo="https://eymarv.github.io/logos/atv2.png",ATV 2
+plugin://plugin.video.vavooto/?name=ATV+2+(1)
+#EXTINF:-1 tvg-id="Augsburg.de" group-title="Normal" tvg-logo="",AUGSBURG
+plugin://plugin.video.vavooto/?name=AUGSBURG+(7)
+#EXTINF:-1 tvg-id="AugsburgTV.de" group-title="Normal" tvg-logo="",AUGSBURG TV
+plugin://plugin.video.vavooto/?name=AUGSBURG+TV+(6)
+#EXTINF:-1 tvg-id="AutoMotoSport.de" group-title="Normal" tvg-logo="",AUTO MOTO SPORT
+plugin://plugin.video.vavooto/?name=AUTO+MOTO+SPORT+HD+(1)
+#EXTINF:-1 tvg-id="AutoMotorSport.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/automotorsport.png",AUTO MOTOR SPORT
+plugin://plugin.video.vavooto/?name=AUTO+MOTOR+SPORT+(6)
+#EXTINF:-1 tvg-id="Axn.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/axn.png",AXN
+plugin://plugin.video.vavooto/?name=AXN+(7)
+#EXTINF:-1 tvg-id="BabyTv.de" group-title="Normal" tvg-logo="",BABY TV
+plugin://plugin.video.vavooto/?name=BABY+TV+(6)
+#EXTINF:-1 tvg-id="BadenTV.de" group-title="Normal" tvg-logo="",BADEN TV
+plugin://plugin.video.vavooto/?name=BADEN+TV+(6)
+#EXTINF:-1 tvg-id="BbcTopGearGermany.de" group-title="Normal" tvg-logo="",BBC TOP GEAR GERMANY
+plugin://plugin.video.vavooto/?name=BBC+TOP+GEAR+GERMANY+(6)
+#EXTINF:-1 tvg-id="Bergblick.de" group-title="Normal" tvg-logo="",BERGBLICK
+plugin://plugin.video.vavooto/?name=BERGBLICK+(6)
+#EXTINF:-1 tvg-id="BibelTV.de" group-title="Normal" tvg-logo="",BIBEL TV
+plugin://plugin.video.vavooto/?name=BIBEL+TV+(6)
+#EXTINF:-1 tvg-id="BibelTVImpuls.de" group-title="Normal" tvg-logo="",BIBEL TV IMPULS
+plugin://plugin.video.vavooto/?name=BIBEL+TV+IMPULS+(6)
+#EXTINF:-1 tvg-id="BibelTVMusik.de" group-title="Normal" tvg-logo="",BIBEL TV MUSIK
+plugin://plugin.video.vavooto/?name=BIBEL+TV+MUSIK+(7)
+#EXTINF:-1 tvg-id="BibelTV.de" group-title="Normal" tvg-logo="",BIBELTV
+plugin://plugin.video.vavooto/?name=BIBELTV+HD+(1)
+#EXTINF:-1 tvg-id="BildTv.de" group-title="Normal" tvg-logo="",BILD TV
+plugin://plugin.video.vavooto/?name=BILD+TV+(6)
+#EXTINF:-1 tvg-id="BLKRegionalTV.de" group-title="Normal" tvg-logo="",BLK REGIONAL TV
+plugin://plugin.video.vavooto/?name=BLK+REGIONAL+TV+(6)
+#EXTINF:-1 tvg-id="BloombergOriginals.de" group-title="Normal" tvg-logo="",BLOOMBERG ORIGINALS
+plugin://plugin.video.vavooto/?name=BLOOMBERG+ORIGINALS+(6)
+#EXTINF:-1 tvg-id="BlueSport1.ch" group-title="Schweiz" tvg-logo="",BLUE SPORT 1
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+1+FHD+(1)
+#EXTINF:-1 tvg-id="BlueSport1Hdr.de" group-title="Normal" tvg-logo="",BLUE SPORT 1 UHD HDR
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+1+UHD+HDR+(1)
+#EXTINF:-1 tvg-id="BlueSport12.de" group-title="Normal" tvg-logo="",BLUE SPORT 12
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+12+FHD+(1)
+#EXTINF:-1 tvg-id="BlueSport2.ch" group-title="Schweiz" tvg-logo="",BLUE SPORT 2
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+2+FHD+(1)
+#EXTINF:-1 tvg-id="BlueSport2Hdr.de" group-title="Normal" tvg-logo="",BLUE SPORT 2 UHD HDR
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+2+UHD+HDR+(1)
+#EXTINF:-1 tvg-id="BlueSport3.de" group-title="Normal" tvg-logo="",BLUE SPORT 3
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+3+FHD+(1)
+#EXTINF:-1 tvg-id="BlueSport5.de" group-title="Normal" tvg-logo="",BLUE SPORT 5
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+5+FHD+(1)
+#EXTINF:-1 tvg-id="BlueSport8.de" group-title="Normal" tvg-logo="",BLUE SPORT 8
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+8+FHD+(1)
+#EXTINF:-1 tvg-id="BlueSportDirect1.de" group-title="Normal" tvg-logo="",BLUE SPORT DIRECT 1
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+DIRECT+1+HD+(1)
+#EXTINF:-1 tvg-id="BlueSportDirect1Hdr.de" group-title="Normal" tvg-logo="",BLUE SPORT DIRECT 1 UHD HDR
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+DIRECT+1+UHD+HDR+(1)
+#EXTINF:-1 tvg-id="BlueSportDirect11.de" group-title="Normal" tvg-logo="",BLUE SPORT DIRECT 11
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+DIRECT+11+HD+(1)
+#EXTINF:-1 tvg-id="BlueSportDirect18.de" group-title="Normal" tvg-logo="",BLUE SPORT DIRECT 18
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+DIRECT+18+HD+(1)
+#EXTINF:-1 tvg-id="BlueSportDirect2.de" group-title="Normal" tvg-logo="",BLUE SPORT DIRECT 2
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+DIRECT+2+HD+(1)
+#EXTINF:-1 tvg-id="BlueSportDirect2Hdr.de" group-title="Normal" tvg-logo="",BLUE SPORT DIRECT 2 UHD HDR
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+DIRECT+2+UHD+HDR+(1)
+#EXTINF:-1 tvg-id="BlueSportDirect9.de" group-title="Normal" tvg-logo="",BLUE SPORT DIRECT 9
+plugin://plugin.video.vavooto/?name=BLUE+SPORT+DIRECT+9+HD+(1)
+#EXTINF:-1 tvg-id="BluetvAbenteuer.de" group-title="Normal" tvg-logo="",BLUETV 4K ABENTEUER
+plugin://plugin.video.vavooto/?name=BLUETV+4K+ABENTEUER+(1)
+#EXTINF:-1 tvg-id="BluetvAction.de" group-title="Normal" tvg-logo="",BLUETV 4K ACTION
+plugin://plugin.video.vavooto/?name=BLUETV+4K+ACTION+(1)
+#EXTINF:-1 tvg-id="BluetvDrama.de" group-title="Normal" tvg-logo="",BLUETV 4K DRAMA
+plugin://plugin.video.vavooto/?name=BLUETV+4K+DRAMA+(1)
+#EXTINF:-1 tvg-id="BluetvFamilie.de" group-title="Normal" tvg-logo="",BLUETV 4K FAMILIE
+plugin://plugin.video.vavooto/?name=BLUETV+4K+FAMILIE+(1)
+#EXTINF:-1 tvg-id="BluetvFantasy.de" group-title="Normal" tvg-logo="",BLUETV 4K FANTASY
+plugin://plugin.video.vavooto/?name=BLUETV+4K+FANTASY+(1)
+#EXTINF:-1 tvg-id="BluetvHorror.de" group-title="Normal" tvg-logo="",BLUETV 4K HORROR
+plugin://plugin.video.vavooto/?name=BLUETV+4K+HORROR+(1)
+#EXTINF:-1 tvg-id="BluetvKomDie.de" group-title="Normal" tvg-logo="",BLUETV 4K KOM DIE
+plugin://plugin.video.vavooto/?name=BLUETV+4K+KOM+DIE+(1)
+#EXTINF:-1 tvg-id="BluetvKrimi.de" group-title="Normal" tvg-logo="",BLUETV 4K KRIMI
+plugin://plugin.video.vavooto/?name=BLUETV+4K+KRIMI+(1)
+#EXTINF:-1 tvg-id="BluetvLiebesfilm.de" group-title="Normal" tvg-logo="",BLUETV 4K LIEBESFILM
+plugin://plugin.video.vavooto/?name=BLUETV+4K+LIEBESFILM+(1)
+#EXTINF:-1 tvg-id="BluetvMystery.de" group-title="Normal" tvg-logo="",BLUETV 4K MYSTERY
+plugin://plugin.video.vavooto/?name=BLUETV+4K+MYSTERY+(1)
+#EXTINF:-1 tvg-id="BluetvThriller.de" group-title="Normal" tvg-logo="",BLUETV 4K THRILLER
+plugin://plugin.video.vavooto/?name=BLUETV+4K+THRILLER+(1)
+#EXTINF:-1 tvg-id="BluetvAbenteuer.de" group-title="Normal" tvg-logo="",BLUETV ABENTEUER ʜᴅ
+plugin://plugin.video.vavooto/?name=BLUETV+ABENTEUER+ʜᴅ+(1)
+#EXTINF:-1 tvg-id="BluetvAction1.de" group-title="Normal" tvg-logo="",BLUETV ACTION 1 ʜᴅ
+plugin://plugin.video.vavooto/?name=BLUETV+ACTION+1+ʜᴅ+(1)
+#EXTINF:-1 tvg-id="BluetvAction2.de" group-title="Normal" tvg-logo="",BLUETV ACTION 2 ʜᴅ
+plugin://plugin.video.vavooto/?name=BLUETV+ACTION+2+ʜᴅ+(1)
+#EXTINF:-1 tvg-id="BluetvDrama.de" group-title="Normal" tvg-logo="",BLUETV DRAMA ʜᴅ
+plugin://plugin.video.vavooto/?name=BLUETV+DRAMA+ʜᴅ+(1)
+#EXTINF:-1 tvg-id="BluetvFamilie1.de" group-title="Normal" tvg-logo="",BLUETV FAMILIE 1 ʜᴅ
+plugin://plugin.video.vavooto/?name=BLUETV+FAMILIE+1+ʜᴅ+(1)
+#EXTINF:-1 tvg-id="BluetvKomodie.de" group-title="Normal" tvg-logo="",BLUETV KOMODIE ʜᴅ
+plugin://plugin.video.vavooto/?name=BLUETV+KOMODIE+ʜᴅ+(1)
+#EXTINF:-1 tvg-id="BluetvKriegsfilm.de" group-title="Normal" tvg-logo="",BLUETV KRIEGSFILM ʜᴅ
+plugin://plugin.video.vavooto/?name=BLUETV+KRIEGSFILM+ʜᴅ+(1)
+#EXTINF:-1 tvg-id="BluetvKrimi.de" group-title="Normal" tvg-logo="",BLUETV KRIMI ʜᴅ
+plugin://plugin.video.vavooto/?name=BLUETV+KRIMI+ʜᴅ+(1)
+#EXTINF:-1 tvg-id="BluetvLiebesfilm1.de" group-title="Normal" tvg-logo="",BLUETV LIEBESFILM 1 ʜᴅ
+plugin://plugin.video.vavooto/?name=BLUETV+LIEBESFILM+1+ʜᴅ+(1)
+#EXTINF:-1 tvg-id="BluetvSciencefiction.de" group-title="Normal" tvg-logo="",BLUETV SCIENCE-FICTION ʜᴅ
+plugin://plugin.video.vavooto/?name=BLUETV+SCIENCE-FICTION+ʜᴅ+(1)
+#EXTINF:-1 tvg-id="BluetvThriller.de" group-title="Normal" tvg-logo="",BLUETV THRILLER ʜᴅ
+plugin://plugin.video.vavooto/?name=BLUETV+THRILLER+ʜᴅ+(1)
+#EXTINF:-1 tvg-id="BonGusto.de" group-title="Normal" tvg-logo="",BON GUSTO
+plugin://plugin.video.vavooto/?name=BON+GUSTO+(6)
+#EXTINF:-1 tvg-id="Boomerang.de" group-title="Normal" tvg-logo="",BOOMERANG
+plugin://plugin.video.vavooto/?name=BOOMERANG+(1)
+#EXTINF:-1 tvg-id="BrFernsehenNord.de" group-title="Öffentlich-rechtlich" tvg-logo="",BR FERNSEHEN NORD
+plugin://plugin.video.vavooto/?name=BR+FERNSEHEN+NORD+(6)
+#EXTINF:-1 tvg-id="BrFernsehenSud.de" group-title="Öffentlich-rechtlich" tvg-logo="",BR FERNSEHEN SUD
+plugin://plugin.video.vavooto/?name=BR+FERNSEHEN+SUD+(6)
+#EXTINF:-1 tvg-id="br.de" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/br.png",BR TV
+plugin://plugin.video.vavooto/?name=BR+TV+(1)
+#EXTINF:-1 tvg-id="crimeplusinvestigation.de" group-title="Normal" tvg-logo="",C+I
+plugin://plugin.video.vavooto/?name=C+I+HD+(1)
+#EXTINF:-1 tvg-id="Canal9.ch" group-title="Schweiz" tvg-logo="",CANAL 9
+plugin://plugin.video.vavooto/?name=CANAL+9+HD+(1)
+#EXTINF:-1 tvg-id="CanalAction.de" group-title="Normal" tvg-logo="",CANAL+ ACTION
+plugin://plugin.video.vavooto/?name=CANAL++ACTION+(6)
+#EXTINF:-1 tvg-id="CanalPlusGolf.at" group-title="Normal" tvg-logo="",CANAL+ GOLF
+plugin://plugin.video.vavooto/?name=CANAL++GOLF+(6)
+#EXTINF:-1 tvg-id="cartoonnetwork.de" group-title="Kinder" tvg-logo="https://eymarv.github.io/logos/cartoonnetwork.png",CARTOON NETWORK
+plugin://plugin.video.vavooto/?name=CARTOON+NETWORK+(1)
+#EXTINF:-1 tvg-id="Cartoonito.de" group-title="Kinder" tvg-logo="https://eymarv.github.io/logos/cartoonito.png",CARTOONITO
+plugin://plugin.video.vavooto/?name=CARTOONITO+(6)
+#EXTINF:-1 tvg-id="SachsenFernsehenChemnitz.de" group-title="Normal" tvg-logo="",CHEMNITZ FERNSEHEN
+plugin://plugin.video.vavooto/?name=CHEMNITZ+FERNSEHEN+(6)
+#EXTINF:-1 tvg-id="CineMaxJurassicPark.de" group-title="Normal" tvg-logo="",CINE MAX JURASSIC PARK
+plugin://plugin.video.vavooto/?name=CINE+MAX+JURASSIC+PARK+(6)
+#EXTINF:-1 tvg-id="CinedomeAction.de" group-title="Normal" tvg-logo="",CINEDOME ACTION
+plugin://plugin.video.vavooto/?name=CINEDOME+ACTION+(6)
+#EXTINF:-1 tvg-id="CinedomeAnimation.de" group-title="Normal" tvg-logo="",CINEDOME ANIMATION
+plugin://plugin.video.vavooto/?name=CINEDOME+ANIMATION+(6)
+#EXTINF:-1 tvg-id="CinedomeCinema.de" group-title="Normal" tvg-logo="",CINEDOME CINEMA
+plugin://plugin.video.vavooto/?name=CINEDOME+CINEMA+(6)
+#EXTINF:-1 tvg-id="CinedomeDcMovies.de" group-title="Normal" tvg-logo="",CINEDOME DC MOVIES
+plugin://plugin.video.vavooto/?name=CINEDOME+DC+MOVIES+(6)
+#EXTINF:-1 tvg-id="CinedomeFamilie.de" group-title="Normal" tvg-logo="",CINEDOME FAMILIE
+plugin://plugin.video.vavooto/?name=CINEDOME+FAMILIE+(6)
+#EXTINF:-1 tvg-id="CinedomeFilmaxBollywood.de" group-title="Normal" tvg-logo="",CINEDOME FILMAX BOLLYWOOD
+plugin://plugin.video.vavooto/?name=CINEDOME+FILMAX+BOLLYWOOD+(6)
+#EXTINF:-1 tvg-id="CinedomeFilmaxFamily.de" group-title="Normal" tvg-logo="",CINEDOME FILMAX FAMILY
+plugin://plugin.video.vavooto/?name=CINEDOME+FILMAX+FAMILY+(6)
+#EXTINF:-1 tvg-id="CinedomeFilmaxStarWars.de" group-title="Normal" tvg-logo="",CINEDOME FILMAX STAR WARS
+plugin://plugin.video.vavooto/?name=CINEDOME+FILMAX+STAR+WARS+(6)
+#EXTINF:-1 tvg-id="CinedomeFilmaxSylvesterStallone.de" group-title="Normal" tvg-logo="",CINEDOME FILMAX SYLVESTER STALLONE
+plugin://plugin.video.vavooto/?name=CINEDOME+FILMAX+SYLVESTER+STALLONE+(6)
+#EXTINF:-1 tvg-id="CinedomeFilmaxTheFastTheFurious.de" group-title="Normal" tvg-logo="",CINEDOME FILMAX THE FAST & THE FURIOUS
+plugin://plugin.video.vavooto/?name=CINEDOME+FILMAX+THE+FAST+&+THE+FURIOUS+(6)
+#EXTINF:-1 tvg-id="CinedomeHorror.de" group-title="Normal" tvg-logo="",CINEDOME HORROR
+plugin://plugin.video.vavooto/?name=CINEDOME+HORROR+(6)
+#EXTINF:-1 tvg-id="CinedomeMarvel.de" group-title="Normal" tvg-logo="",CINEDOME MARVEL
+plugin://plugin.video.vavooto/?name=CINEDOME+MARVEL+(6)
+#EXTINF:-1 tvg-id="classica.de" group-title="Musik" tvg-logo="",CLASSICA
+plugin://plugin.video.vavooto/?name=CLASSICA+(1)
+#EXTINF:-1 tvg-id="ComedyCentral.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/comedycentral.png",COMEDY CENTRAL
+plugin://plugin.video.vavooto/?name=COMEDY+CENTRAL+(1)
+#EXTINF:-1 tvg-id="CrimePlusInvestigation.de" group-title="Filme & Serien" tvg-logo="",CRIME & INVESTIGATION
+plugin://plugin.video.vavooto/?name=CRIME+&+INVESTIGATION+(6)
+#EXTINF:-1 tvg-id="CrimePlusInvestigation.de" group-title="Filme & Serien" tvg-logo="",CRIME INVESTIGATION
+plugin://plugin.video.vavooto/?name=CRIME+INVESTIGATION+(1)
+#EXTINF:-1 tvg-id="CrimePlusInvestigation.de" group-title="Filme & Serien" tvg-logo="",CRIME+ INVESTIGATION [SAT]
+plugin://plugin.video.vavooto/?name=CRIME++INVESTIGATION+[SAT]+[]+(6)
+#EXTINF:-1 tvg-id="CroTVHD.de" group-title="Normal" tvg-logo="",CROTV
+plugin://plugin.video.vavooto/?name=CROTV+(6)
+#EXTINF:-1 tvg-id="DabeiTV.de" group-title="Normal" tvg-logo="",DABEITV
+plugin://plugin.video.vavooto/?name=DABEITV+(6)
+#EXTINF:-1 tvg-id="DasErste.de" group-title="Normal" tvg-logo="",DAS ERSTE
+plugin://plugin.video.vavooto/?name=DAS+ERSTE+(7)
+#EXTINF:-1 tvg-id="Dazn1HevcH265.de" group-title="Sport" tvg-logo="",DAZN 1 -HD (LOCAL) HEVC H.265
+plugin://plugin.video.vavooto/?name=DAZN+1+-HD+(LOCAL)+HEVC+H.265+(7)
+#EXTINF:-1 tvg-id="Dazn10.de" group-title="Sport" tvg-logo="",DAZN 10
+plugin://plugin.video.vavooto/?name=DAZN+10+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn11.de" group-title="Sport" tvg-logo="",DAZN 11
+plugin://plugin.video.vavooto/?name=DAZN+11+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn12.de" group-title="Sport" tvg-logo="",DAZN 12
+plugin://plugin.video.vavooto/?name=DAZN+12(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn13.de" group-title="Sport" tvg-logo="",DAZN 13
+plugin://plugin.video.vavooto/?name=DAZN+13+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn14.de" group-title="Sport" tvg-logo="",DAZN 14
+plugin://plugin.video.vavooto/?name=DAZN+14+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn15.de" group-title="Sport" tvg-logo="",DAZN 15
+plugin://plugin.video.vavooto/?name=DAZN+15(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn17.de" group-title="Sport" tvg-logo="",DAZN 17
+plugin://plugin.video.vavooto/?name=DAZN+17+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn18.de" group-title="Sport" tvg-logo="",DAZN 18
+plugin://plugin.video.vavooto/?name=DAZN+18+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn4.de" group-title="Sport" tvg-logo="",DAZN 4
+plugin://plugin.video.vavooto/?name=DAZN+4+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn5.de" group-title="Sport" tvg-logo="",DAZN 5
+plugin://plugin.video.vavooto/?name=DAZN+5+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn6.de" group-title="Sport" tvg-logo="",DAZN 6
+plugin://plugin.video.vavooto/?name=DAZN+6+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn7.de" group-title="Sport" tvg-logo="",DAZN 7
+plugin://plugin.video.vavooto/?name=DAZN+7+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn8.de" group-title="Sport" tvg-logo="",DAZN 8
+plugin://plugin.video.vavooto/?name=DAZN+8+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="Dazn9.de" group-title="Sport" tvg-logo="",DAZN 9
+plugin://plugin.video.vavooto/?name=DAZN+9+(MATCH+TIME)+HD+(1)
+#EXTINF:-1 tvg-id="DaznEurosport1.de" group-title="Sport" tvg-logo="",DAZN EUROSPORT 1
+plugin://plugin.video.vavooto/?name=DAZN+EUROSPORT+1+HD+(1)
+#EXTINF:-1 tvg-id="DaznEurosport2.de" group-title="Sport" tvg-logo="",DAZN EUROSPORT 2
+plugin://plugin.video.vavooto/?name=DAZN+EUROSPORT+2+HD+(1)
+#EXTINF:-1 tvg-id="DaznMbl.de" group-title="Sport" tvg-logo="",DAZN MBL
+plugin://plugin.video.vavooto/?name=DAZN+MBL+HD+(1)
+#EXTINF:-1 tvg-id="DaznNba.de" group-title="Sport" tvg-logo="",DAZN NBA
+plugin://plugin.video.vavooto/?name=DAZN+NBA+HD+(1)
+#EXTINF:-1 tvg-id="DaznNflNetwork.de" group-title="Sport" tvg-logo="",DAZN NFL NETWORK
+plugin://plugin.video.vavooto/?name=DAZN+NFL+NETWORK+HD+(1)
+#EXTINF:-1 tvg-id="DaznRise.de" group-title="Sport" tvg-logo="",DAZN RISE
+plugin://plugin.video.vavooto/?name=DAZN+RISE+(6)
+#EXTINF:-1 tvg-id="skybundesliga1.de" group-title="Normal" tvg-logo="",DB LIGA 1
+plugin://plugin.video.vavooto/?name=DB+LIGA+1+FHD+(1)
+#EXTINF:-1 tvg-id="DbLiga10.de" group-title="Normal" tvg-logo="",DB LIGA 10
+plugin://plugin.video.vavooto/?name=DB+LIGA+10+FHD+(1)
+#EXTINF:-1 tvg-id="skybundesliga2.de" group-title="Normal" tvg-logo="",DB LIGA 2
+plugin://plugin.video.vavooto/?name=DB+LIGA+2+FHD+(1)
+#EXTINF:-1 tvg-id="skybundesliga3.de" group-title="Normal" tvg-logo="",DB LIGA 3
+plugin://plugin.video.vavooto/?name=DB+LIGA+3+FHD+(1)
+#EXTINF:-1 tvg-id="skybundesliga5.de" group-title="Normal" tvg-logo="",DB LIGA 5
+plugin://plugin.video.vavooto/?name=DB+LIGA+5+HD+(1)
+#EXTINF:-1 tvg-id="DbLiga6.de" group-title="Normal" tvg-logo="",DB LIGA 6
+plugin://plugin.video.vavooto/?name=DB+LIGA+6+FHD+(1)
+#EXTINF:-1 tvg-id="DbLiga7.de" group-title="Normal" tvg-logo="",DB LIGA 7
+plugin://plugin.video.vavooto/?name=DB+LIGA+7+FHD+(1)
+#EXTINF:-1 tvg-id="DbLiga8.de" group-title="Normal" tvg-logo="",DB LIGA 8
+plugin://plugin.video.vavooto/?name=DB+LIGA+8+FHD+(1)
+#EXTINF:-1 tvg-id="DbLiga9.de" group-title="Normal" tvg-logo="",DB LIGA 9
+plugin://plugin.video.vavooto/?name=DB+LIGA+9+FHD+(1)
+#EXTINF:-1 tvg-id="DeluxeDance.de" group-title="Musik" tvg-logo="",DELUXE DANCE
+plugin://plugin.video.vavooto/?name=DELUXE+DANCE+(6)
+#EXTINF:-1 tvg-id="DeluxeRap.de" group-title="Musik" tvg-logo="",DELUXE RAP
+plugin://plugin.video.vavooto/?name=DELUXE+RAP+(6)
+#EXTINF:-1 tvg-id="DerAktionRTv.de" group-title="Normal" tvg-logo="",DER AKTION R TV
+plugin://plugin.video.vavooto/?name=DER+AKTION+R+TV+HD+(1)
+#EXTINF:-1 tvg-id="DerKleinePrinz.de" group-title="Normal" tvg-logo="",DER KLEINE PRINZ
+plugin://plugin.video.vavooto/?name=DER+KLEINE+PRINZ+(1)
+#EXTINF:-1 tvg-id="DerKleineRitterTrenk.de" group-title="Normal" tvg-logo="",DER KLEINE RITTER TRENK
+plugin://plugin.video.vavooto/?name=DER+KLEINE+RITTER+TRENK+(1)
+#EXTINF:-1 tvg-id="DeutscheSinema.de" group-title="Normal" tvg-logo="",DEUTSCHE SINEMA
+plugin://plugin.video.vavooto/?name=DEUTSCHE+SINEMA+(1)
+#EXTINF:-1 tvg-id="DeutscheSport.de" group-title="Normal" tvg-logo="",DEUTSCHE SPORT
+plugin://plugin.video.vavooto/?name=DEUTSCHE+SPORT+(1)
+#EXTINF:-1 tvg-id="DeutschesMusikFernsehen.de" group-title="Normal" tvg-logo="",DEUTSCHES MUSIK FERNSEHEN
+plugin://plugin.video.vavooto/?name=DEUTSCHES+MUSIK+FERNSEHEN+(1)
+#EXTINF:-1 tvg-id="Df1Tv.de" group-title="Normal" tvg-logo="",DF1 TV
+plugin://plugin.video.vavooto/?name=DF1+TV+(6)
+#EXTINF:-1 tvg-id="DieAbenteuerDesJungenMarcoPolo.de" group-title="Normal" tvg-logo="",DIE ABENTEUER DES JUNGEN MARCO POLO
+plugin://plugin.video.vavooto/?name=DIE+ABENTEUER+DES+JUNGEN+MARCO+POLO+(1)
+#EXTINF:-1 tvg-id="DieNeueZeitTV.ch" group-title="Schweiz" tvg-logo="",DIE NEUE ZEIT TV
+plugin://plugin.video.vavooto/?name=DIE+NEUE+ZEIT+TV+(6)
+#EXTINF:-1 tvg-id="Discovery.de" group-title="Dokumentation" tvg-logo="https://eymarv.github.io/logos/discovery.png",DISCOVERY
+plugin://plugin.video.vavooto/?name=DISCOVERY+(1)
+#EXTINF:-1 tvg-id="DiscoveryChannel.de" group-title="Dokumentation" tvg-logo="",DISCOVERY CHANNEL
+plugin://plugin.video.vavooto/?name=DISCOVERY+CHANNEL+(7)
+#EXTINF:-1 tvg-id="DiscoveryWorld.de" group-title="Dokumentation" tvg-logo="",DISCOVERY WORLD
+plugin://plugin.video.vavooto/?name=DISCOVERY+WORLD+(6)
+#EXTINF:-1 tvg-id="disneychannel.de" group-title="Kinder" tvg-logo="",DISNEY CH.
+plugin://plugin.video.vavooto/?name=DISNEY+CH.+HD+(1)
+#EXTINF:-1 tvg-id="DisneyChannel.de" group-title="Kinder" tvg-logo="",DISNEY CHANNEL
+plugin://plugin.video.vavooto/?name=DISNEY+CHANNEL+(1)
+#EXTINF:-1 tvg-id="DisneyCinemagic.de" group-title="Kinder" tvg-logo="",DISNEY CINEMAGIC
+plugin://plugin.video.vavooto/?name=DISNEY+CINEMAGIC+(1)
+#EXTINF:-1 tvg-id="disneychannel.de" group-title="Kinder" tvg-logo="",DISNEY JUNIOR
+plugin://plugin.video.vavooto/?name=DISNEY+JUNIOR+(1)
+#EXTINF:-1 tvg-id="DisneyPlusFilm.de" group-title="Kinder" tvg-logo="",DISNEY PLUS FILM
+plugin://plugin.video.vavooto/?name=DISNEY+PLUS+FILM+(7)
+#EXTINF:-1 tvg-id="DisneyXd.de" group-title="Kinder" tvg-logo="",DISNEY XD
+plugin://plugin.video.vavooto/?name=DISNEY+XD+(7)
+#EXTINF:-1 tvg-id="dk4.dk" group-title="Normal" tvg-logo="",DK4
+plugin://plugin.video.vavooto/?name=DK4+(1)
+#EXTINF:-1 tvg-id="Dokumentation.de" group-title="Normal" tvg-logo="",DOKUMENTATION
+plugin://plugin.video.vavooto/?name=DOKUMENTATION+(1)
+#EXTINF:-1 tvg-id="DR.Ramasjang.dk" group-title="Normal" tvg-logo="",DR RAMASJANG
+plugin://plugin.video.vavooto/?name=DR+RAMASJANG+(1)
+#EXTINF:-1 tvg-id="DR1.dk" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/dr1.png",DR1
+plugin://plugin.video.vavooto/?name=DR1+(1)
+#EXTINF:-1 tvg-id="SachsenFernsehenDresden.de" group-title="Normal" tvg-logo="",DRESDEN FERNSEHEN
+plugin://plugin.video.vavooto/?name=DRESDEN+FERNSEHEN+(6)
+#EXTINF:-1 tvg-id="DW.de" group-title="Normal" tvg-logo="",DW
+plugin://plugin.video.vavooto/?name=DW+(1)
+#EXTINF:-1 tvg-id="DwDeutsch.de" group-title="Öffentlich-rechtlich" tvg-logo="",DW DEUTSCH
+plugin://plugin.video.vavooto/?name=DW+DEUTSCH+(6)
+#EXTINF:-1 tvg-id="DwTv.de" group-title="Öffentlich-rechtlich" tvg-logo="",DW TV
+plugin://plugin.video.vavooto/?name=DW+TV+(7)
+#EXTINF:-1 tvg-id="DynSport1.de" group-title="Normal" tvg-logo="",DYN SPORT 1
+plugin://plugin.video.vavooto/?name=DYN+SPORT+1+(6)
+#EXTINF:-1 tvg-id="DynSport11.de" group-title="Normal" tvg-logo="",DYN SPORT 11
+plugin://plugin.video.vavooto/?name=DYN+SPORT+11+(6)
+#EXTINF:-1 tvg-id="DynSport12.de" group-title="Normal" tvg-logo="",DYN SPORT 12
+plugin://plugin.video.vavooto/?name=DYN+SPORT+12+(6)
+#EXTINF:-1 tvg-id="DynSport19.de" group-title="Normal" tvg-logo="",DYN SPORT 19
+plugin://plugin.video.vavooto/?name=DYN+SPORT+19+(6)
+#EXTINF:-1 tvg-id="DynSport2.de" group-title="Normal" tvg-logo="",DYN SPORT 2
+plugin://plugin.video.vavooto/?name=DYN+SPORT+2+(6)
+#EXTINF:-1 tvg-id="DynSport21.de" group-title="Normal" tvg-logo="",DYN SPORT 21
+plugin://plugin.video.vavooto/?name=DYN+SPORT+21+(6)
+#EXTINF:-1 tvg-id="DynSport23.de" group-title="Normal" tvg-logo="",DYN SPORT 23
+plugin://plugin.video.vavooto/?name=DYN+SPORT+23+(6)
+#EXTINF:-1 tvg-id="DynSport25.de" group-title="Normal" tvg-logo="",DYN SPORT 25
+plugin://plugin.video.vavooto/?name=DYN+SPORT+25+(6)
+#EXTINF:-1 tvg-id="DynSport3.de" group-title="Normal" tvg-logo="",DYN SPORT 3
+plugin://plugin.video.vavooto/?name=DYN+SPORT+3+(6)
+#EXTINF:-1 tvg-id="DynSport4.de" group-title="Normal" tvg-logo="",DYN SPORT 4
+plugin://plugin.video.vavooto/?name=DYN+SPORT+4+(6)
+#EXTINF:-1 tvg-id="DynSport5.de" group-title="Normal" tvg-logo="",DYN SPORT 5
+plugin://plugin.video.vavooto/?name=DYN+SPORT+5+(7)
+#EXTINF:-1 tvg-id="DynSport6.de" group-title="Normal" tvg-logo="",DYN SPORT 6
+plugin://plugin.video.vavooto/?name=DYN+SPORT+6+(6)
+#EXTINF:-1 tvg-id="DynSport7.de" group-title="Normal" tvg-logo="",DYN SPORT 7
+plugin://plugin.video.vavooto/?name=DYN+SPORT+7+(6)
+#EXTINF:-1 tvg-id="DynSport8.de" group-title="Normal" tvg-logo="",DYN SPORT 8
+plugin://plugin.video.vavooto/?name=DYN+SPORT+8+(6)
+#EXTINF:-1 tvg-id="DynSport9.de" group-title="Normal" tvg-logo="",DYN SPORT 9
+plugin://plugin.video.vavooto/?name=DYN+SPORT+9+(6)
+#EXTINF:-1 tvg-id="DynSportMix.de" group-title="Normal" tvg-logo="",DYN SPORT MIX
+plugin://plugin.video.vavooto/?name=DYN+SPORT+MIX+(6)
+#EXTINF:-1 tvg-id="DynSports10.de" group-title="Normal" tvg-logo="",DYN SPORTS 10
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+10+(1)
+#EXTINF:-1 tvg-id="DynSports11.de" group-title="Normal" tvg-logo="",DYN SPORTS 11
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+11+(1)
+#EXTINF:-1 tvg-id="DynSports12.de" group-title="Normal" tvg-logo="",DYN SPORTS 12
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+12+(1)
+#EXTINF:-1 tvg-id="DynSports13.de" group-title="Normal" tvg-logo="",DYN SPORTS 13
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+13+(1)
+#EXTINF:-1 tvg-id="DynSports14.de" group-title="Normal" tvg-logo="",DYN SPORTS 14
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+14+(1)
+#EXTINF:-1 tvg-id="DynSports15.de" group-title="Normal" tvg-logo="",DYN SPORTS 15
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+15+(1)
+#EXTINF:-1 tvg-id="DynSports16.de" group-title="Normal" tvg-logo="",DYN SPORTS 16
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+16+(1)
+#EXTINF:-1 tvg-id="DynSports17.de" group-title="Normal" tvg-logo="",DYN SPORTS 17
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+17+(1)
+#EXTINF:-1 tvg-id="DynSports18.de" group-title="Normal" tvg-logo="",DYN SPORTS 18
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+18+(1)
+#EXTINF:-1 tvg-id="DynSports19.de" group-title="Normal" tvg-logo="",DYN SPORTS 19
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+19+(1)
+#EXTINF:-1 tvg-id="DynSports20.de" group-title="Normal" tvg-logo="",DYN SPORTS 20
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+20+(1)
+#EXTINF:-1 tvg-id="DynSports3.de" group-title="Normal" tvg-logo="",DYN SPORTS 3
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+3+(1)
+#EXTINF:-1 tvg-id="DynSports4.de" group-title="Normal" tvg-logo="",DYN SPORTS 4
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+4+(1)
+#EXTINF:-1 tvg-id="DynSports5.de" group-title="Normal" tvg-logo="",DYN SPORTS 5
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+5+(1)
+#EXTINF:-1 tvg-id="DynSports6.de" group-title="Normal" tvg-logo="",DYN SPORTS 6
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+6+(1)
+#EXTINF:-1 tvg-id="DynSports7.de" group-title="Normal" tvg-logo="",DYN SPORTS 7
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+7+(1)
+#EXTINF:-1 tvg-id="DynSports8.de" group-title="Normal" tvg-logo="",DYN SPORTS 8
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+8+(1)
+#EXTINF:-1 tvg-id="DynSports9.de" group-title="Normal" tvg-logo="",DYN SPORTS 9
+plugin://plugin.video.vavooto/?name=DYN+SPORTS+9+(1)
+#EXTINF:-1 tvg-id="EEntertainment.de" group-title="Normal" tvg-logo="",E! ENTERTAINMENT
+plugin://plugin.video.vavooto/?name=E!+ENTERTAINMENT+(7)
+#EXTINF:-1 tvg-id="EagleBollywood.de" group-title="Normal" tvg-logo="",EAGLE BOLLYWOOD
+plugin://plugin.video.vavooto/?name=EAGLE+BOLLYWOOD+HD+(1)
+#EXTINF:-1 tvg-id="EagleMashaUndDerB.de" group-title="Normal" tvg-logo="",EAGLE MASHA UND DER B
+plugin://plugin.video.vavooto/?name=EAGLE+MASHA+UND+DER+B+HD+(1)
+#EXTINF:-1 tvg-id="EaglePeppaWutz.de" group-title="Normal" tvg-logo="",EAGLE PEPPA WUTZ
+plugin://plugin.video.vavooto/?name=EAGLE+PEPPA+WUTZ+HD+(1)
+#EXTINF:-1 tvg-id="EaglePjMasks.de" group-title="Normal" tvg-logo="",EAGLE PJ MASKS
+plugin://plugin.video.vavooto/?name=EAGLE+PJ+MASKS+HD+(1)
+#EXTINF:-1 tvg-id="EbCollectionKungFuPanda.de" group-title="Normal" tvg-logo="",EB COLLECTION KUNG FU PANDA
+plugin://plugin.video.vavooto/?name=EB+COLLECTION+KUNG+FU+PANDA+(6)
+#EXTINF:-1 tvg-id="Ebs.de" group-title="Normal" tvg-logo="",EBS+
+plugin://plugin.video.vavooto/?name=EBS++(6)
+#EXTINF:-1 tvg-id="EDGESport.de" group-title="Normal" tvg-logo="",EDGESPORT
+plugin://plugin.video.vavooto/?name=EDGESPORT+HD++(1)
+#EXTINF:-1 tvg-id="Eldotv.de" group-title="Normal" tvg-logo="",ELDO.TV
+plugin://plugin.video.vavooto/?name=ELDO.TV+(6)
+#EXTINF:-1 tvg-id="emsTVLingen.de" group-title="Normal" tvg-logo="",EMS TV LINGEN
+plugin://plugin.video.vavooto/?name=EMS+TV+LINGEN+(6)
+#EXTINF:-1 tvg-id="ErzTVStollberg.de" group-title="Normal" tvg-logo="",ERZ TV STOLLBERG
+plugin://plugin.video.vavooto/?name=ERZ+TV+STOLLBERG+(6)
+#EXTINF:-1 tvg-id="eSports1.de" group-title="Normal" tvg-logo="",ESPORTS 1
+plugin://plugin.video.vavooto/?name=ESPORTS+1+(6)
+#EXTINF:-1 tvg-id="eSports1.de" group-title="Normal" tvg-logo="",ESPORTS1
+plugin://plugin.video.vavooto/?name=ESPORTS1+HD+(1)
+#EXTINF:-1 tvg-id="Euronews.de" group-title="Normal" tvg-logo="",EURONEWS
+plugin://plugin.video.vavooto/?name=EURONEWS+(6)
+#EXTINF:-1 tvg-id="euronews.de" group-title="Normal" tvg-logo="",EURONEWS DEUTSCH
+plugin://plugin.video.vavooto/?name=EURONEWS+DEUTSCH+HD+(1)
+#EXTINF:-1 tvg-id="euronews.de" group-title="Normal" tvg-logo="",EURONEWS GERMANY
+plugin://plugin.video.vavooto/?name=EURONEWS+GERMANY+(1)
+#EXTINF:-1 tvg-id="Eurosport1LiveDuringEventsOnly.de" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/eurosport1.png",EUROSPORT 1
+plugin://plugin.video.vavooto/?name=EUROSPORT+1+[LIVE+DURING+EVENTS+ONLY]+(7)
+#EXTINF:-1 tvg-id="Eurosport1Deutschland.de" group-title="Sport" tvg-logo="",EUROSPORT 1 DEUTSCHLAND
+plugin://plugin.video.vavooto/?name=EUROSPORT+1+DEUTSCHLAND+(1)
+#EXTINF:-1 tvg-id="Eurosport.2.dk" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/eurosport2.png",EUROSPORT 2
+plugin://plugin.video.vavooto/?name=EUROSPORT+2+(1)
+#EXTINF:-1 tvg-id="Eurosport2Xtra.de" group-title="Sport" tvg-logo="",EUROSPORT 2 XTRA
+plugin://plugin.video.vavooto/?name=EUROSPORT+2+XTRA+HD+(1)
+#EXTINF:-1 tvg-id="Eurosport3601.de" group-title="Sport" tvg-logo="",EUROSPORT 360 HD 1
+plugin://plugin.video.vavooto/?name=EUROSPORT+360+HD+1+(1)
+#EXTINF:-1 tvg-id="Eurosport36014.de" group-title="Sport" tvg-logo="",EUROSPORT 360 HD 14
+plugin://plugin.video.vavooto/?name=EUROSPORT+360+HD+14+(1)
+#EXTINF:-1 tvg-id="Eurosport36016.de" group-title="Sport" tvg-logo="",EUROSPORT 360 HD 16
+plugin://plugin.video.vavooto/?name=EUROSPORT+360+HD+16+(1)
+#EXTINF:-1 tvg-id="eurosport3602.de" group-title="Sport" tvg-logo="",EUROSPORT 360 HD 2
+plugin://plugin.video.vavooto/?name=EUROSPORT+360+HD+2+(1)
+#EXTINF:-1 tvg-id="Eurosport3605.de" group-title="Sport" tvg-logo="",EUROSPORT 360 HD 5
+plugin://plugin.video.vavooto/?name=EUROSPORT+360+HD+5+(1)
+#EXTINF:-1 tvg-id="Eurosport3606.de" group-title="Sport" tvg-logo="",EUROSPORT 360 HD 6
+plugin://plugin.video.vavooto/?name=EUROSPORT+360+HD+6+(1)
+#EXTINF:-1 tvg-id="Fashiontv.de" group-title="Normal" tvg-logo="",FASHIONTV
+plugin://plugin.video.vavooto/?name=FASHIONTV+(6)
+#EXTINF:-1 tvg-id="FcBayern.de" group-title="Normal" tvg-logo="",FC BAYERN
+plugin://plugin.video.vavooto/?name=FC+BAYERN+(6)
+#EXTINF:-1 tvg-id="FCBayernTV.de" group-title="Normal" tvg-logo="",FC BAYERN TV
+plugin://plugin.video.vavooto/?name=FC+BAYERN+TV+(1)
+#EXTINF:-1 tvg-id="Filmgold.de" group-title="Filme & Serien" tvg-logo="",FILM GOLD
+plugin://plugin.video.vavooto/?name=FILM+GOLD+(6)
+#EXTINF:-1 tvg-id="FilmaxKids1.de" group-title="Filme & Serien" tvg-logo="",FILMAX KIDS 1
+plugin://plugin.video.vavooto/?name=FILMAX+KIDS+1+(1)
+#EXTINF:-1 tvg-id="FilmaxKids2.de" group-title="Filme & Serien" tvg-logo="",FILMAX KIDS 2
+plugin://plugin.video.vavooto/?name=FILMAX+KIDS+2+(1)
+#EXTINF:-1 tvg-id="FilmaxKids3.de" group-title="Filme & Serien" tvg-logo="",FILMAX KIDS 3
+plugin://plugin.video.vavooto/?name=FILMAX+KIDS+3+(1)
+#EXTINF:-1 tvg-id="FilstalwelleTv.de" group-title="Normal" tvg-logo="",FILSTALWELLE TV
+plugin://plugin.video.vavooto/?name=FILSTALWELLE+TV+(6)
+#EXTINF:-1 tvg-id="FixFoxi.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/fix&foxi.png",FIX & FOXI
+plugin://plugin.video.vavooto/?name=FIX+&+FOXI+(1)
+#EXTINF:-1 tvg-id="FixFoxi.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/fix&foxi.png",FIX&FOXI
+plugin://plugin.video.vavooto/?name=FIX&FOXI+(1)
+#EXTINF:-1 tvg-id="Fox.de" group-title="Normal" tvg-logo="",FOX
+plugin://plugin.video.vavooto/?name=FOX+(6)
+#EXTINF:-1 tvg-id="FrankenPlus.de" group-title="Normal" tvg-logo="",FRANKEN PLUS
+plugin://plugin.video.vavooto/?name=FRANKEN+PLUS+(6)
+#EXTINF:-1 tvg-id="Fs1.de" group-title="Normal" tvg-logo="",FS1
+plugin://plugin.video.vavooto/?name=FS1+(6)
+#EXTINF:-1 tvg-id="FussballTv.de" group-title="Normal" tvg-logo="",FUSSBALL TV
+plugin://plugin.video.vavooto/?name=FUSSBALL+TV+(7)
+#EXTINF:-1 tvg-id="FUSSBALLTV1.de" group-title="Normal" tvg-logo="",FUSSBALL TV 1
+plugin://plugin.video.vavooto/?name=FUSSBALL+TV+1+(6)
+#EXTINF:-1 tvg-id="geotelevision.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/geo.png",GEO
+plugin://plugin.video.vavooto/?name=GEO+HD+(1)
+#EXTINF:-1 tvg-id="GEOTelevision.de" group-title="Normal" tvg-logo="",GEO TELEVISION
+plugin://plugin.video.vavooto/?name=GEO+TELEVISION+HD+(1)
+#EXTINF:-1 tvg-id="GeoTv.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/geotv.png",GEO TV
+plugin://plugin.video.vavooto/?name=GEO+TV+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere1.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 1
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+1+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere10.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 10
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+10+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere11.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 11
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+11+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere12.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 12
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+12+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere13.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 13
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+13+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere2.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 2
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+2+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere3.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 3
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+3+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere4.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 4
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+4+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere5.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 5
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+5+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere6.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 6
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+6+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere7.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 7
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+7+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere8.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 8
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+8+(6)
+#EXTINF:-1 tvg-id="GermanyBesondere9.de" group-title="Normal" tvg-logo="",GERMANY BESONDERE 9
+plugin://plugin.video.vavooto/?name=GERMANY+BESONDERE+9+(6)
+#EXTINF:-1 tvg-id="GermanyBoxAction.de" group-title="Normal" tvg-logo="",GERMANY BOX ACTION
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+ACTION+(6)
+#EXTINF:-1 tvg-id="GermanyBoxAmazonPrime.de" group-title="Normal" tvg-logo="",GERMANY BOX AMAZON PRIME
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+AMAZON+PRIME+(6)
+#EXTINF:-1 tvg-id="GermanyBoxComedy.de" group-title="Normal" tvg-logo="",GERMANY BOX COMEDY
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+COMEDY+(6)
+#EXTINF:-1 tvg-id="GermanyBoxDisney.de" group-title="Normal" tvg-logo="",GERMANY BOX DISNEY+
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+DISNEY++(6)
+#EXTINF:-1 tvg-id="GermanyBoxDram.de" group-title="Normal" tvg-logo="",GERMANY BOX DRAM
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+DRAM+(6)
+#EXTINF:-1 tvg-id="GermanyBoxFamily.de" group-title="Normal" tvg-logo="",GERMANY BOX FAMILY
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+FAMILY+(6)
+#EXTINF:-1 tvg-id="GermanyBoxHorror.de" group-title="Normal" tvg-logo="",GERMANY BOX HORROR
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+HORROR+(6)
+#EXTINF:-1 tvg-id="GermanyBoxIndisch.de" group-title="Normal" tvg-logo="",GERMANY BOX INDISCH
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+INDISCH+(6)
+#EXTINF:-1 tvg-id="GermanyBoxKriegs.de" group-title="Normal" tvg-logo="",GERMANY BOX KRIEGS
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+KRIEGS+(6)
+#EXTINF:-1 tvg-id="GermanyBoxLibies.de" group-title="Normal" tvg-logo="",GERMANY BOX LIBIES
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+LIBIES+(6)
+#EXTINF:-1 tvg-id="GermanyBoxNetflix.de" group-title="Normal" tvg-logo="",GERMANY BOX NETFLIX
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+NETFLIX+(6)
+#EXTINF:-1 tvg-id="GermanyBoxScience.de" group-title="Normal" tvg-logo="",GERMANY BOX SCIENCE
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+SCIENCE+(6)
+#EXTINF:-1 tvg-id="GermanyBoxThriller.de" group-title="Normal" tvg-logo="",GERMANY BOX THRILLER
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+THRILLER+(6)
+#EXTINF:-1 tvg-id="GermanyBoxVision.de" group-title="Normal" tvg-logo="",GERMANY BOX VISION
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+VISION+(6)
+#EXTINF:-1 tvg-id="GermanyBoxWestern.de" group-title="Normal" tvg-logo="",GERMANY BOX WESTERN
+plugin://plugin.video.vavooto/?name=GERMANY+BOX+WESTERN+(6)
+#EXTINF:-1 tvg-id="GermanyKidsFilme1.de" group-title="Normal" tvg-logo="",GERMANY KIDS FILME 1
+plugin://plugin.video.vavooto/?name=GERMANY+KIDS+FILME+1+(1)
+#EXTINF:-1 tvg-id="GermanyKidsFilme10.de" group-title="Normal" tvg-logo="",GERMANY KIDS FILME 10
+plugin://plugin.video.vavooto/?name=GERMANY+KIDS+FILME+10+(1)
+#EXTINF:-1 tvg-id="GermanyKidsFilme2.de" group-title="Normal" tvg-logo="",GERMANY KIDS FILME 2
+plugin://plugin.video.vavooto/?name=GERMANY+KIDS+FILME+2+(1)
+#EXTINF:-1 tvg-id="GermanyKidsFilme3.de" group-title="Normal" tvg-logo="",GERMANY KIDS FILME 3
+plugin://plugin.video.vavooto/?name=GERMANY+KIDS+FILME+3+(1)
+#EXTINF:-1 tvg-id="GermanyKidsFilme4.de" group-title="Normal" tvg-logo="",GERMANY KIDS FILME 4
+plugin://plugin.video.vavooto/?name=GERMANY+KIDS+FILME+4+(1)
+#EXTINF:-1 tvg-id="GermanyKidsFilme5.de" group-title="Normal" tvg-logo="",GERMANY KIDS FILME 5
+plugin://plugin.video.vavooto/?name=GERMANY+KIDS+FILME+5+(1)
+#EXTINF:-1 tvg-id="GermanyKidsFilme6.de" group-title="Normal" tvg-logo="",GERMANY KIDS FILME 6
+plugin://plugin.video.vavooto/?name=GERMANY+KIDS+FILME+6+(1)
+#EXTINF:-1 tvg-id="GermanyKidsFilme7.de" group-title="Normal" tvg-logo="",GERMANY KIDS FILME 7
+plugin://plugin.video.vavooto/?name=GERMANY+KIDS+FILME+7+(1)
+#EXTINF:-1 tvg-id="GermanyKidsFilme8.de" group-title="Normal" tvg-logo="",GERMANY KIDS FILME 8
+plugin://plugin.video.vavooto/?name=GERMANY+KIDS+FILME+8+(1)
+#EXTINF:-1 tvg-id="GermanyKidsFilme9.de" group-title="Normal" tvg-logo="",GERMANY KIDS FILME 9
+plugin://plugin.video.vavooto/?name=GERMANY+KIDS+FILME+9+(1)
+#EXTINF:-1 tvg-id="GermanyKonigFilme1.de" group-title="Normal" tvg-logo="",GERMANY KONIG FILME 1
+plugin://plugin.video.vavooto/?name=GERMANY+KONIG+FILME+1+(6)
+#EXTINF:-1 tvg-id="Goldstar.de" group-title="Normal" tvg-logo="",GOLDSTAR
+plugin://plugin.video.vavooto/?name=GOLDSTAR+(7)
+#EXTINF:-1 tvg-id="GoldstarTV.de" group-title="Normal" tvg-logo="",GOLDSTAR TV
+plugin://plugin.video.vavooto/?name=GOLDSTAR+TV+(6)
+#EXTINF:-1 tvg-id="GuteLauneTV.de" group-title="Normal" tvg-logo="",GUTE LAUNE TV
+plugin://plugin.video.vavooto/?name=GUTE+LAUNE+TV+(6)
+#EXTINF:-1 tvg-id="Hamburg1.de" group-title="Normal" tvg-logo="",HAMBURG 1
+plugin://plugin.video.vavooto/?name=HAMBURG+1+(6)
+#EXTINF:-1 tvg-id="Handystar.de" group-title="Normal" tvg-logo="",HANDYSTAR
+plugin://plugin.video.vavooto/?name=HANDYSTAR+(6)
+#EXTINF:-1 tvg-id="HealthTV.de" group-title="Normal" tvg-logo="",HEALTH TV
+plugin://plugin.video.vavooto/?name=HEALTH+TV+(6)
+#EXTINF:-1 tvg-id="Heimatkanal.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/heimatkanal.png",HEIMAT KANAL
+plugin://plugin.video.vavooto/?name=HEIMAT+KANAL+(6)
+#EXTINF:-1 tvg-id="Heimatkanal.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/heimatkanal.png",HEIMATKANAL
+plugin://plugin.video.vavooto/?name=HEIMATKANAL+(1)
+#EXTINF:-1 tvg-id="HGTV.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/hgtv.png",HGTV
+plugin://plugin.video.vavooto/?name=HGTV+(6)
+#EXTINF:-1 tvg-id="History.de" group-title="Dokumentation" tvg-logo="https://eymarv.github.io/logos/history.png",HISTORY
+plugin://plugin.video.vavooto/?name=HISTORY+(1)
+#EXTINF:-1 tvg-id="HistoryChannel.de" group-title="Dokumentation" tvg-logo="",HISTORY CHANNEL
+plugin://plugin.video.vavooto/?name=HISTORY+CHANNEL+(7)
+#EXTINF:-1 tvg-id="History.de" group-title="Dokumentation" tvg-logo="https://eymarv.github.io/logos/history.png",HISTORY [SAT]
+plugin://plugin.video.vavooto/?name=HISTORY+[SAT]+[]+(6)
+#EXTINF:-1 tvg-id="hrfernsehen.de" group-title="Öffentlich-rechtlich" tvg-logo="",HR FERNSEHEN
+plugin://plugin.video.vavooto/?name=HR+FERNSEHEN+(7)
+#EXTINF:-1 tvg-id="hrfernsehen.de" group-title="Normal" tvg-logo="",HR-FERNSEHEN
+plugin://plugin.video.vavooto/?name=HR-FERNSEHEN+HD+(1)
+#EXTINF:-1 tvg-id="HSE.de" group-title="Shopping" tvg-logo="https://eymarv.github.io/logos/hse.png",HSE
+plugin://plugin.video.vavooto/?name=HSE+(7)
+#EXTINF:-1 tvg-id="HSEExtra.de" group-title="Shopping" tvg-logo="https://eymarv.github.io/logos/hseextra.png",HSE 24 EXTRA
+plugin://plugin.video.vavooto/?name=HSE+24+EXTRA+(7)
+#EXTINF:-1 tvg-id="HSETrend.de" group-title="Shopping" tvg-logo="",HSE 24 TREND
+plugin://plugin.video.vavooto/?name=HSE+24+TREND+(7)
+#EXTINF:-1 tvg-id="HSETrend.de" group-title="Shopping" tvg-logo="",HSE TREND
+plugin://plugin.video.vavooto/?name=HSE+TREND+(6)
+#EXTINF:-1 tvg-id="HSEExtra.de" group-title="Shopping" tvg-logo="https://eymarv.github.io/logos/hseextra.png",HSE24 EXTRA
+plugin://plugin.video.vavooto/?name=HSE24+EXTRA+(1)
+#EXTINF:-1 tvg-id="IdInvestigationDiscovery.de" group-title="Normal" tvg-logo="",ID INVESTIGATION DISCOVERY
+plugin://plugin.video.vavooto/?name=ID+INVESTIGATION+DISCOVERY+(1)
+#EXTINF:-1 tvg-id="iSTUFF.de" group-title="Normal" tvg-logo="",ISTUFF
+plugin://plugin.video.vavooto/?name=ISTUFF+(6)
+#EXTINF:-1 tvg-id="JamFm.de" group-title="Normal" tvg-logo="",JAM FM
+plugin://plugin.video.vavooto/?name=JAM+FM+(1)
+#EXTINF:-1 tvg-id="Jukebox.de" group-title="Musik" tvg-logo="https://eymarv.github.io/logos/jukebox.png",JUKEBOX
+plugin://plugin.video.vavooto/?name=JUKEBOX+(1)
+#EXTINF:-1 tvg-id="Junior.de" group-title="Kinder" tvg-logo="",JUNIOR
+plugin://plugin.video.vavooto/?name=JUNIOR+(1)
+#EXTINF:-1 tvg-id="JustFishing.de" group-title="Normal" tvg-logo="",JUST FISHING
+plugin://plugin.video.vavooto/?name=JUST+FISHING+(6)
+#EXTINF:-1 tvg-id="JuweloTv.de" group-title="Shopping" tvg-logo="",JUWELO TV
+plugin://plugin.video.vavooto/?name=JUWELO+TV+(7)
+#EXTINF:-1 tvg-id="KTV.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/ktv.png",K-TV
+plugin://plugin.video.vavooto/?name=K-TV+(1)
+#EXTINF:-1 tvg-id="Kabel1.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/kabel1.png",KABEL 1
+plugin://plugin.video.vavooto/?name=KABEL+1+(7)
+#EXTINF:-1 tvg-id="kabel1.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/kabel1.png",KABEL 1 CLASSICS
+plugin://plugin.video.vavooto/?name=KABEL+1+CLASSICS+(1)
+#EXTINF:-1 tvg-id="Kabel1Doku.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/kabel1doku.png",KABEL 1 DOKU
+plugin://plugin.video.vavooto/?name=KABEL+1+DOKU+(7)
+#EXTINF:-1 tvg-id="kabeleins.de" group-title="Privates Deutschland" tvg-logo="",KABEL EINS
+plugin://plugin.video.vavooto/?name=KABEL+EINS+HD+(1)
+#EXTINF:-1 tvg-id="kabeleinsClassics.de" group-title="Privates Deutschland" tvg-logo="",KABEL EINS CLASSICS
+plugin://plugin.video.vavooto/?name=KABEL+EINS+CLASSICS+(1)
+#EXTINF:-1 tvg-id="kabeleinsDoku.de" group-title="Privates Deutschland" tvg-logo="",KABEL EINS DOKU
+plugin://plugin.video.vavooto/?name=KABEL+EINS+DOKU+(1)
+#EXTINF:-1 tvg-id="Kanal.4.dk" group-title="Normal" tvg-logo="",KANAL 4
+plugin://plugin.video.vavooto/?name=KANAL+4+HD+(1)
+#EXTINF:-1 tvg-id="Kanal.5.dk" group-title="Normal" tvg-logo="",KANAL 5
+plugin://plugin.video.vavooto/?name=KANAL+5+(1)
+#EXTINF:-1 tvg-id="KartoonChannel.de" group-title="Normal" tvg-logo="",KARTOON CHANNEL
+plugin://plugin.video.vavooto/?name=KARTOON+CHANNEL+(6)
+#EXTINF:-1 tvg-id="KaufBeiTV.de" group-title="Normal" tvg-logo="",KAUFBEI TV
+plugin://plugin.video.vavooto/?name=KAUFBEI+TV+(6)
+#EXTINF:-1 tvg-id="Kids247WeihnachtsmannUndCokg.de" group-title="Normal" tvg-logo="",KIDS 24/7 WEIHNACHTSMANN UND CO.KG
+plugin://plugin.video.vavooto/?name=KIDS+24/7+WEIHNACHTSMANN+UND+CO.KG+(1)
+#EXTINF:-1 tvg-id="KiKA.de" group-title="Kinder" tvg-logo="https://eymarv.github.io/logos/kika.png",KIKA
+plugin://plugin.video.vavooto/?name=KIKA+(1)
+#EXTINF:-1 tvg-id="eurosport2.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/eurosport2.png",KINDERM RCHEN 1
+plugin://plugin.video.vavooto/?name=KINDERM+RCHEN+1+(1)
+#EXTINF:-1 tvg-id="KinoweltTV.de" group-title="Normal" tvg-logo="",KINOWELT TV
+plugin://plugin.video.vavooto/?name=KINOWELT+TV+(1)
+#EXTINF:-1 tvg-id="KinoweltTV.de" group-title="Normal" tvg-logo="",KINOWELTTV
+plugin://plugin.video.vavooto/?name=KINOWELTTV+(1)
+#EXTINF:-1 tvg-id="KroneHitTv.de" group-title="Normal" tvg-logo="",KRONE HIT TV
+plugin://plugin.video.vavooto/?name=KRONE+HIT+TV+(7)
+#EXTINF:-1 tvg-id="KulturMD.de" group-title="Normal" tvg-logo="",KULTUR MD
+plugin://plugin.video.vavooto/?name=KULTUR+MD+(6)
+#EXTINF:-1 tvg-id="LTV.de" group-title="Normal" tvg-logo="",L-TV
+plugin://plugin.video.vavooto/?name=L-TV+(6)
+#EXTINF:-1 tvg-id="labor14.de" group-title="Normal" tvg-logo="",LABOR14
+plugin://plugin.video.vavooto/?name=LABOR14+(6)
+#EXTINF:-1 tvg-id="Lausitzwelle.de" group-title="Normal" tvg-logo="",LAUSITZWELLE
+plugin://plugin.video.vavooto/?name=LAUSITZWELLE+(6)
+#EXTINF:-1 tvg-id="SachsenFernsehenLeipzig.de" group-title="Normal" tvg-logo="",LEIPZIG FERNSEHEN
+plugin://plugin.video.vavooto/?name=LEIPZIG+FERNSEHEN+(6)
+#EXTINF:-1 tvg-id="LightChannel.de" group-title="Normal" tvg-logo="",LIGHT CHANNEL
+plugin://plugin.video.vavooto/?name=LIGHT+CHANNEL+(6)
+#EXTINF:-1 tvg-id="LuxeTv.de" group-title="Normal" tvg-logo="",LUXE TV (LUXEMBOURG)
+plugin://plugin.video.vavooto/?name=LUXE+TV+(LUXEMBOURG)+(6)
+#EXTINF:-1 tvg-id="MagentaFussball1.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 1
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+1+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball10.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 10
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+10+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball11.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 11
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+11+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball12.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 12
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+12+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball13.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 13
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+13+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball14.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 14
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+14+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball15.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 15
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+15+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball16.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 16
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+16+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball17.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 17
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+17+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball18.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 18
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+18+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball2.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 2
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+2+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball3.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 3
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+3+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball4.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 4
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+4+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball5.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 5
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+5+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball7.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 7
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+7+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball8.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 8
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+8+HD+(1)
+#EXTINF:-1 tvg-id="MagentaFussball9.de" group-title="Normal" tvg-logo="",MAGENTA FUSSBALL 9
+plugin://plugin.video.vavooto/?name=MAGENTA+FUSSBALL+9+HD+(1)
+#EXTINF:-1 tvg-id="MagentaMusik2.de" group-title="Normal" tvg-logo="",MAGENTA MUSIK 2
+plugin://plugin.video.vavooto/?name=MAGENTA+MUSIK+2+(6)
+#EXTINF:-1 tvg-id="MarcoPoloTV.de" group-title="Normal" tvg-logo="",MARCO POLO TV
+plugin://plugin.video.vavooto/?name=MARCO+POLO+TV+(1)
+#EXTINF:-1 tvg-id="MaschaUndDerBar.de" group-title="Normal" tvg-logo="",MASCHA UND DER BAR
+plugin://plugin.video.vavooto/?name=MASCHA+UND+DER+BAR+(1)
+#EXTINF:-1 tvg-id="MaxKino.de" group-title="Normal" tvg-logo="",MAX KINO
+plugin://plugin.video.vavooto/?name=MAX+KINO+(1)
+#EXTINF:-1 tvg-id="MaxKino2.de" group-title="Normal" tvg-logo="",MAX KINO 2
+plugin://plugin.video.vavooto/?name=MAX+KINO+2+(1)
+#EXTINF:-1 tvg-id="MaxKino3.de" group-title="Normal" tvg-logo="",MAX KINO 3
+plugin://plugin.video.vavooto/?name=MAX+KINO+3+(1)
+#EXTINF:-1 tvg-id="MaxKinoCollection.de" group-title="Normal" tvg-logo="",MAX KINO COLLECTION
+plugin://plugin.video.vavooto/?name=MAX+KINO+COLLECTION+(1)
+#EXTINF:-1 tvg-id="MDF1.de" group-title="Normal" tvg-logo="",MDF 1
+plugin://plugin.video.vavooto/?name=MDF+1+(6)
+#EXTINF:-1 tvg-id="Miraculous.de" group-title="Normal" tvg-logo="",MIRACULOUS
+plugin://plugin.video.vavooto/?name=MIRACULOUS+(1)
+#EXTINF:-1 tvg-id="MoreThanSportsTV.de" group-title="Normal" tvg-logo="",MORE THAN SPORTS TV
+plugin://plugin.video.vavooto/?name=MORE+THAN+SPORTS+TV+(1)
+#EXTINF:-1 tvg-id="MotorsportTv.de" group-title="Normal" tvg-logo="",MOTORSPORT TV
+plugin://plugin.video.vavooto/?name=MOTORSPORT+TV+(1)
+#EXTINF:-1 tvg-id="Motorvision.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/motorvision.png",MOTORVISION
+plugin://plugin.video.vavooto/?name=MOTORVISION+(7)
+#EXTINF:-1 tvg-id="Motorvision.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/motorvision.png",MOTORVISION TV
+plugin://plugin.video.vavooto/?name=MOTORVISION+TV+(1)
+#EXTINF:-1 tvg-id="Moviedome.de" group-title="Normal" tvg-logo="",MOVIEDOME
+plugin://plugin.video.vavooto/?name=MOVIEDOME+(6)
+#EXTINF:-1 tvg-id="MoviedomeFamily.de" group-title="Normal" tvg-logo="",MOVIEDOME FAMILY
+plugin://plugin.video.vavooto/?name=MOVIEDOME+FAMILY+(6)
+#EXTINF:-1 tvg-id="MrBean.de" group-title="Normal" tvg-logo="",MR. BEAN
+plugin://plugin.video.vavooto/?name=MR.+BEAN+(1)
+#EXTINF:-1 tvg-id="MSGOLF1.de" group-title="Normal" tvg-logo="",MS GOLF 1
+plugin://plugin.video.vavooto/?name=MS+GOLF+1+(6)
+#EXTINF:-1 tvg-id="MSGOLF2.de" group-title="Normal" tvg-logo="",MS GOLF 2
+plugin://plugin.video.vavooto/?name=MS+GOLF+2+(6)
+#EXTINF:-1 tvg-id="MSSport.de" group-title="Normal" tvg-logo="",MS SPORT
+plugin://plugin.video.vavooto/?name=MS+SPORT+HD+(1)
+#EXTINF:-1 tvg-id="MtvHits.de" group-title="Musik" tvg-logo="",MTV HITS
+plugin://plugin.video.vavooto/?name=MTV+HITS+HD+(1)
+#EXTINF:-1 tvg-id="MtvMusic24.de" group-title="Musik" tvg-logo="",MTV MUSIC 24
+plugin://plugin.video.vavooto/?name=MTV+MUSIC+24+(1)
+#EXTINF:-1 tvg-id="Musik.de" group-title="Normal" tvg-logo="",MUSIK
+plugin://plugin.video.vavooto/?name=MUSIK+(1)
+#EXTINF:-1 tvg-id="Myteamtv1.de" group-title="Normal" tvg-logo="",MYTEAMTV 1
+plugin://plugin.video.vavooto/?name=MYTEAMTV+1+(6)
+#EXTINF:-1 tvg-id="Myteamtv15.de" group-title="Normal" tvg-logo="",MYTEAMTV 15
+plugin://plugin.video.vavooto/?name=MYTEAMTV+15+(6)
+#EXTINF:-1 tvg-id="Myteamtv16.de" group-title="Normal" tvg-logo="",MYTEAMTV 16
+plugin://plugin.video.vavooto/?name=MYTEAMTV+16+(6)
+#EXTINF:-1 tvg-id="Myteamtv18.de" group-title="Normal" tvg-logo="",MYTEAMTV 18
+plugin://plugin.video.vavooto/?name=MYTEAMTV+18+(6)
+#EXTINF:-1 tvg-id="Myteamtv2.de" group-title="Normal" tvg-logo="",MYTEAMTV 2
+plugin://plugin.video.vavooto/?name=MYTEAMTV+2+(6)
+#EXTINF:-1 tvg-id="Myteamtv3.de" group-title="Normal" tvg-logo="",MYTEAMTV 3
+plugin://plugin.video.vavooto/?name=MYTEAMTV+3+(6)
+#EXTINF:-1 tvg-id="Myteamtv5.de" group-title="Normal" tvg-logo="",MYTEAMTV 5
+plugin://plugin.video.vavooto/?name=MYTEAMTV+5+(6)
+#EXTINF:-1 tvg-id="Myteamtv6.de" group-title="Normal" tvg-logo="",MYTEAMTV 6
+plugin://plugin.video.vavooto/?name=MYTEAMTV+6+(6)
+#EXTINF:-1 tvg-id="Myteamtv7.de" group-title="Normal" tvg-logo="",MYTEAMTV 7
+plugin://plugin.video.vavooto/?name=MYTEAMTV+7+(6)
+#EXTINF:-1 tvg-id="Myteamtv8.de" group-title="Normal" tvg-logo="",MYTEAMTV 8
+plugin://plugin.video.vavooto/?name=MYTEAMTV+8+(6)
+#EXTINF:-1 tvg-id="Myteamtv9.de" group-title="Normal" tvg-logo="",MYTEAMTV 9
+plugin://plugin.video.vavooto/?name=MYTEAMTV+9+(6)
+#EXTINF:-1 tvg-id="N24Doku.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/n24doku.png",N24 DOKU
+plugin://plugin.video.vavooto/?name=N24+DOKU+(7)
+#EXTINF:-1 tvg-id="Nachrichten.de" group-title="Normal" tvg-logo="",NACHRICHTEN
+plugin://plugin.video.vavooto/?name=NACHRICHTEN+(1)
+#EXTINF:-1 tvg-id="Nachrichten360.de" group-title="Normal" tvg-logo="",NACHRICHTEN 360
+plugin://plugin.video.vavooto/?name=NACHRICHTEN+360+(6)
+#EXTINF:-1 tvg-id="natgeo.de" group-title="Dokumentation" tvg-logo="",NAT GEO
+plugin://plugin.video.vavooto/?name=NAT+GEO+(1)
+#EXTINF:-1 tvg-id="NationalGeographicWild.de" group-title="Dokumentation" tvg-logo="https://eymarv.github.io/logos/natgeowild.png",NAT GEO WILD
+plugin://plugin.video.vavooto/?name=NAT+GEO+WILD+(1)
+#EXTINF:-1 tvg-id="natgeo.de" group-title="Normal" tvg-logo="",NATGEO
+plugin://plugin.video.vavooto/?name=NATGEO+HD+(1)
+#EXTINF:-1 tvg-id="NationalGeographic.de" group-title="Dokumentation" tvg-logo="https://eymarv.github.io/logos/nationalgeographic.png",NATIONAL GEOGRAPHIC
+plugin://plugin.video.vavooto/?name=NATIONAL+GEOGRAPHIC+(1)
+#EXTINF:-1 tvg-id="NbaTv.de" group-title="Normal" tvg-logo="",NBA TV
+plugin://plugin.video.vavooto/?name=NBA+TV+(1)
+#EXTINF:-1 tvg-id="NDRFernsehen.de" group-title="Öffentlich-rechtlich" tvg-logo="",NDR FERNSEHEN
+plugin://plugin.video.vavooto/?name=NDR+FERNSEHEN+(1)
+#EXTINF:-1 tvg-id="nick.de" group-title="Kinder" tvg-logo="https://eymarv.github.io/logos/nick.png",NICK
+plugin://plugin.video.vavooto/?name=NICK+HD+(1)
+#EXTINF:-1 tvg-id="NickJr.de" group-title="Kinder" tvg-logo="",NICK JR
+plugin://plugin.video.vavooto/?name=NICK+JR+(1)
+#EXTINF:-1 tvg-id="NickJr.de" group-title="Kinder" tvg-logo="",NICK JR.
+plugin://plugin.video.vavooto/?name=NICK+JR.+(1)
+#EXTINF:-1 tvg-id="NickJunior.de" group-title="Kinder" tvg-logo="https://eymarv.github.io/logos/nickjunior.png",NICK JUNIOR
+plugin://plugin.video.vavooto/?name=NICK+JUNIOR+(6)
+#EXTINF:-1 tvg-id="NickJr.de" group-title="Kinder" tvg-logo="",NICK.JR.
+plugin://plugin.video.vavooto/?name=NICK.JR.+(1)
+#EXTINF:-1 tvg-id="NickComedyCentralPlus1.de" group-title="Kinder" tvg-logo="",NICK/COMEDY CENTRAL+1
+plugin://plugin.video.vavooto/?name=NICK/COMEDY+CENTRAL+1+(1)
+#EXTINF:-1 tvg-id="Nickmtv.de" group-title="Kinder" tvg-logo="",NICK/MTV
+plugin://plugin.video.vavooto/?name=NICK/MTV+(1)
+#EXTINF:-1 tvg-id="NickComedyCentralPlus1.de" group-title="Kinder" tvg-logo="https://eymarv.github.io/logos/nickelodeon.png",NICKELODEON
+plugin://plugin.video.vavooto/?name=NICKELODEON+(1)
+#EXTINF:-1 tvg-id="Nicktoons.de" group-title="Kinder" tvg-logo="",NICKTOONS
+plugin://plugin.video.vavooto/?name=NICKTOONS+(1)
+#EXTINF:-1 tvg-id="NiederbayernTV.de" group-title="Normal" tvg-logo="",NIEDERBAYERN TV
+plugin://plugin.video.vavooto/?name=NIEDERBAYERN+TV+(7)
+#EXTINF:-1 tvg-id="NiederbayernTVDeggendorfStraubing.de" group-title="Normal" tvg-logo="",NIEDERBAYERN TV DEGGENDORF & STRAUBING
+plugin://plugin.video.vavooto/?name=NIEDERBAYERN+TV+DEGGENDORF+&+STRAUBING+(6)
+#EXTINF:-1 tvg-id="NiederbayernTVLandshut.de" group-title="Normal" tvg-logo="",NIEDERBAYERN TV LANDSHUT
+plugin://plugin.video.vavooto/?name=NIEDERBAYERN+TV+LANDSHUT+(6)
+#EXTINF:-1 tvg-id="NiederbayernTVPassau.de" group-title="Normal" tvg-logo="",NIEDERBAYERN TV PASSAU
+plugin://plugin.video.vavooto/?name=NIEDERBAYERN+TV+PASSAU+(6)
+#EXTINF:-1 tvg-id="NiederbayernTVSatellit.de" group-title="Normal" tvg-logo="",NIEDERBAYERN TV SATELLIT
+plugin://plugin.video.vavooto/?name=NIEDERBAYERN+TV+SATELLIT+(6)
+#EXTINF:-1 tvg-id="Nitro.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/nitro.png",NITRO
+plugin://plugin.video.vavooto/?name=NITRO+(6)
+#EXTINF:-1 tvg-id="noa4Hamburg.de" group-title="Normal" tvg-logo="",NOA 4 HAMBURG
+plugin://plugin.video.vavooto/?name=NOA+4+HAMBURG+(6)
+#EXTINF:-1 tvg-id="noa4Norderstedt.de" group-title="Normal" tvg-logo="",NOA 4 NORDERSTEDT
+plugin://plugin.video.vavooto/?name=NOA+4+NORDERSTEDT+(6)
+#EXTINF:-1 tvg-id="NowGlobal.de" group-title="Normal" tvg-logo="",NOW GLOBAL
+plugin://plugin.video.vavooto/?name=NOW+GLOBAL+(6)
+#EXTINF:-1 tvg-id="NRWision.de" group-title="Normal" tvg-logo="",NRWISION
+plugin://plugin.video.vavooto/?name=NRWISION+(6)
+#EXTINF:-1 tvg-id="ntv.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/ntv.png",NTV
+plugin://plugin.video.vavooto/?name=NTV+(1)
+#EXTINF:-1 tvg-id="OberlausitzTV.de" group-title="Normal" tvg-logo="",OBERLAUSITZ TV
+plugin://plugin.video.vavooto/?name=OBERLAUSITZ+TV+(7)
+#EXTINF:-1 tvg-id="OberpfalzTV.de" group-title="Normal" tvg-logo="",OBERPFALZ TV
+plugin://plugin.video.vavooto/?name=OBERPFALZ+TV+(7)
+#EXTINF:-1 tvg-id="OffenerKanalMagdeburg.de" group-title="Normal" tvg-logo="",OFFENER KANAL MAGDEBURG
+plugin://plugin.video.vavooto/?name=OFFENER+KANAL+MAGDEBURG+(6)
+#EXTINF:-1 tvg-id="OKDessau.de" group-title="Normal" tvg-logo="",OK DESSAU
+plugin://plugin.video.vavooto/?name=OK+DESSAU+(6)
+#EXTINF:-1 tvg-id="OKFlensburg.de" group-title="Normal" tvg-logo="",OK FLENSBURG
+plugin://plugin.video.vavooto/?name=OK+FLENSBURG+(6)
+#EXTINF:-1 tvg-id="OKKiel.de" group-title="Normal" tvg-logo="",OK KIEL
+plugin://plugin.video.vavooto/?name=OK+KIEL+(6)
+#EXTINF:-1 tvg-id="OkMerseburg.de" group-title="Normal" tvg-logo="",OK MERSEBURG
+plugin://plugin.video.vavooto/?name=OK+MERSEBURG+(6)
+#EXTINF:-1 tvg-id="OKSalzwedel.de" group-title="Normal" tvg-logo="",OK SALZWEDEL
+plugin://plugin.video.vavooto/?name=OK+SALZWEDEL+(6)
+#EXTINF:-1 tvg-id="OKStendal.de" group-title="Normal" tvg-logo="",OK STENDAL
+plugin://plugin.video.vavooto/?name=OK+STENDAL+(6)
+#EXTINF:-1 tvg-id="OKWeinstrasseNeustadt.de" group-title="Normal" tvg-logo="",OK WEINSTRASSE
+plugin://plugin.video.vavooto/?name=OK+WEINSTRASSE+(6)
+#EXTINF:-1 tvg-id="OKWernigerode.de" group-title="Normal" tvg-logo="",OK WERNIGERODE
+plugin://plugin.video.vavooto/?name=OK+WERNIGERODE+(6)
+#EXTINF:-1 tvg-id="OK4.de" group-title="Normal" tvg-logo="",OK4
+plugin://plugin.video.vavooto/?name=OK4+(6)
+#EXTINF:-1 tvg-id="Okd.de" group-title="Normal" tvg-logo="",OKD
+plugin://plugin.video.vavooto/?name=OKD+(6)
+#EXTINF:-1 tvg-id="One1MusicTv.de" group-title="Normal" tvg-logo="",ONE 1 MUSIC TV
+plugin://plugin.video.vavooto/?name=ONE+1+MUSIC+TV+(6)
+#EXTINF:-1 tvg-id="OneMusic.de" group-title="Normal" tvg-logo="",ONE MUSIC
+plugin://plugin.video.vavooto/?name=ONE+MUSIC+(7)
+#EXTINF:-1 tvg-id="OneTerra.de" group-title="Normal" tvg-logo="",ONE TERRA
+plugin://plugin.video.vavooto/?name=ONE+TERRA+(6)
+#EXTINF:-1 tvg-id="one.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/one.png",ONEBY
+plugin://plugin.video.vavooto/?name=ONEBY+(1)
+#EXTINF:-1 tvg-id="ORFIII.at" group-title="Österreich" tvg-logo="",ORF III
+plugin://plugin.video.vavooto/?name=ORF+III+(1)
+#EXTINF:-1 tvg-id="ORFSportPlus.at" group-title="Österreich" tvg-logo="https://eymarv.github.io/logos/orfsportplus.png",ORF SPORT
+plugin://plugin.video.vavooto/?name=ORF+SPORT+(1)
+#EXTINF:-1 tvg-id="ORFSportPlus.at" group-title="Österreich" tvg-logo="https://eymarv.github.io/logos/orfsportplus.png",ORF SPORT+
+plugin://plugin.video.vavooto/?name=ORF+SPORT++(6)
+#EXTINF:-1 tvg-id="ORF1.at" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/orf1.png",ORF1
+plugin://plugin.video.vavooto/?name=ORF1+RAW+(1)
+#EXTINF:-1 tvg-id="OutTv.de" group-title="Normal" tvg-logo="",OUT TV
+plugin://plugin.video.vavooto/?name=OUT+TV+(6)
+#EXTINF:-1 tvg-id="ParamountNetwork.de" group-title="Filme & Serien" tvg-logo="",PARAMOUNT NETWORK
+plugin://plugin.video.vavooto/?name=PARAMOUNT+NETWORK+(1)
+#EXTINF:-1 tvg-id="Paranormal.de" group-title="Normal" tvg-logo="",PARANORMAL
+plugin://plugin.video.vavooto/?name=PARANORMAL+(6)
+#EXTINF:-1 tvg-id="PearlTvShop.de" group-title="Shopping" tvg-logo="",PEARL TV SHOP
+plugin://plugin.video.vavooto/?name=PEARL+TV+SHOP+(1)
+#EXTINF:-1 tvg-id="PeerTvSdtirol.de" group-title="Normal" tvg-logo="",PEER TV SÜDTIROL
+plugin://plugin.video.vavooto/?name=PEER+TV+SÜDTIROL+(6)
+#EXTINF:-1 tvg-id="PjMasks.de" group-title="Normal" tvg-logo="",PJ MASKS
+plugin://plugin.video.vavooto/?name=PJ+MASKS+(1)
+#EXTINF:-1 tvg-id="Planet.de" group-title="Dokumentation" tvg-logo="",PLANET
+plugin://plugin.video.vavooto/?name=PLANET+(6)
+#EXTINF:-1 tvg-id="PlutoTvMtv.de" group-title="Normal" tvg-logo="",PLUTO TV MTV
+plugin://plugin.video.vavooto/?name=PLUTO+TV+MTV+(6)
+#EXTINF:-1 tvg-id="PlutoTvN24Doku.de" group-title="Normal" tvg-logo="",PLUTO TV N24 DOKU
+plugin://plugin.video.vavooto/?name=PLUTO+TV+N24+DOKU+(6)
+#EXTINF:-1 tvg-id="PopcornSelect1.de" group-title="Normal" tvg-logo="",POPCORN SELECT 1
+plugin://plugin.video.vavooto/?name=POPCORN+SELECT+1+(6)
+#EXTINF:-1 tvg-id="PopcornSelect3.de" group-title="Normal" tvg-logo="",POPCORN SELECT 3
+plugin://plugin.video.vavooto/?name=POPCORN+SELECT+3+(6)
+#EXTINF:-1 tvg-id="PopcornSelect4.de" group-title="Normal" tvg-logo="",POPCORN SELECT 4
+plugin://plugin.video.vavooto/?name=POPCORN+SELECT+4+(6)
+#EXTINF:-1 tvg-id="PopcornSelect5.de" group-title="Normal" tvg-logo="",POPCORN SELECT 5
+plugin://plugin.video.vavooto/?name=POPCORN+SELECT+5+(6)
+#EXTINF:-1 tvg-id="PopcornSelect7.de" group-title="Normal" tvg-logo="",POPCORN SELECT 7
+plugin://plugin.video.vavooto/?name=POPCORN+SELECT+7+(6)
+#EXTINF:-1 tvg-id="PopcornSelect9.de" group-title="Normal" tvg-logo="",POPCORN SELECT 9
+plugin://plugin.video.vavooto/?name=POPCORN+SELECT+9+(6)
+#EXTINF:-1 tvg-id="PrimeEventInfo.de" group-title="Normal" tvg-logo="",PRIME EVENT INFO
+plugin://plugin.video.vavooto/?name=PRIME+EVENT+INFO+(6)
+#EXTINF:-1 tvg-id="ProSieben.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/pro7.png",PRO 7
+plugin://plugin.video.vavooto/?name=PRO+7+(7)
+#EXTINF:-1 tvg-id="Pro7Fun.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/pro7fun.png",PRO 7 FUN
+plugin://plugin.video.vavooto/?name=PRO+7+FUN+(7)
+#EXTINF:-1 tvg-id="Pro7Maxx.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/pro7maxx.png",PRO 7 MAXX
+plugin://plugin.video.vavooto/?name=PRO+7+MAXX+(7)
+#EXTINF:-1 tvg-id="ProSieben.de" group-title="Normal" tvg-logo="",PRO SIEBEN
+plugin://plugin.video.vavooto/?name=PRO+SIEBEN+RAW+(1)
+#EXTINF:-1 tvg-id="prosiebenfun.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/pro7fun.png",PRO7 FUN
+plugin://plugin.video.vavooto/?name=PRO7+FUN+HD+(1)
+#EXTINF:-1 tvg-id="pro7.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/pro7.png",PRO7 MAXX
+plugin://plugin.video.vavooto/?name=PRO7+MAXX+(1)
+#EXTINF:-1 tvg-id="Pro7MaxxAustria.de" group-title="Normal" tvg-logo="",PRO7 MAXX AUSTRIA
+plugin://plugin.video.vavooto/?name=PRO7+MAXX+AUSTRIA+(1)
+#EXTINF:-1 tvg-id="ProSieben.de" group-title="Privates Deutschland" tvg-logo="",PROSIEBEN
+plugin://plugin.video.vavooto/?name=PROSIEBEN+(1)
+#EXTINF:-1 tvg-id="ProSiebenFun.de" group-title="Privates Deutschland" tvg-logo="",PROSIEBEN FUN
+plugin://plugin.video.vavooto/?name=PROSIEBEN+FUN+(6)
+#EXTINF:-1 tvg-id="ProSiebenMaxx.de" group-title="Privates Deutschland" tvg-logo="",PROSIEBEN MAXX
+plugin://plugin.video.vavooto/?name=PROSIEBEN+MAXX+(1)
+#EXTINF:-1 tvg-id="Puls4Austria.de" group-title="Österreich" tvg-logo="",PULS 4 AUSTRIA
+plugin://plugin.video.vavooto/?name=PULS+4+AUSTRIA+(1)
+#EXTINF:-1 tvg-id="Punktum.de" group-title="Normal" tvg-logo="",PUNKTUM
+plugin://plugin.video.vavooto/?name=PUNKTUM+(6)
+#EXTINF:-1 tvg-id="QVC.de" group-title="Shopping" tvg-logo="https://eymarv.github.io/logos/qvc.png",QVC
+plugin://plugin.video.vavooto/?name=QVC+(7)
+#EXTINF:-1 tvg-id="QvcLive.de" group-title="Shopping" tvg-logo="",QVC LIVE
+plugin://plugin.video.vavooto/?name=QVC+LIVE+(6)
+#EXTINF:-1 tvg-id="QVCStyle.de" group-title="Shopping" tvg-logo="",QVC STYLE
+plugin://plugin.video.vavooto/?name=QVC+STYLE+(6)
+#EXTINF:-1 tvg-id="QVCZwei.de" group-title="Shopping" tvg-logo="",QVC ZWEI
+plugin://plugin.video.vavooto/?name=QVC+ZWEI+(7)
+#EXTINF:-1 tvg-id="RadioBremenFernsehen.de" group-title="Normal" tvg-logo="",RADIO BREMEN FERNSEHEN
+plugin://plugin.video.vavooto/?name=RADIO+BREMEN+FERNSEHEN+(6)
+#EXTINF:-1 tvg-id="RadioWaserTvBremen.de" group-title="Normal" tvg-logo="",RADIO WASER TV BREMEN
+plugin://plugin.video.vavooto/?name=RADIO+WASER+TV+BREMEN+(6)
+#EXTINF:-1 tvg-id="RakutenTvActionMoviesGermany.de" group-title="Normal" tvg-logo="",RAKUTEN TV ACTION MOVIES GERMANY
+plugin://plugin.video.vavooto/?name=RAKUTEN+TV+ACTION+MOVIES+GERMANY+(6)
+#EXTINF:-1 tvg-id="RAN1.de" group-title="Normal" tvg-logo="",RAN 1
+plugin://plugin.video.vavooto/?name=RAN+1+(6)
+#EXTINF:-1 tvg-id="RBW.de" group-title="Normal" tvg-logo="",RBW
+plugin://plugin.video.vavooto/?name=RBW+(7)
+#EXTINF:-1 tvg-id="RedBullTV.at" group-title="Normal" tvg-logo="",RED BULL TV
+plugin://plugin.video.vavooto/?name=RED+BULL+TV+(1)
+#EXTINF:-1 tvg-id="RegioTv.de" group-title="Normal" tvg-logo="",REGIO TV
+plugin://plugin.video.vavooto/?name=REGIO+TV+(7)
+#EXTINF:-1 tvg-id="RegioTVBodensee.de" group-title="Normal" tvg-logo="",REGIO TV BODENSEE
+plugin://plugin.video.vavooto/?name=REGIO+TV+BODENSEE+(6)
+#EXTINF:-1 tvg-id="RegioTVStuttgart.de" group-title="Normal" tvg-logo="",REGIO TV STUTTGART
+plugin://plugin.video.vavooto/?name=REGIO+TV+STUTTGART+(6)
+#EXTINF:-1 tvg-id="RennsteigTV.de" group-title="Normal" tvg-logo="",RENNSTEIG TV
+plugin://plugin.video.vavooto/?name=RENNSTEIG+TV+(7)
+#EXTINF:-1 tvg-id="RFH.de" group-title="Normal" tvg-logo="",RFH
+plugin://plugin.video.vavooto/?name=RFH+(6)
+#EXTINF:-1 tvg-id="RfhTv.de" group-title="Normal" tvg-logo="",RFH TV
+plugin://plugin.video.vavooto/?name=RFH+TV+(7)
+#EXTINF:-1 tvg-id="RFO.de" group-title="Normal" tvg-logo="",RFO
+plugin://plugin.video.vavooto/?name=RFO+(7)
+#EXTINF:-1 tvg-id="RfoRosenheim.de" group-title="Normal" tvg-logo="",RFO ROSENHEIM
+plugin://plugin.video.vavooto/?name=RFO+ROSENHEIM+(6)
+#EXTINF:-1 tvg-id="RheinMainTV.de" group-title="Normal" tvg-logo="",RHEINMAIN TV
+plugin://plugin.video.vavooto/?name=RHEINMAIN+TV+(6)
+#EXTINF:-1 tvg-id="RiC.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/ric.png",RIC
+plugin://plugin.video.vavooto/?name=RIC+(6)
+#EXTINF:-1 tvg-id="RiverMonsters.de" group-title="Normal" tvg-logo="",RIVER MONSTERS
+plugin://plugin.video.vavooto/?name=RIVER+MONSTERS+(6)
+#EXTINF:-1 tvg-id="RNF.de" group-title="Normal" tvg-logo="",RNF
+plugin://plugin.video.vavooto/?name=RNF+(1)
+#EXTINF:-1 tvg-id="RockyChannel.de" group-title="Normal" tvg-logo="",ROCKY CHANNEL
+plugin://plugin.video.vavooto/?name=ROCKY+CHANNEL+(6)
+#EXTINF:-1 tvg-id="RomanceTV.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/romancetv.png",ROMANCE TV
+plugin://plugin.video.vavooto/?name=ROMANCE+TV+(1)
+#EXTINF:-1 tvg-id="RTDE.de" group-title="Normal" tvg-logo="",RT
+plugin://plugin.video.vavooto/?name=RT+DE+(6)
+#EXTINF:-1 tvg-id="rtl.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/rtl.png",RTL AUSTRIA
+plugin://plugin.video.vavooto/?name=RTL+AUSTRIA+(1)
+#EXTINF:-1 tvg-id="RtlComedy.de" group-title="Privates Deutschland" tvg-logo="",RTL COMEDY
+plugin://plugin.video.vavooto/?name=RTL+COMEDY+(6)
+#EXTINF:-1 tvg-id="RTLCrime.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/rtlcrime.png",RTL CRIME
+plugin://plugin.video.vavooto/?name=RTL+CRIME+(1)
+#EXTINF:-1 tvg-id="RTLLiving.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/rtlliving.png",RTL LIVING
+plugin://plugin.video.vavooto/?name=RTL+LIVING+(1)
+#EXTINF:-1 tvg-id="RtlLuxembourg2.de" group-title="Privates Deutschland" tvg-logo="",RTL LUXEMBOURG 2
+plugin://plugin.video.vavooto/?name=RTL+LUXEMBOURG+2+(7)
+#EXTINF:-1 tvg-id="Nitro.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/nitro.png",RTL NITRO
+plugin://plugin.video.vavooto/?name=RTL+NITRO+(7)
+#EXTINF:-1 tvg-id="RTLPassion.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/rtlpassion.png",RTL PASSION
+plugin://plugin.video.vavooto/?name=RTL+PASSION+(1)
+#EXTINF:-1 tvg-id="rtlpassion.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/rtlpassion.png",RTL PLUS AUSTRIA
+plugin://plugin.video.vavooto/?name=RTL+PLUS+AUSTRIA+(1)
+#EXTINF:-1 tvg-id="RtlShine.de" group-title="Privates Deutschland" tvg-logo="",RTL SHINE
+plugin://plugin.video.vavooto/?name=RTL+SHINE+(6)
+#EXTINF:-1 tvg-id="RtlShoppingQueen.de" group-title="Privates Deutschland" tvg-logo="",RTL SHOPPING QUEEN
+plugin://plugin.video.vavooto/?name=RTL+SHOPPING+QUEEN+(6)
+#EXTINF:-1 tvg-id="RTLup.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/rtlup.png",RTL UP
+plugin://plugin.video.vavooto/?name=RTL+UP+(7)
+#EXTINF:-1 tvg-id="RTLZwei.de" group-title="Privates Deutschland" tvg-logo="",RTL ZWEI
+plugin://plugin.video.vavooto/?name=RTL+ZWEI+(6)
+#EXTINF:-1 tvg-id="RtlEvent1.de" group-title="Privates Deutschland" tvg-logo="",RTL+ EVENT 1
+plugin://plugin.video.vavooto/?name=RTL++EVENT+1+(6)
+#EXTINF:-1 tvg-id="RtlEvent10.de" group-title="Privates Deutschland" tvg-logo="",RTL+ EVENT 10
+plugin://plugin.video.vavooto/?name=RTL++EVENT+10+(6)
+#EXTINF:-1 tvg-id="RtlEvent4.de" group-title="Privates Deutschland" tvg-logo="",RTL+ EVENT 4
+plugin://plugin.video.vavooto/?name=RTL++EVENT+4+(6)
+#EXTINF:-1 tvg-id="RtlEvent7.de" group-title="Privates Deutschland" tvg-logo="",RTL+ EVENT 7
+plugin://plugin.video.vavooto/?name=RTL++EVENT+7+(6)
+#EXTINF:-1 tvg-id="RtlHundkatzemaus.de" group-title="Privates Deutschland" tvg-logo="",RTL+ HUNDKATZEMAUS
+plugin://plugin.video.vavooto/?name=RTL++HUNDKATZEMAUS+(6)
+#EXTINF:-1 tvg-id="RtlLive2.de" group-title="Privates Deutschland" tvg-logo="",RTL+ LIVE 2
+plugin://plugin.video.vavooto/?name=RTL++LIVE+2+(1)
+#EXTINF:-1 tvg-id="RtlLive3.de" group-title="Privates Deutschland" tvg-logo="",RTL+ LIVE 3
+plugin://plugin.video.vavooto/?name=RTL++LIVE+3+(1)
+#EXTINF:-1 tvg-id="RtlLive4.de" group-title="Privates Deutschland" tvg-logo="",RTL+ LIVE 4
+plugin://plugin.video.vavooto/?name=RTL++LIVE+4+(1)
+#EXTINF:-1 tvg-id="RtlLive5.de" group-title="Privates Deutschland" tvg-logo="",RTL+ LIVE 5
+plugin://plugin.video.vavooto/?name=RTL++LIVE+5+(1)
+#EXTINF:-1 tvg-id="RtlLive6.de" group-title="Privates Deutschland" tvg-logo="",RTL+ LIVE 6
+plugin://plugin.video.vavooto/?name=RTL++LIVE+6+(1)
+#EXTINF:-1 tvg-id="rtl2.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/rtl2.png",RTL2 AUSTRIA
+plugin://plugin.video.vavooto/?name=RTL2+AUSTRIA+(1)
+#EXTINF:-1 tvg-id="rtl2.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/rtl2.png",RTLII
+plugin://plugin.video.vavooto/?name=RTLII+HEVC+(1)
+#EXTINF:-1 tvg-id="RTLup.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/rtlup.png",RTLUP
+plugin://plugin.video.vavooto/?name=RTLUP+HD+(1)
+#EXTINF:-1 tvg-id="RTLZwei.de" group-title="Privates Deutschland" tvg-logo="",RTLZWEI
+plugin://plugin.video.vavooto/?name=RTLZWEI+(1)
+#EXTINF:-1 tvg-id="RWEErfurt.de" group-title="Normal" tvg-logo="",RWE ERFURT
+plugin://plugin.video.vavooto/?name=RWE+ERFURT+(6)
+#EXTINF:-1 tvg-id="SkySport1.de" group-title="Normal" tvg-logo="",S. SPORT 1
+plugin://plugin.video.vavooto/?name=S.+SPORT+1+FHD+(1)
+#EXTINF:-1 tvg-id="SkySport10.de" group-title="Normal" tvg-logo="",S. SPORT 10
+plugin://plugin.video.vavooto/?name=S.+SPORT+10+FHD+(1)
+#EXTINF:-1 tvg-id="SSport11.de" group-title="Normal" tvg-logo="",S. SPORT 11
+plugin://plugin.video.vavooto/?name=S.+SPORT+11+HD+(1)
+#EXTINF:-1 tvg-id="skysport2.de" group-title="Normal" tvg-logo="",S. SPORT 2
+plugin://plugin.video.vavooto/?name=S.+SPORT+2+HD+(1)
+#EXTINF:-1 tvg-id="skysport3.de" group-title="Normal" tvg-logo="",S. SPORT 3
+plugin://plugin.video.vavooto/?name=S.+SPORT+3+FHD+(MATCH+TIME)+(1)
+#EXTINF:-1 tvg-id="skysport4.de" group-title="Normal" tvg-logo="",S. SPORT 4
+plugin://plugin.video.vavooto/?name=S.+SPORT+4+FHD+(1)
+#EXTINF:-1 tvg-id="SkySport5.de" group-title="Normal" tvg-logo="",S. SPORT 5
+plugin://plugin.video.vavooto/?name=S.+SPORT+5+FHD+(1)
+#EXTINF:-1 tvg-id="skysport6.de" group-title="Normal" tvg-logo="",S. SPORT 6
+plugin://plugin.video.vavooto/?name=S.+SPORT+6+FHD+(1)
+#EXTINF:-1 tvg-id="skysport7.de" group-title="Normal" tvg-logo="",S. SPORT 7
+plugin://plugin.video.vavooto/?name=S.+SPORT+7+HD+(1)
+#EXTINF:-1 tvg-id="SkySport8.de" group-title="Normal" tvg-logo="",S. SPORT 8
+plugin://plugin.video.vavooto/?name=S.+SPORT+8+FHD+(1)
+#EXTINF:-1 tvg-id="SkySport9.de" group-title="Normal" tvg-logo="",S. SPORT 9
+plugin://plugin.video.vavooto/?name=S.+SPORT+9+FHD+(1)
+#EXTINF:-1 tvg-id="skysportmix.de" group-title="Normal" tvg-logo="",S. SPORT MIX
+plugin://plugin.video.vavooto/?name=S.+SPORT+MIX+FHD+(1)
+#EXTINF:-1 tvg-id="skysportnews.de" group-title="Normal" tvg-logo="",S. SPORT NEWS
+plugin://plugin.video.vavooto/?name=S.+SPORT+NEWS+HD+(1)
+#EXTINF:-1 tvg-id="skysportpremierleague.de" group-title="Normal" tvg-logo="",S. SPORT PREMIER LEAGUE
+plugin://plugin.video.vavooto/?name=S.+SPORT+PREMIER+LEAGUE+FHD+(1)
+#EXTINF:-1 tvg-id="skysporttennis.de" group-title="Normal" tvg-logo="",S. SPORT TENNIS
+plugin://plugin.video.vavooto/?name=S.+SPORT+TENNIS+FHD+(1)
+#EXTINF:-1 tvg-id="skysporttopevent.de" group-title="Normal" tvg-logo="",S. SPORT TOP EVENT
+plugin://plugin.video.vavooto/?name=S.+SPORT+TOP+EVENT+FHD+(1)
+#EXTINF:-1 tvg-id="SaarlandFernsehen1.de" group-title="Normal" tvg-logo="",SAARLAND FERNSEHEN 1
+plugin://plugin.video.vavooto/?name=SAARLAND+FERNSEHEN+1+(6)
+#EXTINF:-1 tvg-id="SaarlandFernsehen2.de" group-title="Normal" tvg-logo="",SAARLAND FERNSEHEN 2
+plugin://plugin.video.vavooto/?name=SAARLAND+FERNSEHEN+2+(6)
+#EXTINF:-1 tvg-id="SachsenEins.de" group-title="Normal" tvg-logo="",SACHSEN EINS
+plugin://plugin.video.vavooto/?name=SACHSEN+EINS+(6)
+#EXTINF:-1 tvg-id="SachsenFernsehen.de" group-title="Normal" tvg-logo="",SACHSEN FERNSEHEN
+plugin://plugin.video.vavooto/?name=SACHSEN+FERNSEHEN+(6)
+#EXTINF:-1 tvg-id="SachsenEins.de" group-title="Normal" tvg-logo="",SACHSENEINS
+plugin://plugin.video.vavooto/?name=SACHSENEINS+(7)
+#EXTINF:-1 tvg-id="SalveTV.de" group-title="Normal" tvg-logo="",SALVE TV
+plugin://plugin.video.vavooto/?name=SALVE+TV+(6)
+#EXTINF:-1 tvg-id="SAT1.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/sat1.png",SAT 1
+plugin://plugin.video.vavooto/?name=SAT+1+(6)
+#EXTINF:-1 tvg-id="SAT1emotions.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/sat1emotions.png",SAT 1 EMOTIONS
+plugin://plugin.video.vavooto/?name=SAT+1+EMOTIONS+(1)
+#EXTINF:-1 tvg-id="SAT1Gold.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/sat1gold.png",SAT 1 GOLD
+plugin://plugin.video.vavooto/?name=SAT+1+GOLD+(6)
+#EXTINF:-1 tvg-id="SAT1GoldAustria.at" group-title="Privates Deutschland" tvg-logo="",SAT 1 GOLD AUSTRIA
+plugin://plugin.video.vavooto/?name=SAT+1+GOLD+AUSTRIA+(1)
+#EXTINF:-1 tvg-id="SAT1.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/sat1.png",SAT.1
+plugin://plugin.video.vavooto/?name=SAT.1+HD+(1)
+#EXTINF:-1 tvg-id="SAT1emotions.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/sat1emotions.png",SAT.1 EMOTIONS
+plugin://plugin.video.vavooto/?name=SAT.1+EMOTIONS+(1)
+#EXTINF:-1 tvg-id="SAT1Gold.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/sat1gold.png",SAT.1 GOLD
+plugin://plugin.video.vavooto/?name=SAT.1+GOLD+(1)
+#EXTINF:-1 tvg-id="Seenluft24.de" group-title="Normal" tvg-logo="",SEENLUFT 24
+plugin://plugin.video.vavooto/?name=SEENLUFT+24+(7)
+#EXTINF:-1 tvg-id="Seenluft24.de" group-title="Normal" tvg-logo="",SEENLUFT24
+plugin://plugin.video.vavooto/?name=SEENLUFT24+(6)
+#EXTINF:-1 tvg-id="SenderNeuJerusalem.de" group-title="Normal" tvg-logo="",SENDER NEU JERUSALEM
+plugin://plugin.video.vavooto/?name=SENDER+NEU+JERUSALEM+(6)
+#EXTINF:-1 tvg-id="ServusTV.at" group-title="Österreich" tvg-logo="https://eymarv.github.io/logos/servustv.png",SERVUS TV
+plugin://plugin.video.vavooto/?name=SERVUS+TV+(6)
+#EXTINF:-1 tvg-id="ServusTVDeutschland.de" group-title="Österreich" tvg-logo="",SERVUSTV DEUTSCHLAND
+plugin://plugin.video.vavooto/?name=SERVUSTV+DEUTSCHLAND+HD+(1)
+#EXTINF:-1 tvg-id="ServustvOesterreich.de" group-title="Österreich" tvg-logo="",SERVUSTV OESTERREICH
+plugin://plugin.video.vavooto/?name=SERVUSTV+OESTERREICH+HD+(1)
+#EXTINF:-1 tvg-id="silverline.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/silverline.png",SILVERLINE
+plugin://plugin.video.vavooto/?name=SILVERLINE+(1)
+#EXTINF:-1 tvg-id="sixx.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/sixx.png",SIXX
+plugin://plugin.video.vavooto/?name=SIXX+(1)
+#EXTINF:-1 tvg-id="sonyentertainmenttv.de" group-title="Normal" tvg-logo="",SONLIFE (ENG)
+plugin://plugin.video.vavooto/?name=SONLIFE+(ENG)+(1)
+#EXTINF:-1 tvg-id="SonnenklarTV.de" group-title="Normal" tvg-logo="",SONNENKLAR TV
+plugin://plugin.video.vavooto/?name=SONNENKLAR+TV+(1)
+#EXTINF:-1 tvg-id="anixe.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/anixe.png",SONY ANIXE
+plugin://plugin.video.vavooto/?name=SONY+ANIXE+(1)
+#EXTINF:-1 tvg-id="SonyAxn.de" group-title="Normal" tvg-logo="",SONY AXN
+plugin://plugin.video.vavooto/?name=SONY+AXN+(7)
+#EXTINF:-1 tvg-id="SonyAxn.de" group-title="Normal" tvg-logo="",SONY AXN (AXN BLACK)
+plugin://plugin.video.vavooto/?name=SONY+AXN+(AXN+BLACK)+(6)
+#EXTINF:-1 tvg-id="SonyAxn.de" group-title="Normal" tvg-logo="",SONY AXN (AXN WHITE)
+plugin://plugin.video.vavooto/?name=SONY+AXN+(AXN+WHITE)+(6)
+#EXTINF:-1 tvg-id="SonyChannel.de" group-title="Normal" tvg-logo="",SONY CHANNEL
+plugin://plugin.video.vavooto/?name=SONY+CHANNEL+(7)
+#EXTINF:-1 tvg-id="SparkleMovies.de" group-title="Normal" tvg-logo="",SPARKLE MOVIES
+plugin://plugin.video.vavooto/?name=SPARKLE+MOVIES+(6)
+#EXTINF:-1 tvg-id="SpiegelGeschichte.de" group-title="Dokumentation" tvg-logo="https://eymarv.github.io/logos/spiegelgeschichte.png",SPIEGEL GESCHICHTE
+plugin://plugin.video.vavooto/?name=SPIEGEL+GESCHICHTE+(1)
+#EXTINF:-1 tvg-id="SpiegelTvKonflikte.de" group-title="Dokumentation" tvg-logo="",SPIEGEL TV KONFLIKTE
+plugin://plugin.video.vavooto/?name=SPIEGEL+TV+KONFLIKTE+(6)
+#EXTINF:-1 tvg-id="CuriosityChannel.de" group-title="Dokumentation" tvg-logo="https://eymarv.github.io/logos/curiositychannel.png",SPIEGEL TV WISSEN
+plugin://plugin.video.vavooto/?name=SPIEGEL+TV+WISSEN+(1)
+#EXTINF:-1 tvg-id="SpiegelWissen.de" group-title="Dokumentation" tvg-logo="",SPIEGEL WISSEN
+plugin://plugin.video.vavooto/?name=SPIEGEL+WISSEN+(7)
+#EXTINF:-1 tvg-id="Spongebob.de" group-title="Normal" tvg-logo="",SPONGEBOB
+plugin://plugin.video.vavooto/?name=SPONGEBOB+HD+(1)
+#EXTINF:-1 tvg-id="Sport1.de" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/sport1.png",SPORT 1
+plugin://plugin.video.vavooto/?name=SPORT+1+(6)
+#EXTINF:-1 tvg-id="SportdigitalFUSSBALL.de" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/sportdigital.png",SPORT DIGITAL
+plugin://plugin.video.vavooto/?name=SPORT+DIGITAL+(7)
+#EXTINF:-1 tvg-id="Sport1.de" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/sport1.png",SPORT1
+plugin://plugin.video.vavooto/?name=SPORT1+(1)
+#EXTINF:-1 tvg-id="Sport1.de" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/sport1.png",SPORT1+
+plugin://plugin.video.vavooto/?name=SPORT1++(7)
+#EXTINF:-1 tvg-id="Sportdigital1Plus.de" group-title="Sport" tvg-logo="",SPORTDIGITAL 1+
+plugin://plugin.video.vavooto/?name=SPORTDIGITAL+1++(6)
+#EXTINF:-1 tvg-id="sportdigital.de" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/sportdigital.png",SPORTDIGITAL FUSBALL
+plugin://plugin.video.vavooto/?name=SPORTDIGITAL+FUSBALL+HD+(1)
+#EXTINF:-1 tvg-id="SportdigitalFUSSBALL.de" group-title="Sport" tvg-logo="",SPORTDIGITAL FUSSBALL
+plugin://plugin.video.vavooto/?name=SPORTDIGITAL+FUSSBALL+(6)
+#EXTINF:-1 tvg-id="SportdigitallFussball.de" group-title="Sport" tvg-logo="",SPORTDIGITALL FUSSBALL
+plugin://plugin.video.vavooto/?name=SPORTDIGITALL+FUSSBALL+(7)
+#EXTINF:-1 tvg-id="Sr.de" group-title="Normal" tvg-logo="",SR
+plugin://plugin.video.vavooto/?name=SR+(7)
+#EXTINF:-1 tvg-id="SRFernsehen.de" group-title="Normal" tvg-logo="",SR FERNSEHEN
+plugin://plugin.video.vavooto/?name=SR+FERNSEHEN+(6)
+#EXTINF:-1 tvg-id="StarWarsChannel.de" group-title="Normal" tvg-logo="",STAR WARS CHANNEL
+plugin://plugin.video.vavooto/?name=STAR+WARS+CHANNEL+(6)
+#EXTINF:-1 tvg-id="StingrayClassica.de" group-title="Musik" tvg-logo="",STINGRAY CLASSICA
+plugin://plugin.video.vavooto/?name=STINGRAY+CLASSICA+(6)
+#EXTINF:-1 tvg-id="StingrayDjazz.de" group-title="Musik" tvg-logo="",STINGRAY DJAZZ
+plugin://plugin.video.vavooto/?name=STINGRAY+DJAZZ+(6)
+#EXTINF:-1 tvg-id="StingrayIconcerts.de" group-title="Musik" tvg-logo="",STINGRAY ICONCERTS
+plugin://plugin.video.vavooto/?name=STINGRAY+ICONCERTS+(6)
+#EXTINF:-1 tvg-id="RTLSuper.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/superrtl.png",SUPER RTL
+plugin://plugin.video.vavooto/?name=SUPER+RTL+(1)
+#EXTINF:-1 tvg-id="SWR3VisualRadio.de" group-title="Öffentlich-rechtlich" tvg-logo="",SWR 3 VISUAL RADIO
+plugin://plugin.video.vavooto/?name=SWR+3+VISUAL+RADIO+(6)
+#EXTINF:-1 tvg-id="swrsr.de" group-title="Öffentlich-rechtlich" tvg-logo="",SWR BW
+plugin://plugin.video.vavooto/?name=SWR+BW+HD+(1)
+#EXTINF:-1 tvg-id="SwrDasding908.de" group-title="Öffentlich-rechtlich" tvg-logo="",SWR DASDING 90.8
+plugin://plugin.video.vavooto/?name=SWR+DASDING+90.8+(6)
+#EXTINF:-1 tvg-id="SWRFernsehenHD.de" group-title="Öffentlich-rechtlich" tvg-logo="",SWR FERNSEHEN
+plugin://plugin.video.vavooto/?name=SWR+FERNSEHEN+(6)
+#EXTINF:-1 tvg-id="SYFY.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/syfy.png",SYFY
+plugin://plugin.video.vavooto/?name=SYFY+(6)
+#EXTINF:-1 tvg-id="tagesschau24.de" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/tagesschau24.png",TAGESSCHAU 24
+plugin://plugin.video.vavooto/?name=TAGESSCHAU+24+(1)
+#EXTINF:-1 tvg-id="tagesschau24.de" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/tagesschau24.png",TAGESSCHAU24
+plugin://plugin.video.vavooto/?name=TAGESSCHAU24+HD+(1)
+#EXTINF:-1 tvg-id="Teen.de" group-title="Normal" tvg-logo="",TEEN
+plugin://plugin.video.vavooto/?name=TEEN+(6)
+#EXTINF:-1 tvg-id="TELE5.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/tele5.png",TELE 5
+plugin://plugin.video.vavooto/?name=TELE+5+HEVC+(1)
+#EXTINF:-1 tvg-id="tele5.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/tele5.png",TELE 5 TV
+plugin://plugin.video.vavooto/?name=TELE+5+TV+(1)
+#EXTINF:-1 tvg-id="teltOwkanal.de" group-title="Normal" tvg-logo="",TELTOWKANAL
+plugin://plugin.video.vavooto/?name=TELTOWKANAL+(6)
+#EXTINF:-1 tvg-id="TerraMaterWILD.de" group-title="Normal" tvg-logo="",TERRA MATER WILD
+plugin://plugin.video.vavooto/?name=TERRA+MATER+WILD+(6)
+#EXTINF:-1 tvg-id="History.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/history.png",THE HISTORY CHANNEL
+plugin://plugin.video.vavooto/?name=THE+HISTORY+CHANNEL+(1)
+#EXTINF:-1 tvg-id="TheWickedTuna.de" group-title="Normal" tvg-logo="",THE WICKED TUNA
+plugin://plugin.video.vavooto/?name=THE+WICKED+TUNA+(6)
+#EXTINF:-1 tvg-id="TideTV.de" group-title="Normal" tvg-logo="",TIDE TV
+plugin://plugin.video.vavooto/?name=TIDE+TV+(6)
+#EXTINF:-1 tvg-id="WarnerTVComedy.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/warnertvcomedy.png",TNT COMEDY
+plugin://plugin.video.vavooto/?name=TNT+COMEDY+HD+(1)
+#EXTINF:-1 tvg-id="WarnerTVFilm.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/warnertvfilm.png",TNT FILM
+plugin://plugin.video.vavooto/?name=TNT+FILM+HD+(1)
+#EXTINF:-1 tvg-id="WarnerTVSerie.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/warnertvserie.png",TNT SERIE
+plugin://plugin.video.vavooto/?name=TNT+SERIE+HD+(1)
+#EXTINF:-1 tvg-id="Toggo.de" group-title="Kinder" tvg-logo="https://eymarv.github.io/logos/toggo.png",TOGGO
+plugin://plugin.video.vavooto/?name=TOGGO+(6)
+#EXTINF:-1 tvg-id="TopFilme.de" group-title="Normal" tvg-logo="",TOP FILME
+plugin://plugin.video.vavooto/?name=TOP+FILME+(6)
+#EXTINF:-1 tvg-id="TOPSERIEN.de" group-title="Normal" tvg-logo="",TOP SERIEN
+plugin://plugin.video.vavooto/?name=TOP+SERIEN+(6)
+#EXTINF:-1 tvg-id="TV.2.dk" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/tv2.png",TV 2
+plugin://plugin.video.vavooto/?name=TV+2+(1)
+#EXTINF:-1 tvg-id="TV.2/Bornholm.dk" group-title="Normal" tvg-logo="",TV 2 / BORNHOLM
+plugin://plugin.video.vavooto/?name=TV+2+/+BORNHOLM+(1)
+#EXTINF:-1 tvg-id="TV.2/Fyn.dk" group-title="Normal" tvg-logo="",TV 2 / FYN
+plugin://plugin.video.vavooto/?name=TV+2+/+FYN+(1)
+#EXTINF:-1 tvg-id="Tv2Midtvest.de" group-title="Normal" tvg-logo="",TV 2 / MIDT-VEST
+plugin://plugin.video.vavooto/?name=TV+2+/+MIDT-VEST+(1)
+#EXTINF:-1 tvg-id="Tv2Nord.de" group-title="Normal" tvg-logo="",TV 2 / NORD
+plugin://plugin.video.vavooto/?name=TV+2+/+NORD+(1)
+#EXTINF:-1 tvg-id="Tv2Syd.de" group-title="Normal" tvg-logo="",TV 2 / SYD
+plugin://plugin.video.vavooto/?name=TV+2+/+SYD+(1)
+#EXTINF:-1 tvg-id="Tv2St.de" group-title="Normal" tvg-logo="",TV 2 / ØST
+plugin://plugin.video.vavooto/?name=TV+2+/+ØST+(1)
+#EXTINF:-1 tvg-id="Tv2Stjylland.de" group-title="Normal" tvg-logo="",TV 2 / ØSTJYLLAND
+plugin://plugin.video.vavooto/?name=TV+2+/+ØSTJYLLAND+(1)
+#EXTINF:-1 tvg-id="TV.2.Charlie.dk" group-title="Normal" tvg-logo="",TV 2 CHARLIE
+plugin://plugin.video.vavooto/?name=TV+2+CHARLIE+(1)
+#EXTINF:-1 tvg-id="TV.2.Fri.dk" group-title="Normal" tvg-logo="",TV 2 FRI
+plugin://plugin.video.vavooto/?name=TV+2+FRI+(1)
+#EXTINF:-1 tvg-id="TV.2.News.dk" group-title="Normal" tvg-logo="",TV 2 NEWS
+plugin://plugin.video.vavooto/?name=TV+2+NEWS+(1)
+#EXTINF:-1 tvg-id="TV.2.Sport.dk" group-title="Normal" tvg-logo="",TV 2 SPORT
+plugin://plugin.video.vavooto/?name=TV+2+SPORT+(1)
+#EXTINF:-1 tvg-id="TVIngolstadt.de" group-title="Normal" tvg-logo="",TV INGOLSTADT
+plugin://plugin.video.vavooto/?name=TV+INGOLSTADT+(7)
+#EXTINF:-1 tvg-id="TVOberfranken.de" group-title="Normal" tvg-logo="",TV OBERFRANKEN
+plugin://plugin.video.vavooto/?name=TV+OBERFRANKEN+(6)
+#EXTINF:-1 tvg-id="TV3+.dk" group-title="Normal" tvg-logo="",TV3
+plugin://plugin.video.vavooto/?name=TV3+HD+(1)
+#EXTINF:-1 tvg-id="TV3.MAX.dk" group-title="Normal" tvg-logo="",TV3 MAX
+plugin://plugin.video.vavooto/?name=TV3+MAX+(1)
+#EXTINF:-1 tvg-id="TV3.SPORT.dk" group-title="Normal" tvg-logo="",TV3 SPORT
+plugin://plugin.video.vavooto/?name=TV3+SPORT+(1)
+#EXTINF:-1 tvg-id="TV3+.dk" group-title="Normal" tvg-logo="",TV3+
+plugin://plugin.video.vavooto/?name=TV3++HD+(1)
+#EXTINF:-1 tvg-id="TVA.de" group-title="Normal" tvg-logo="",TVA OSTBAYERN
+plugin://plugin.video.vavooto/?name=TVA+OSTBAYERN+(6)
+#EXTINF:-1 tvg-id="Uhd1ByAstra.de" group-title="Normal" tvg-logo="",UHD1 BY ASTRA
+plugin://plugin.video.vavooto/?name=UHD1+BY+ASTRA+(6)
+#EXTINF:-1 tvg-id="UniversalTV.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/universaltv.png",UNIVERSAL TV
+plugin://plugin.video.vavooto/?name=UNIVERSAL+TV+(6)
+#EXTINF:-1 tvg-id="V.film.action.dk" group-title="Normal" tvg-logo="",V FILM ACTION
+plugin://plugin.video.vavooto/?name=V+FILM+ACTION+(1)
+#EXTINF:-1 tvg-id="V.film.family.dk" group-title="Normal" tvg-logo="",V FILM FAMILY
+plugin://plugin.video.vavooto/?name=V+FILM+FAMILY+(1)
+#EXTINF:-1 tvg-id="V.film.hits.dk" group-title="Normal" tvg-logo="",V FILM HITS
+plugin://plugin.video.vavooto/?name=V+FILM+HITS+(1)
+#EXTINF:-1 tvg-id="V.film.premiere.dk" group-title="Normal" tvg-logo="",V FILM PREMIERE
+plugin://plugin.video.vavooto/?name=V+FILM+PREMIERE+(1)
+#EXTINF:-1 tvg-id="V.series.dk" group-title="Normal" tvg-logo="",V SERIES
+plugin://plugin.video.vavooto/?name=V+SERIES+(1)
+#EXTINF:-1 tvg-id="V.sport.golf.dk" group-title="Normal" tvg-logo="",V SPORT GOLF
+plugin://plugin.video.vavooto/?name=V+SPORT+GOLF+(1)
+#EXTINF:-1 tvg-id="discoverychannel.de" group-title="Normal" tvg-logo="",VF: DE: DISCOVERY
+plugin://plugin.video.vavooto/?name=VF:+DE:+DISCOVERY+HD+(1)
+#EXTINF:-1 tvg-id="natgeo.de" group-title="Normal" tvg-logo="",VF: DE: NATGEO
+plugin://plugin.video.vavooto/?name=VF:+DE:+NATGEO+HD+(1)
+#EXTINF:-1 tvg-id="natgeowild.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/natgeowild.png",VF: DE: NATGEO WILD
+plugin://plugin.video.vavooto/?name=VF:+DE:+NATGEO+WILD+HD+(1)
+#EXTINF:-1 tvg-id="Vh1Classic.de" group-title="Normal" tvg-logo="",VH1 CLASSIC
+plugin://plugin.video.vavooto/?name=VH1+CLASSIC+(1)
+#EXTINF:-1 tvg-id="Viasat.Explore.dk" group-title="Normal" tvg-logo="",VIASAT EXPLORE
+plugin://plugin.video.vavooto/?name=VIASAT+EXPLORE+(1)
+#EXTINF:-1 tvg-id="Viasat.Nature.dk" group-title="Normal" tvg-logo="",VIASAT NATURE
+plugin://plugin.video.vavooto/?name=VIASAT+NATURE+(1)
+#EXTINF:-1 tvg-id="VolksmusikTV.de" group-title="Normal" tvg-logo="",VOLKSMUSIK TV
+plugin://plugin.video.vavooto/?name=VOLKSMUSIK+TV+(6)
+#EXTINF:-1 tvg-id="vox.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/vox.png",VOX AUSTRIA
+plugin://plugin.video.vavooto/?name=VOX+AUSTRIA+(1)
+#EXTINF:-1 tvg-id="Voxup.de" group-title="Privates Deutschland" tvg-logo="https://eymarv.github.io/logos/voxup.png",VOXUP
+plugin://plugin.video.vavooto/?name=VOXUP+(1)
+#EXTINF:-1 tvg-id="Waidwerk.de" group-title="Normal" tvg-logo="",WAIDWERK
+plugin://plugin.video.vavooto/?name=WAIDWERK+(6)
+#EXTINF:-1 tvg-id="WaidwerkTV.at" group-title="Normal" tvg-logo="",WAIDWERK TV
+plugin://plugin.video.vavooto/?name=WAIDWERK+TV+(7)
+#EXTINF:-1 tvg-id="warnercomedy.de" group-title="Filme & Serien" tvg-logo="",WARNER COMEDY
+plugin://plugin.video.vavooto/?name=WARNER+COMEDY+(1)
+#EXTINF:-1 tvg-id="warnerfilm.de" group-title="Filme & Serien" tvg-logo="",WARNER FILM
+plugin://plugin.video.vavooto/?name=WARNER+FILM+(1)
+#EXTINF:-1 tvg-id="warnerserie.de" group-title="Filme & Serien" tvg-logo="",WARNER SERIE
+plugin://plugin.video.vavooto/?name=WARNER+SERIE+HD+(1)
+#EXTINF:-1 tvg-id="WarnerTVComedy.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/warnertvcomedy.png",WARNER TV COMEDY
+plugin://plugin.video.vavooto/?name=WARNER+TV+COMEDY+(6)
+#EXTINF:-1 tvg-id="WarnerTVFilm.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/warnertvfilm.png",WARNER TV FILM
+plugin://plugin.video.vavooto/?name=WARNER+TV+FILM+(6)
+#EXTINF:-1 tvg-id="WarnerTVSerie.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/warnertvserie.png",WARNER TV SERIE
+plugin://plugin.video.vavooto/?name=WARNER+TV+SERIE+(6)
+#EXTINF:-1 tvg-id="WDR1Live.de" group-title="Öffentlich-rechtlich" tvg-logo="",WDR 1 LIVE
+plugin://plugin.video.vavooto/?name=WDR+1+LIVE+(6)
+#EXTINF:-1 tvg-id="WdrFernsehenBielefeld.de" group-title="Öffentlich-rechtlich" tvg-logo="",WDR FERNSEHEN BIELEFELD
+plugin://plugin.video.vavooto/?name=WDR+FERNSEHEN+BIELEFELD+(6)
+#EXTINF:-1 tvg-id="WdrFernsehenDuisburg.de" group-title="Öffentlich-rechtlich" tvg-logo="",WDR FERNSEHEN DUISBURG
+plugin://plugin.video.vavooto/?name=WDR+FERNSEHEN+DUISBURG+(6)
+#EXTINF:-1 tvg-id="WedoMovies.de" group-title="Normal" tvg-logo="",WEDO MOVIES
+plugin://plugin.video.vavooto/?name=WEDO+MOVIES+(6)
+#EXTINF:-1 tvg-id="WedoSports.de" group-title="Normal" tvg-logo="",WEDO SPORTS
+plugin://plugin.video.vavooto/?name=WEDO+SPORTS+(6)
+#EXTINF:-1 tvg-id="4005" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/weltderwunder.png",WELT DER WUNDER
+plugin://plugin.video.vavooto/?name=WELT+DER+WUNDER+(1)
+#EXTINF:-1 tvg-id="WeltderWunderTV.de" group-title="Normal" tvg-logo="",WELT DER WUNDER TV
+plugin://plugin.video.vavooto/?name=WELT+DER+WUNDER+TV+(1)
+#EXTINF:-1 tvg-id="WELT.de" group-title="Normal" tvg-logo="https://eymarv.github.io/logos/welt.png",WELT/ N24
+plugin://plugin.video.vavooto/?name=WELT/+N24+HD+(1)
+#EXTINF:-1 tvg-id="Weltn24.de" group-title="Normal" tvg-logo="",WELT/N24
+plugin://plugin.video.vavooto/?name=WELT/N24+SD+(1)
+#EXTINF:-1 tvg-id="WettercomTV.de" group-title="Normal" tvg-logo="",WETTER.COM TV
+plugin://plugin.video.vavooto/?name=WETTER.COM+TV+(6)
+#EXTINF:-1 tvg-id="WettinTv.de" group-title="Normal" tvg-logo="",WETTIN TV
+plugin://plugin.video.vavooto/?name=WETTIN+TV+(6)
+#EXTINF:-1 tvg-id="WickedTuna.de" group-title="Normal" tvg-logo="",WICKED TUNA
+plugin://plugin.video.vavooto/?name=WICKED+TUNA+(6)
+#EXTINF:-1 tvg-id="WorldPokerTour.de" group-title="Normal" tvg-logo="",WORLD POKER TOUR
+plugin://plugin.video.vavooto/?name=WORLD+POKER+TOUR+(1)
+#EXTINF:-1 tvg-id="Wwe.de" group-title="Normal" tvg-logo="",WWE
+plugin://plugin.video.vavooto/?name=WWE+HD+(1)
+#EXTINF:-1 tvg-id="Xite.de" group-title="Normal" tvg-logo="",XITE
+plugin://plugin.video.vavooto/?name=XITE+(6)
+#EXTINF:-1 tvg-id="Yugioh.de" group-title="Normal" tvg-logo="",YU-GI-OH!
+plugin://plugin.video.vavooto/?name=YU-GI-OH!+(6)
+#EXTINF:-1 tvg-id="ZDFinfo.de" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/zdfinfo.png",ZDF INFO
+plugin://plugin.video.vavooto/?name=ZDF+INFO+(6)
+#EXTINF:-1 tvg-id="ZDFneo.de" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/zdfneo.png",ZDF NEO
+plugin://plugin.video.vavooto/?name=ZDF+NEO+(1)
+#EXTINF:-1 tvg-id="Film247Action.de" group-title="Special" tvg-logo="",FILM 24/7 ACTION
+plugin://plugin.video.vavooto/?name=FILM+24/7+ACTION+(1)
+#EXTINF:-1 tvg-id="Film247ArnoldSchwarzenegger.de" group-title="Special" tvg-logo="",FILM 24/7 ARNOLD SCHWARZENEGGER
+plugin://plugin.video.vavooto/?name=FILM+24/7+ARNOLD+SCHWARZENEGGER+(1)
+#EXTINF:-1 tvg-id="Film247Asterix.de" group-title="Special" tvg-logo="",FILM 24/7 ASTERIX
+plugin://plugin.video.vavooto/?name=FILM+24/7+ASTERIX+(1)
+#EXTINF:-1 tvg-id="Film247DieWildenKerle.de" group-title="Special" tvg-logo="",FILM 24/7 DIE WILDEN KERLE
+plugin://plugin.video.vavooto/?name=FILM+24/7+DIE+WILDEN+KERLE+(1)
+#EXTINF:-1 tvg-id="Film247Filme202351.de" group-title="Special" tvg-logo="",FILM 24/7 FILME 2023 5.1
+plugin://plugin.video.vavooto/?name=FILM+24/7+FILME+2023+5.1+(1)
+#EXTINF:-1 tvg-id="Film247FinalDestination.de" group-title="Special" tvg-logo="",FILM 24/7 FINAL DESTINATION
+plugin://plugin.video.vavooto/?name=FILM+24/7+FINAL+DESTINATION+(1)
+#EXTINF:-1 tvg-id="Film247JasonStatham.de" group-title="Special" tvg-logo="",FILM 24/7 JASON STATHAM
+plugin://plugin.video.vavooto/?name=FILM+24/7+JASON+STATHAM+(1)
+#EXTINF:-1 tvg-id="Film247JurassicPark.de" group-title="Special" tvg-logo="",FILM 24/7 JURASSIC PARK
+plugin://plugin.video.vavooto/?name=FILM+24/7+JURASSIC+PARK+(1)
+#EXTINF:-1 tvg-id="Film247Matrix.de" group-title="Special" tvg-logo="",FILM 24/7 MATRIX
+plugin://plugin.video.vavooto/?name=FILM+24/7+MATRIX+(1)
+#EXTINF:-1 tvg-id="Film247Netflix1.de" group-title="Special" tvg-logo="",FILM 24/7 NETFLIX 1
+plugin://plugin.video.vavooto/?name=FILM+24/7+NETFLIX+1+(1)
+#EXTINF:-1 tvg-id="Film247Netflix2.de" group-title="Special" tvg-logo="",FILM 24/7 NETFLIX 2
+plugin://plugin.video.vavooto/?name=FILM+24/7+NETFLIX+2+(1)
+#EXTINF:-1 tvg-id="Film247NetflixAction.de" group-title="Special" tvg-logo="",FILM 24/7 NETFLIX ACTION
+plugin://plugin.video.vavooto/?name=FILM+24/7+NETFLIX+ACTION+(1)
+#EXTINF:-1 tvg-id="Film247NetflixLove.de" group-title="Special" tvg-logo="",FILM 24/7 NETFLIX LOVE
+plugin://plugin.video.vavooto/?name=FILM+24/7+NETFLIX+LOVE+(1)
+#EXTINF:-1 tvg-id="Film247NetflixScifi.de" group-title="Special" tvg-logo="",FILM 24/7 NETFLIX SCI-FI
+plugin://plugin.video.vavooto/?name=FILM+24/7+NETFLIX+SCI-FI+(1)
+#EXTINF:-1 tvg-id="Film247NetflixThriller.de" group-title="Special" tvg-logo="",FILM 24/7 NETFLIX THRILLER
+plugin://plugin.video.vavooto/?name=FILM+24/7+NETFLIX+THRILLER+(1)
+#EXTINF:-1 tvg-id="Film247ScaryMovie.de" group-title="Special" tvg-logo="",FILM 24/7 SCARY MOVIE
+plugin://plugin.video.vavooto/?name=FILM+24/7+SCARY+MOVIE+(1)
+#EXTINF:-1 tvg-id="Film247Spacerace.de" group-title="Special" tvg-logo="",FILM 24/7 SPACERACE
+plugin://plugin.video.vavooto/?name=FILM+24/7+SPACERACE+(1)
+#EXTINF:-1 tvg-id="Film247StarTrek.de" group-title="Special" tvg-logo="",FILM 24/7 STAR TREK
+plugin://plugin.video.vavooto/?name=FILM+24/7+STAR+TREK+(1)
+#EXTINF:-1 tvg-id="Film247StarWars.de" group-title="Special" tvg-logo="",FILM 24/7 STAR WARS
+plugin://plugin.video.vavooto/?name=FILM+24/7+STAR+WARS+(1)
+#EXTINF:-1 tvg-id="Film247Xmen.de" group-title="Special" tvg-logo="",FILM 24/7 X-MEN
+plugin://plugin.video.vavooto/?name=FILM+24/7+X-MEN+(1)
+#EXTINF:-1 tvg-id="Serie2472BrokeGirls.de" group-title="Special" tvg-logo="",SERIE 24/7 2 BROKE GIRLS
+plugin://plugin.video.vavooto/?name=SERIE+24/7+2+BROKE+GIRLS+(1)
+#EXTINF:-1 tvg-id="Serie247Alf.de" group-title="Special" tvg-logo="",SERIE 24/7 ALF
+plugin://plugin.video.vavooto/?name=SERIE+24/7+ALF+(1)
+#EXTINF:-1 tvg-id="Serie247Ballers.de" group-title="Special" tvg-logo="",SERIE 24/7 BALLERS
+plugin://plugin.video.vavooto/?name=SERIE+24/7+BALLERS+(1)
+#EXTINF:-1 tvg-id="Serie247Banshee.de" group-title="Special" tvg-logo="",SERIE 24/7 BANSHEE
+plugin://plugin.video.vavooto/?name=SERIE+24/7+BANSHEE+(1)
+#EXTINF:-1 tvg-id="Serie247BattlestarGalactica.de" group-title="Special" tvg-logo="",SERIE 24/7 BATTLESTAR GALACTICA
+plugin://plugin.video.vavooto/?name=SERIE+24/7+BATTLESTAR+GALACTICA+(1)
+#EXTINF:-1 tvg-id="Serie247BlackMirror.de" group-title="Special" tvg-logo="",SERIE 24/7 BLACK MIRROR
+plugin://plugin.video.vavooto/?name=SERIE+24/7+BLACK+MIRROR+(1)
+#EXTINF:-1 tvg-id="Serie247Bridgerton.de" group-title="Special" tvg-logo="",SERIE 24/7 BRIDGERTON
+plugin://plugin.video.vavooto/?name=SERIE+24/7+BRIDGERTON+(1)
+#EXTINF:-1 tvg-id="Serie247DeadlyIslands.de" group-title="Special" tvg-logo="",SERIE 24/7 DEADLY ISLANDS
+plugin://plugin.video.vavooto/?name=SERIE+24/7+DEADLY+ISLANDS+(1)
+#EXTINF:-1 tvg-id="Serie247DieSchatzsucher.de" group-title="Special" tvg-logo="",SERIE 24/7 DIE SCHATZSUCHER
+plugin://plugin.video.vavooto/?name=SERIE+24/7+DIE+SCHATZSUCHER+(1)
+#EXTINF:-1 tvg-id="Serie247DieTudors.de" group-title="Special" tvg-logo="",SERIE 24/7 DIE TUDORS
+plugin://plugin.video.vavooto/?name=SERIE+24/7+DIE+TUDORS+(1)
+#EXTINF:-1 tvg-id="Serie247ElChapo.de" group-title="Special" tvg-logo="",SERIE 24/7 EL CHAPO
+plugin://plugin.video.vavooto/?name=SERIE+24/7+EL+CHAPO+(1)
+#EXTINF:-1 tvg-id="Serie247Formel1.de" group-title="Special" tvg-logo="",SERIE 24/7 FORMEL 1
+plugin://plugin.video.vavooto/?name=SERIE+24/7+FORMEL+1+(1)
+#EXTINF:-1 tvg-id="Serie247From.de" group-title="Special" tvg-logo="",SERIE 24/7 FROM
+plugin://plugin.video.vavooto/?name=SERIE+24/7+FROM+(1)
+#EXTINF:-1 tvg-id="Serie247FromDuskTillDown.de" group-title="Special" tvg-logo="",SERIE 24/7 FROM DUSK TILL DOWN
+plugin://plugin.video.vavooto/?name=SERIE+24/7+FROM+DUSK+TILL+DOWN+(1)
+#EXTINF:-1 tvg-id="Serie247GermanysNextTopmodel.de" group-title="Special" tvg-logo="",SERIE 24/7 GERMANYS NEXT TOPMODEL
+plugin://plugin.video.vavooto/?name=SERIE+24/7+GERMANYS+NEXT+TOPMODEL+(1)
+#EXTINF:-1 tvg-id="Serie247Gotham.de" group-title="Special" tvg-logo="",SERIE 24/7 GOTHAM
+plugin://plugin.video.vavooto/?name=SERIE+24/7+GOTHAM+(1)
+#EXTINF:-1 tvg-id="Serie247GummibRenbande.de" group-title="Special" tvg-logo="",SERIE 24/7 GUMMIB RENBANDE
+plugin://plugin.video.vavooto/?name=SERIE+24/7+GUMMIB+RENBANDE+(1)
+#EXTINF:-1 tvg-id="Serie247HRMalWerDaHMmert.de" group-title="Special" tvg-logo="",SERIE 24/7 H R MAL WER DA H MMERT
+plugin://plugin.video.vavooto/?name=SERIE+24/7+H+R+MAL+WER+DA+H+MMERT+(1)
+#EXTINF:-1 tvg-id="Serie247HausDesGeldes51.de" group-title="Special" tvg-logo="",SERIE 24/7 HAUS DES GELDES 5.1
+plugin://plugin.video.vavooto/?name=SERIE+24/7+HAUS+DES+GELDES+5.1+(1)
+#EXTINF:-1 tvg-id="Serie247ImmerWiederJim.de" group-title="Special" tvg-logo="",SERIE 24/7 IMMER WIEDER JIM
+plugin://plugin.video.vavooto/?name=SERIE+24/7+IMMER+WIEDER+JIM+(1)
+#EXTINF:-1 tvg-id="Serie247KommissarRex.de" group-title="Special" tvg-logo="",SERIE 24/7 KOMMISSAR REX
+plugin://plugin.video.vavooto/?name=SERIE+24/7+KOMMISSAR+REX+(1)
+#EXTINF:-1 tvg-id="Serie247Manifest.de" group-title="Special" tvg-logo="",SERIE 24/7 MANIFEST
+plugin://plugin.video.vavooto/?name=SERIE+24/7+MANIFEST+(1)
+#EXTINF:-1 tvg-id="Serie247MiamiVice.de" group-title="Special" tvg-logo="",SERIE 24/7 MIAMI VICE
+plugin://plugin.video.vavooto/?name=SERIE+24/7+MIAMI+VICE+(1)
+#EXTINF:-1 tvg-id="Serie247Paddington.de" group-title="Special" tvg-logo="",SERIE 24/7 PADDINGTON
+plugin://plugin.video.vavooto/?name=SERIE+24/7+PADDINGTON+(1)
+#EXTINF:-1 tvg-id="Serie247Scream.de" group-title="Special" tvg-logo="",SERIE 24/7 SCREAM
+plugin://plugin.video.vavooto/?name=SERIE+24/7+SCREAM+(1)
+#EXTINF:-1 tvg-id="Serie247Sense8.de" group-title="Special" tvg-logo="",SERIE 24/7 SENSE 8
+plugin://plugin.video.vavooto/?name=SERIE+24/7+SENSE+8+(1)
+#EXTINF:-1 tvg-id="Serie247Snowfall.de" group-title="Special" tvg-logo="",SERIE 24/7 SNOWFALL
+plugin://plugin.video.vavooto/?name=SERIE+24/7+SNOWFALL+(1)
+#EXTINF:-1 tvg-id="Serie247Southland.de" group-title="Special" tvg-logo="",SERIE 24/7 SOUTHLAND
+plugin://plugin.video.vavooto/?name=SERIE+24/7+SOUTHLAND+(1)
+#EXTINF:-1 tvg-id="Serie247Stromberg.de" group-title="Special" tvg-logo="",SERIE 24/7 STROMBERG
+plugin://plugin.video.vavooto/?name=SERIE+24/7+STROMBERG+(1)
+#EXTINF:-1 tvg-id="Serie247TheLincolnLawyer.de" group-title="Special" tvg-logo="",SERIE 24/7 THE LINCOLN LAWYER
+plugin://plugin.video.vavooto/?name=SERIE+24/7+THE+LINCOLN+LAWYER+(1)
+#EXTINF:-1 tvg-id="Serie247TheRookie.de" group-title="Special" tvg-logo="",SERIE 24/7 THE ROOKIE
+plugin://plugin.video.vavooto/?name=SERIE+24/7+THE+ROOKIE+(1)
+#EXTINF:-1 tvg-id="Serie247TopBoy.de" group-title="Special" tvg-logo="",SERIE 24/7 TOP BOY
+plugin://plugin.video.vavooto/?name=SERIE+24/7+TOP+BOY+(1)
+#EXTINF:-1 tvg-id="Serie247WerStiehltMirDieShow.de" group-title="Special" tvg-logo="",SERIE 24/7 WER STIEHLT MIR DIE SHOW
+plugin://plugin.video.vavooto/?name=SERIE+24/7+WER+STIEHLT+MIR+DIE+SHOW+(1)
+#EXTINF:-1 tvg-id="Serie247Yellowstone.de" group-title="Special" tvg-logo="",SERIE 24/7 YELLOWSTONE
+plugin://plugin.video.vavooto/?name=SERIE+24/7+YELLOWSTONE+(1)
+#EXTINF:-1 tvg-id="Dazn1Bar.de" group-title="Spam" tvg-logo="",DAZN 1 BAR
+plugin://plugin.video.vavooto/?name=DAZN+1+BAR+(6)
+#EXTINF:-1 tvg-id="Dazn2Bar.de" group-title="Spam" tvg-logo="",DAZN 2 BAR
+plugin://plugin.video.vavooto/?name=DAZN+2+BAR+(6)
+#EXTINF:-1 tvg-id="DaznBar2.de" group-title="Spam" tvg-logo="",DAZN BAR 2
+plugin://plugin.video.vavooto/?name=DAZN+BAR+2+FHD+(7)
+#EXTINF:-1 tvg-id="dazn1.de" group-title="Spam" tvg-logo="https://eymarv.github.io/logos/dazn1.png",DAZN EVENT 1
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+1+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent10.de" group-title="Spam" tvg-logo="",DAZN EVENT 10
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+10+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent11.de" group-title="Spam" tvg-logo="",DAZN EVENT 11
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+11+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent12.de" group-title="Spam" tvg-logo="",DAZN EVENT 12
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+12+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent13.de" group-title="Spam" tvg-logo="",DAZN EVENT 13
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+13+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent14.de" group-title="Spam" tvg-logo="",DAZN EVENT 14
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+14+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent15.de" group-title="Spam" tvg-logo="",DAZN EVENT 15
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+15+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent17.de" group-title="Spam" tvg-logo="",DAZN EVENT 17
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+17+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent2.de" group-title="Spam" tvg-logo="",DAZN EVENT 2
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+2+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent4.de" group-title="Spam" tvg-logo="",DAZN EVENT 4
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+4+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent5.de" group-title="Spam" tvg-logo="",DAZN EVENT 5
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+5+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent6.de" group-title="Spam" tvg-logo="",DAZN EVENT 6
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+6+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent7.de" group-title="Spam" tvg-logo="",DAZN EVENT 7
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+7+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent8.de" group-title="Spam" tvg-logo="",DAZN EVENT 8
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+8+HD+(1)
+#EXTINF:-1 tvg-id="DaznEvent9.de" group-title="Spam" tvg-logo="",DAZN EVENT 9
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+9+HD+(1)
+#EXTINF:-1 tvg-id="DaznEventInfo.de" group-title="Spam" tvg-logo="",DAZN EVENT INFO
+plugin://plugin.video.vavooto/?name=DAZN+EVENT+INFO+(6)
+#EXTINF:-1 tvg-id="DaznEvents1.de" group-title="Spam" tvg-logo="",DAZN EVENTS 1
+plugin://plugin.video.vavooto/?name=DAZN+EVENTS+1+(7)
+#EXTINF:-1 tvg-id="DaznEvents2.de" group-title="Spam" tvg-logo="",DAZN EVENTS 2
+plugin://plugin.video.vavooto/?name=DAZN+EVENTS+2+(7)
+#EXTINF:-1 tvg-id="DaznSport1.de" group-title="Spam" tvg-logo="",DAZN SPORT 1
+plugin://plugin.video.vavooto/?name=DAZN+SPORT+1+HD+(1)
+#EXTINF:-1 tvg-id="DaznSport2.de" group-title="Spam" tvg-logo="",DAZN SPORT 2
+plugin://plugin.video.vavooto/?name=DAZN+SPORT+2+HD+(1)
+#EXTINF:-1 tvg-id="DaznSportdigital.de" group-title="Spam" tvg-logo="",DAZN SPORTDIGITAL
+plugin://plugin.video.vavooto/?name=DAZN+SPORTDIGITAL+HD+(1)
+#EXTINF:-1 tvg-id="MagentaSport1.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 1
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+1+(1)
+#EXTINF:-1 tvg-id="MagentaSport10.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 10
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+10+(6)
+#EXTINF:-1 tvg-id="MagentaSport11.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 11
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+11+(6)
+#EXTINF:-1 tvg-id="MagentaSport12.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 12
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+12+(6)
+#EXTINF:-1 tvg-id="MagentaSport13.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 13
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+13+(6)
+#EXTINF:-1 tvg-id="MagentaSport14.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 14
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+14+(6)
+#EXTINF:-1 tvg-id="MagentaSport15.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 15
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+15+(6)
+#EXTINF:-1 tvg-id="MagentaSport16.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 16
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+16+(6)
+#EXTINF:-1 tvg-id="MagentaSport17.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 17
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+17+(6)
+#EXTINF:-1 tvg-id="MagentaSport18.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 18
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+18+(6)
+#EXTINF:-1 tvg-id="MagentaSport19.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 19
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+19+(6)
+#EXTINF:-1 tvg-id="MagentaSport2.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 2
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+2+(1)
+#EXTINF:-1 tvg-id="MagentaSport20.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 20
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+20+(6)
+#EXTINF:-1 tvg-id="MagentaSport3.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 3
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+3+(1)
+#EXTINF:-1 tvg-id="MagentaSport4.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 4
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+4+(1)
+#EXTINF:-1 tvg-id="MagentaSport5.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 5
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+5+(1)
+#EXTINF:-1 tvg-id="MagentaSport6.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 6
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+6+(1)
+#EXTINF:-1 tvg-id="MagentaSport7.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 7
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+7+(1)
+#EXTINF:-1 tvg-id="MagentaSport8.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 8
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+8+(1)
+#EXTINF:-1 tvg-id="MagentaSport9.de" group-title="Spam" tvg-logo="",MAGENTA SPORT 9
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+9+(1)
+#EXTINF:-1 tvg-id="MagentaSportGolf1.de" group-title="Spam" tvg-logo="",MAGENTA SPORT GOLF 1
+plugin://plugin.video.vavooto/?name=MAGENTA+SPORT+GOLF+1+(6)
+#EXTINF:-1 tvg-id="RtlSportEvent1.de" group-title="Spam" tvg-logo="",RTL+ SPORT EVENT 1
+plugin://plugin.video.vavooto/?name=RTL++SPORT+EVENT+1+(1)
+#EXTINF:-1 tvg-id="RtlSportEvent10.de" group-title="Spam" tvg-logo="",RTL+ SPORT EVENT 10
+plugin://plugin.video.vavooto/?name=RTL++SPORT+EVENT+10+(1)
+#EXTINF:-1 tvg-id="RtlSportEvent2.de" group-title="Spam" tvg-logo="",RTL+ SPORT EVENT 2
+plugin://plugin.video.vavooto/?name=RTL++SPORT+EVENT+2+(1)
+#EXTINF:-1 tvg-id="RtlSportEvent3.de" group-title="Spam" tvg-logo="",RTL+ SPORT EVENT 3
+plugin://plugin.video.vavooto/?name=RTL++SPORT+EVENT+3+(1)
+#EXTINF:-1 tvg-id="RtlSportEvent4.de" group-title="Spam" tvg-logo="",RTL+ SPORT EVENT 4
+plugin://plugin.video.vavooto/?name=RTL++SPORT+EVENT+4+(1)
+#EXTINF:-1 tvg-id="RtlSportEvent5.de" group-title="Spam" tvg-logo="",RTL+ SPORT EVENT 5
+plugin://plugin.video.vavooto/?name=RTL++SPORT+EVENT+5+(1)
+#EXTINF:-1 tvg-id="RtlSportEvent6.de" group-title="Spam" tvg-logo="",RTL+ SPORT EVENT 6
+plugin://plugin.video.vavooto/?name=RTL++SPORT+EVENT+6+(1)
+#EXTINF:-1 tvg-id="RtlSportEvent7.de" group-title="Spam" tvg-logo="",RTL+ SPORT EVENT 7
+plugin://plugin.video.vavooto/?name=RTL++SPORT+EVENT+7+(1)
+#EXTINF:-1 tvg-id="RtlSportEvent8.de" group-title="Spam" tvg-logo="",RTL+ SPORT EVENT 8
+plugin://plugin.video.vavooto/?name=RTL++SPORT+EVENT+8+(1)
+#EXTINF:-1 tvg-id="RtlSportEvent9.de" group-title="Spam" tvg-logo="",RTL+ SPORT EVENT 9
+plugin://plugin.video.vavooto/?name=RTL++SPORT+EVENT+9+(1)
+#EXTINF:-1 tvg-id="SkyBoxAbenteuer.de" group-title="Spam" tvg-logo="",SKY BOX ABENTEUER
+plugin://plugin.video.vavooto/?name=SKY+BOX+ABENTEUER+(6)
+#EXTINF:-1 tvg-id="SkyBoxAction.de" group-title="Spam" tvg-logo="",SKY BOX ACTION
+plugin://plugin.video.vavooto/?name=SKY+BOX+ACTION+(6)
+#EXTINF:-1 tvg-id="SkyBoxBollywood.de" group-title="Spam" tvg-logo="",SKY BOX BOLLYWOOD
+plugin://plugin.video.vavooto/?name=SKY+BOX+BOLLYWOOD+(6)
+#EXTINF:-1 tvg-id="SkyBoxDocu.de" group-title="Spam" tvg-logo="",SKY BOX DOCU
+plugin://plugin.video.vavooto/?name=SKY+BOX+DOCU+(6)
+#EXTINF:-1 tvg-id="SkyBoxDrama.de" group-title="Spam" tvg-logo="",SKY BOX DRAMA
+plugin://plugin.video.vavooto/?name=SKY+BOX+DRAMA+(6)
+#EXTINF:-1 tvg-id="SkyBoxFamilie.de" group-title="Spam" tvg-logo="",SKY BOX FAMILIE
+plugin://plugin.video.vavooto/?name=SKY+BOX+FAMILIE+(6)
+#EXTINF:-1 tvg-id="SkyBoxFantasy.de" group-title="Spam" tvg-logo="",SKY BOX FANTASY
+plugin://plugin.video.vavooto/?name=SKY+BOX+FANTASY+(6)
+#EXTINF:-1 tvg-id="SkyBoxHistorie.de" group-title="Spam" tvg-logo="",SKY BOX HISTORIE
+plugin://plugin.video.vavooto/?name=SKY+BOX+HISTORIE+(6)
+#EXTINF:-1 tvg-id="SkyBoxHorror.de" group-title="Spam" tvg-logo="",SKY BOX HORROR
+plugin://plugin.video.vavooto/?name=SKY+BOX+HORROR+(6)
+#EXTINF:-1 tvg-id="SkyBoxKarate.de" group-title="Spam" tvg-logo="",SKY BOX KARATE
+plugin://plugin.video.vavooto/?name=SKY+BOX+KARATE+(6)
+#EXTINF:-1 tvg-id="SkyBoxKomodie.de" group-title="Spam" tvg-logo="",SKY BOX KOMODIE
+plugin://plugin.video.vavooto/?name=SKY+BOX+KOMODIE+(6)
+#EXTINF:-1 tvg-id="SkyBoxKriegsfilm.de" group-title="Spam" tvg-logo="",SKY BOX KRIEGSFILM
+plugin://plugin.video.vavooto/?name=SKY+BOX+KRIEGSFILM+(6)
+#EXTINF:-1 tvg-id="SkyBoxKrimi.de" group-title="Spam" tvg-logo="",SKY BOX KRIMI
+plugin://plugin.video.vavooto/?name=SKY+BOX+KRIMI+(6)
+#EXTINF:-1 tvg-id="SkyBoxLiebesfilm.de" group-title="Spam" tvg-logo="",SKY BOX LIEBESFILM
+plugin://plugin.video.vavooto/?name=SKY+BOX+LIEBESFILM+(6)
+#EXTINF:-1 tvg-id="SkyBoxMystery.de" group-title="Spam" tvg-logo="",SKY BOX MYSTERY
+plugin://plugin.video.vavooto/?name=SKY+BOX+MYSTERY+(6)
+#EXTINF:-1 tvg-id="SkyBoxPremieren1.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 1
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+1+(6)
+#EXTINF:-1 tvg-id="SkyBoxPremieren10.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 10
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+10+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren11.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 11
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+11+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren12.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 12
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+12+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren13.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 13
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+13+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren14.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 14
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+14+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren15.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 15
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+15+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren16.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 16
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+16+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren17.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 17
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+17+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren18.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 18
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+18+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren19.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 19
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+19+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren2.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 2
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+2+(6)
+#EXTINF:-1 tvg-id="SkyBoxPremieren20.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 20
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+20+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren3.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 3
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+3+(6)
+#EXTINF:-1 tvg-id="SkyBoxPremieren4.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 4
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+4+(6)
+#EXTINF:-1 tvg-id="SkyBoxPremieren5.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 5
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+5+(6)
+#EXTINF:-1 tvg-id="SkyBoxPremieren6.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 6
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+6+(6)
+#EXTINF:-1 tvg-id="SkyBoxPremieren7.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 7
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+7+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren8.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 8
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+8+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxPremieren9.de" group-title="Spam" tvg-logo="",SKY BOX PREMIEREN 9
+plugin://plugin.video.vavooto/?name=SKY+BOX+PREMIEREN+9+HD+(1)
+#EXTINF:-1 tvg-id="SkyBoxScifi.de" group-title="Spam" tvg-logo="",SKY BOX SCI-FI
+plugin://plugin.video.vavooto/?name=SKY+BOX+SCI-FI+(6)
+#EXTINF:-1 tvg-id="SkyBoxThriller.de" group-title="Spam" tvg-logo="",SKY BOX THRILLER
+plugin://plugin.video.vavooto/?name=SKY+BOX+THRILLER+(6)
+#EXTINF:-1 tvg-id="SkyBoxWestern.de" group-title="Spam" tvg-logo="",SKY BOX WESTERN
+plugin://plugin.video.vavooto/?name=SKY+BOX+WESTERN+(6)
+#EXTINF:-1 tvg-id="SkyPremieren.de" group-title="Spam" tvg-logo="",SKY PREMIEREN
+plugin://plugin.video.vavooto/?name=SKY+PREMIEREN+(1)
+#EXTINF:-1 tvg-id="SkyPremieren24.de" group-title="Spam" tvg-logo="",SKY PREMIEREN 24
+plugin://plugin.video.vavooto/?name=SKY+PREMIEREN+24+HD+(1)
+#EXTINF:-1 tvg-id="SkySelect.de" group-title="Spam" tvg-logo="",SKY SELECT
+plugin://plugin.video.vavooto/?name=SKY+SELECT+(1)
+#EXTINF:-1 tvg-id="SkySelect06.de" group-title="Spam" tvg-logo="",SKY SELECT 06 4K (MULTIAUDIO)
+plugin://plugin.video.vavooto/?name=SKY+SELECT+06+4K+(MULTIAUDIO)+(7)
+#EXTINF:-1 tvg-id="SkySelect07.de" group-title="Spam" tvg-logo="",SKY SELECT 07 4K (MULTIAUDIO)
+plugin://plugin.video.vavooto/?name=SKY+SELECT+07+4K+(MULTIAUDIO)+(7)
+#EXTINF:-1 tvg-id="SkySelect08.de" group-title="Spam" tvg-logo="",SKY SELECT 08 4K (MULTIAUDIO)
+plugin://plugin.video.vavooto/?name=SKY+SELECT+08+4K+(MULTIAUDIO)+(7)
+#EXTINF:-1 tvg-id="SkySelect09.de" group-title="Spam" tvg-logo="",SKY SELECT 09 4K (MULTIAUDIO)
+plugin://plugin.video.vavooto/?name=SKY+SELECT+09+4K+(MULTIAUDIO)+(7)
+#EXTINF:-1 tvg-id="SkySelect1.de" group-title="Spam" tvg-logo="",SKY SELECT 1
+plugin://plugin.video.vavooto/?name=SKY+SELECT+1+(6)
+#EXTINF:-1 tvg-id="SkySelect1Box.de" group-title="Spam" tvg-logo="",SKY SELECT 1 BOX
+plugin://plugin.video.vavooto/?name=SKY+SELECT+1+BOX+(7)
+#EXTINF:-1 tvg-id="SkySelect10.de" group-title="Spam" tvg-logo="",SKY SELECT 10
+plugin://plugin.video.vavooto/?name=SKY+SELECT+10+(1)
+#EXTINF:-1 tvg-id="SkySelect10.de" group-title="Spam" tvg-logo="",SKY SELECT 10 4K (MULTIAUDIO)
+plugin://plugin.video.vavooto/?name=SKY+SELECT+10+4K+(MULTIAUDIO)+(7)
+#EXTINF:-1 tvg-id="SkySelect13.de" group-title="Spam" tvg-logo="",SKY SELECT 13 4K (MULTIAUDIO)
+plugin://plugin.video.vavooto/?name=SKY+SELECT+13+4K+(MULTIAUDIO)+(7)
+#EXTINF:-1 tvg-id="SkySelect14.de" group-title="Spam" tvg-logo="",SKY SELECT 14 4K (MULTIAUDIO)
+plugin://plugin.video.vavooto/?name=SKY+SELECT+14+4K+(MULTIAUDIO)+(7)
+#EXTINF:-1 tvg-id="SkySelect2.de" group-title="Spam" tvg-logo="",SKY SELECT 2
+plugin://plugin.video.vavooto/?name=SKY+SELECT+2+(1)
+#EXTINF:-1 tvg-id="SkySelect3.de" group-title="Spam" tvg-logo="",SKY SELECT 3
+plugin://plugin.video.vavooto/?name=SKY+SELECT+3+(1)
+#EXTINF:-1 tvg-id="SkySelect4.de" group-title="Spam" tvg-logo="",SKY SELECT 4
+plugin://plugin.video.vavooto/?name=SKY+SELECT+4+(1)
+#EXTINF:-1 tvg-id="SkySelect5.de" group-title="Spam" tvg-logo="",SKY SELECT 5
+plugin://plugin.video.vavooto/?name=SKY+SELECT+5+(1)
+#EXTINF:-1 tvg-id="SkySelect6.de" group-title="Spam" tvg-logo="",SKY SELECT 6
+plugin://plugin.video.vavooto/?name=SKY+SELECT+6+(1)
+#EXTINF:-1 tvg-id="SkySelect7.de" group-title="Spam" tvg-logo="",SKY SELECT 7
+plugin://plugin.video.vavooto/?name=SKY+SELECT+7+(1)
+#EXTINF:-1 tvg-id="SkySelect8.de" group-title="Spam" tvg-logo="",SKY SELECT 8
+plugin://plugin.video.vavooto/?name=SKY+SELECT+8+(1)
+#EXTINF:-1 tvg-id="SkySelect9.de" group-title="Spam" tvg-logo="",SKY SELECT 9
+plugin://plugin.video.vavooto/?name=SKY+SELECT+9+(1)
+#EXTINF:-1 tvg-id="SkySelectPremiere1.de" group-title="Spam" tvg-logo="",SKY SELECT PREMIERE 1
+plugin://plugin.video.vavooto/?name=SKY+SELECT+PREMIERE+1+(6)
+#EXTINF:-1 tvg-id="SkySelectPremiere10.de" group-title="Spam" tvg-logo="",SKY SELECT PREMIERE 10
+plugin://plugin.video.vavooto/?name=SKY+SELECT+PREMIERE+10+(6)
+#EXTINF:-1 tvg-id="SkySelectPremiere19.de" group-title="Spam" tvg-logo="",SKY SELECT PREMIERE 19
+plugin://plugin.video.vavooto/?name=SKY+SELECT+PREMIERE+19+(6)
+#EXTINF:-1 tvg-id="SkySelectPremiere2.de" group-title="Spam" tvg-logo="",SKY SELECT PREMIERE 2
+plugin://plugin.video.vavooto/?name=SKY+SELECT+PREMIERE+2+(6)
+#EXTINF:-1 tvg-id="SkySelectPremiere6.de" group-title="Spam" tvg-logo="",SKY SELECT PREMIERE 6
+plugin://plugin.video.vavooto/?name=SKY+SELECT+PREMIERE+6+(6)
+#EXTINF:-1 tvg-id="SkySelectPremiere7.de" group-title="Spam" tvg-logo="",SKY SELECT PREMIERE 7
+plugin://plugin.video.vavooto/?name=SKY+SELECT+PREMIERE+7+(6)
+#EXTINF:-1 tvg-id="SkySport1.de" group-title="Spam" tvg-logo="",SKY SPORT 1
+plugin://plugin.video.vavooto/?name=SKY+SPORT+1+(1)
+#EXTINF:-1 tvg-id="SkySport10.de" group-title="Spam" tvg-logo="",SKY SPORT 10
+plugin://plugin.video.vavooto/?name=SKY+SPORT+10+(6)
+#EXTINF:-1 tvg-id="SkySport11.de" group-title="Spam" tvg-logo="",SKY SPORT 11
+plugin://plugin.video.vavooto/?name=SKY+SPORT+11+[LIVE+DURING+EVENTS+ONLY]+(7)
+#EXTINF:-1 tvg-id="SkySport2.de" group-title="Spam" tvg-logo="",SKY SPORT 2
+plugin://plugin.video.vavooto/?name=SKY+SPORT+2+(1)
+#EXTINF:-1 tvg-id="SkySport3.de" group-title="Spam" tvg-logo="",SKY SPORT 3
+plugin://plugin.video.vavooto/?name=SKY+SPORT+3+(6)
+#EXTINF:-1 tvg-id="SkySport4.de" group-title="Spam" tvg-logo="",SKY SPORT 4
+plugin://plugin.video.vavooto/?name=SKY+SPORT+4+(1)
+#EXTINF:-1 tvg-id="SkySport5.de" group-title="Spam" tvg-logo="",SKY SPORT 5
+plugin://plugin.video.vavooto/?name=SKY+SPORT+5+(1)
+#EXTINF:-1 tvg-id="SkySport6.de" group-title="Spam" tvg-logo="",SKY SPORT 6
+plugin://plugin.video.vavooto/?name=SKY+SPORT+6+(6)
+#EXTINF:-1 tvg-id="SkySport7.de" group-title="Spam" tvg-logo="",SKY SPORT 7
+plugin://plugin.video.vavooto/?name=SKY+SPORT+7+(6)
+#EXTINF:-1 tvg-id="SkySport8.de" group-title="Spam" tvg-logo="",SKY SPORT 8
+plugin://plugin.video.vavooto/?name=SKY+SPORT+8+(6)
+#EXTINF:-1 tvg-id="SkySport9.de" group-title="Spam" tvg-logo="",SKY SPORT 9
+plugin://plugin.video.vavooto/?name=SKY+SPORT+9+(6)
+#EXTINF:-1 tvg-id="SkySportAustria1.at" group-title="Spam" tvg-logo="",SKY SPORT AUSTRIA 1
+plugin://plugin.video.vavooto/?name=SKY+SPORT+AUSTRIA+1+(1)
+#EXTINF:-1 tvg-id="SkySportAustria2.at" group-title="Spam" tvg-logo="",SKY SPORT AUSTRIA 2
+plugin://plugin.video.vavooto/?name=SKY+SPORT+AUSTRIA+2+HD+(1)
+#EXTINF:-1 tvg-id="SkySportAustria3.at" group-title="Spam" tvg-logo="",SKY SPORT AUSTRIA 3
+plugin://plugin.video.vavooto/?name=SKY+SPORT+AUSTRIA+3+HD+(1)
+#EXTINF:-1 tvg-id="SkySportF1.de" group-title="Spam" tvg-logo="",SKY SPORT F1
+plugin://plugin.video.vavooto/?name=SKY+SPORT+F1+(6)
+#EXTINF:-1 tvg-id="SkySportF1.de" group-title="Spam" tvg-logo="",SKY SPORT F1 HD (H265)
+plugin://plugin.video.vavooto/?name=SKY+SPORT+F1+HD+(H265)+(1)
+#EXTINF:-1 tvg-id="SkySportGolf.de" group-title="Spam" tvg-logo="",SKY SPORT GOLF
+plugin://plugin.video.vavooto/?name=SKY+SPORT+GOLF+(6)
+#EXTINF:-1 tvg-id="SkySportMix.de" group-title="Spam" tvg-logo="",SKY SPORT MIX
+plugin://plugin.video.vavooto/?name=SKY+SPORT+MIX+(6)
+#EXTINF:-1 tvg-id="SkySportMix.de" group-title="Spam" tvg-logo="",SKY SPORT MIX UHD
+plugin://plugin.video.vavooto/?name=SKY+SPORT+MIX+UHD+(1)
+#EXTINF:-1 tvg-id="SkySportPremierLeague.de" group-title="Spam" tvg-logo="",SKY SPORT PREMIER LEAGUE
+plugin://plugin.video.vavooto/?name=SKY+SPORT+PREMIER+LEAGUE+(6)
+#EXTINF:-1 tvg-id="SkySportPremierLeague.de" group-title="Spam" tvg-logo="",SKY SPORT PREMIER LEAGUE UHD
+plugin://plugin.video.vavooto/?name=SKY+SPORT+PREMIER+LEAGUE+UHD+(1)
+#EXTINF:-1 tvg-id="SkySportTennis.de" group-title="Spam" tvg-logo="",SKY SPORT TENNIS
+plugin://plugin.video.vavooto/?name=SKY+SPORT+TENNIS+(1)
+#EXTINF:-1 tvg-id="SkySportTopEvent.de" group-title="Spam" tvg-logo="",SKY SPORT TOP EVENT
+plugin://plugin.video.vavooto/?name=SKY+SPORT+TOP+EVENT+(6)
+#EXTINF:-1 tvg-id="SkySportTopEvent.de" group-title="Spam" tvg-logo="",SKY SPORT TOP EVENT UHD
+plugin://plugin.video.vavooto/?name=SKY+SPORT+TOP+EVENT+UHD+(1)
+#EXTINF:-1 tvg-id="SkySport.de" group-title="Spam" tvg-logo="",SKY SPORT UHD
+plugin://plugin.video.vavooto/?name=SKY+SPORT+UHD+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent1.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 1
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+1+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent10.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 10
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+10+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent11.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 11
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+11+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent12.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 12
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+12+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent13.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 13
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+13+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent14.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 14
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+14+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent15.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 15
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+15+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent16.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 16
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+16+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent17.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 17
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+17+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent18.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 18
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+18+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent19.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 19
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+19+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent2.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 2
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+2+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent20.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 20
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+20+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent21.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 21
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+21+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent22.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 22
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+22+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent23.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 23
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+23+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent24.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 24
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+24+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent25.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 25
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+25+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent26.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 26
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+26+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent27.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 27
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+27+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent28.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 28
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+28+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent29.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 29
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+29+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent3.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 3
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+3+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent30.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 30
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+30+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent31.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 31
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+31+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent32.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 32
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+32+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent33.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 33
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+33+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent34.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 34
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+34+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent35.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 35
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+35+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent36.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 36
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+36+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent37.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 37
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+37+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent38.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 38
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+38+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent39.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 39
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+39+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent4.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 4
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+4+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent40.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 40
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+40+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent5.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 5
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+5+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent6.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 6
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+6+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent7.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 7
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+7+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent8.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 8
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+8+(1)
+#EXTINF:-1 tvg-id="SportdeutschlandEvent9.de" group-title="Spam" tvg-logo="",SPORTDEUTSCHLAND EVENT 9
+plugin://plugin.video.vavooto/?name=SPORTDEUTSCHLAND+EVENT+9+(1)
+#EXTINF:-1 tvg-id="Telekom3Bundesliga1.de" group-title="Spam" tvg-logo="",TELEKOM 3 BUNDESLIGA 1
+plugin://plugin.video.vavooto/?name=TELEKOM+3+BUNDESLIGA+1+(1)
+#EXTINF:-1 tvg-id="Telekom3Bundesliga2.de" group-title="Spam" tvg-logo="",TELEKOM 3 BUNDESLIGA 2
+plugin://plugin.video.vavooto/?name=TELEKOM+3+BUNDESLIGA+2+(1)
+#EXTINF:-1 tvg-id="Telekom3Bundesliga3.de" group-title="Spam" tvg-logo="",TELEKOM 3 BUNDESLIGA 3
+plugin://plugin.video.vavooto/?name=TELEKOM+3+BUNDESLIGA+3+(1)
+#EXTINF:-1 tvg-id="Telekom3Bundesliga4.de" group-title="Spam" tvg-logo="",TELEKOM 3 BUNDESLIGA 4
+plugin://plugin.video.vavooto/?name=TELEKOM+3+BUNDESLIGA+4+(1)
+#EXTINF:-1 tvg-id="Telekom3Bundesliga5.de" group-title="Spam" tvg-logo="",TELEKOM 3 BUNDESLIGA 5
+plugin://plugin.video.vavooto/?name=TELEKOM+3+BUNDESLIGA+5+(1)
+#EXTINF:-1 tvg-id="Telekom3Bundesliga6.de" group-title="Spam" tvg-logo="",TELEKOM 3 BUNDESLIGA 6
+plugin://plugin.video.vavooto/?name=TELEKOM+3+BUNDESLIGA+6+(1)
+#EXTINF:-1 tvg-id="Telekom3Bundesliga7.de" group-title="Spam" tvg-logo="",TELEKOM 3 BUNDESLIGA 7
+plugin://plugin.video.vavooto/?name=TELEKOM+3+BUNDESLIGA+7+(1)
+#EXTINF:-1 tvg-id="Telekom3Bundesliga8.de" group-title="Spam" tvg-logo="",TELEKOM 3 BUNDESLIGA 8
+plugin://plugin.video.vavooto/?name=TELEKOM+3+BUNDESLIGA+8+(1)
+#EXTINF:-1 tvg-id="TelekomBblSport1.de" group-title="Spam" tvg-logo="",TELEKOM BBL SPORT 1
+plugin://plugin.video.vavooto/?name=TELEKOM+BBL+SPORT+1+(1)
+#EXTINF:-1 tvg-id="TelekomBblSport2.de" group-title="Spam" tvg-logo="",TELEKOM BBL SPORT 2
+plugin://plugin.video.vavooto/?name=TELEKOM+BBL+SPORT+2+(1)
+#EXTINF:-1 tvg-id="TelekomBblSport3.de" group-title="Spam" tvg-logo="",TELEKOM BBL SPORT 3
+plugin://plugin.video.vavooto/?name=TELEKOM+BBL+SPORT+3+(1)
+#EXTINF:-1 tvg-id="TelekomBblSport4.de" group-title="Spam" tvg-logo="",TELEKOM BBL SPORT 4
+plugin://plugin.video.vavooto/?name=TELEKOM+BBL+SPORT+4+(1)
+#EXTINF:-1 tvg-id="TelekomBundesliga1.de" group-title="Spam" tvg-logo="",TELEKOM BUNDESLIGA 1
+plugin://plugin.video.vavooto/?name=TELEKOM+BUNDESLIGA+1+(7)
+#EXTINF:-1 tvg-id="TelekomBundesliga2LiveDuringEventsOnly.de" group-title="Spam" tvg-logo="",TELEKOM BUNDESLIGA 2
+plugin://plugin.video.vavooto/?name=TELEKOM+BUNDESLIGA+2+[LIVE+DURING+EVENTS+ONLY]+(7)
+#EXTINF:-1 tvg-id="TelekomBundesliga3.de" group-title="Spam" tvg-logo="",TELEKOM BUNDESLIGA 3
+plugin://plugin.video.vavooto/?name=TELEKOM+BUNDESLIGA+3+HD+(1)
+#EXTINF:-1 tvg-id="TelekomBundesliga4.de" group-title="Spam" tvg-logo="",TELEKOM BUNDESLIGA 4
+plugin://plugin.video.vavooto/?name=TELEKOM+BUNDESLIGA+4+(7)
+#EXTINF:-1 tvg-id="TelekomBundesliga5.de" group-title="Spam" tvg-logo="",TELEKOM BUNDESLIGA 5
+plugin://plugin.video.vavooto/?name=TELEKOM+BUNDESLIGA+5+(7)
+#EXTINF:-1 tvg-id="TelekomBundesliga6.de" group-title="Spam" tvg-logo="",TELEKOM BUNDESLIGA 6
+plugin://plugin.video.vavooto/?name=TELEKOM+BUNDESLIGA+6+(7)
+#EXTINF:-1 tvg-id="TelekomBundesliga7.de" group-title="Spam" tvg-logo="",TELEKOM BUNDESLIGA 7
+plugin://plugin.video.vavooto/?name=TELEKOM+BUNDESLIGA+7+HD+(1)
+#EXTINF:-1 tvg-id="TelekomBundesliga8LiveDuringEventsOnly.de" group-title="Spam" tvg-logo="",TELEKOM BUNDESLIGA 8
+plugin://plugin.video.vavooto/?name=TELEKOM+BUNDESLIGA+8+[LIVE+DURING+EVENTS+ONLY]+(7)
+#EXTINF:-1 tvg-id="TelekomDelSport1.de" group-title="Spam" tvg-logo="",TELEKOM DEL SPORT 1
+plugin://plugin.video.vavooto/?name=TELEKOM+DEL+SPORT+1+(1)
+#EXTINF:-1 tvg-id="TelekomDelSport2.de" group-title="Spam" tvg-logo="",TELEKOM DEL SPORT 2
+plugin://plugin.video.vavooto/?name=TELEKOM+DEL+SPORT+2+(1)
+#EXTINF:-1 tvg-id="TelekomDelSport3.de" group-title="Spam" tvg-logo="",TELEKOM DEL SPORT 3
+plugin://plugin.video.vavooto/?name=TELEKOM+DEL+SPORT+3+(1)
+#EXTINF:-1 tvg-id="TelekomDelSport7.de" group-title="Spam" tvg-logo="",TELEKOM DEL SPORT 7
+plugin://plugin.video.vavooto/?name=TELEKOM+DEL+SPORT+7+(1)

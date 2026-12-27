@@ -5,16 +5,16 @@ Dieses Repository stellt Kodi-Add-ons, EPG-Daten und ergänzende Dateien bereit.
 ## Kodi-Repository installieren
 
 1. In Kodi unter **Einstellungen → Dateimanager → Quelle hinzufügen** die Adresse
-   `https://michaz1988.github.io/` eintragen.
+   `https://eymarv.github.io/` eintragen.
 2. Unter **Add-ons → Aus ZIP-Datei installieren** die Quelle öffnen.
-3. Im Ordner [`repo/repository.michaz`](https://michaz1988.github.io/repo/repository.michaz/)
+3. Im Ordner [`repo/repository.michaz`](https://eymarv.github.io/repo/repository.michaz/)
    die neueste ZIP-Datei installieren.
 4. Anschließend **Aus Repository installieren → Michaz Repository** auswählen.
 
 ## EPG
 
-- [EPG als XML](https://github.com/michaz1988/michaz1988.github.io/releases/download/EPG/guide.xml)
-- [EPG als komprimierte XML.GZ-Datei](https://github.com/michaz1988/michaz1988.github.io/releases/download/EPG/guide.xml.gz)
+- [EPG als XML](https://github.com/eyMarv/bstv-ultra/releases/download/EPG/guide.xml)
+- [EPG als komprimierte XML.GZ-Datei](https://github.com/eyMarv/bstv-ultra/releases/download/EPG/guide.xml.gz)
 
 Die EPG-Dateien werden täglich automatisch aktualisiert.
 
@@ -32,14 +32,14 @@ den Branches des jeweiligen Forks.
 
 ## Weitere Downloads
 
-- [Players für TMDB Helper](https://michaz1988.github.io/players.zip)
-- [M3U-Liste für IPTV Simple](https://michaz1988.github.io/tv.m3u)
+- [Players für TMDB Helper](https://eymarv.github.io/players.zip)
+- [M3U-Liste für IPTV Simple](https://eymarv.github.io/tv.m3u)
 - [Michaz Build](https://h1.nu/michazbuild)
 
 ## Probleme melden
 
 Fehler und Rückfragen können über die
-[GitHub Issues](https://github.com/michaz1988/michaz1988.github.io/issues)
+[GitHub Issues](https://github.com/eyMarv/bstv-ultra/issues)
 gemeldet werden. Bitte möglichst Kodi-Version, Betriebssystem und relevante
 Auszüge aus `kodi.log` angeben.
 
