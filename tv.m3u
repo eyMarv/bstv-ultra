@@ -159,6 +159,8 @@ plugin://plugin.video.vavooto/?name=HISTORY&type=vavoo
 plugin://plugin.video.vavooto/?name=AUTO%20MOTOR%20SPORT&type=vavoo
 #EXTINF:-1 tvg-id="TerraMaterWILD.de" group-title="Mainstream" tvg-logo="",TERRA MATER WILD
 plugin://plugin.video.vavooto/?name=TERRA%20MATER%20WILD&type=vavoo
+#EXTINF:-1 tvg-id="geotelevision.de" group-title="Mainstream" tvg-logo="https://eymarv.github.io/logos/geo.png",GEO
+plugin://plugin.video.vavooto/?name=GEO&type=vavoo
 #EXTINF:-1 tvg-id="38" group-title="Mainstream" tvg-logo="https://eymarv.github.io/logos/rtl.png",RTL
 plugin://plugin.video.vavooto/?name=RTL&type=vavoo
 #EXTINF:-1 tvg-id="38" group-title="Mainstream" tvg-logo="https://eymarv.github.io/logos/rtl.png",RTL
@@ -911,12 +913,6 @@ plugin://plugin.video.vavooto/?name=FUSSBALL%20TV&type=vavoo
 plugin://plugin.video.vavooto/?name=FUSSBALL%20TV%202%20UHD&type=vavoo
 #EXTINF:-1 tvg-id="FUSSBALLTV3.de" group-title="Deutschland" tvg-logo="",FUSSBALL TV 3 UHD
 plugin://plugin.video.vavooto/?name=FUSSBALL%20TV%203%20UHD&type=vavoo
-#EXTINF:-1 tvg-id="geotelevision.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/geo.png",GEO
-plugin://plugin.video.vavooto/?name=GEO&type=vavoo
-#EXTINF:-1 tvg-id="GeoTv.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/geotv.png",GEO TV
-plugin://plugin.video.vavooto/?name=GEO%20TV&type=vavoo
-#EXTINF:-1 tvg-id="GeoTv.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/geotv.png",GEO TV
-plugin://plugin.video.vavooto/?name=GEO%20TV&type=vavoo
 #EXTINF:-1 tvg-id="GermanyBesondere1.de" group-title="Deutschland" tvg-logo="",GERMANY BESONDERE 1
 plugin://plugin.video.vavooto/?name=GERMANY%20BESONDERE%201&type=vavoo
 #EXTINF:-1 tvg-id="GermanyBesondere10.de" group-title="Deutschland" tvg-logo="",GERMANY BESONDERE 10
