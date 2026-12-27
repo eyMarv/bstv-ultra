@@ -100,9 +100,6 @@ jobs:
       - name: EPG erzeugen
         run: python .epg/make_guide.py --output-dir . --days 3
 
-      - name: TV Spielfilm EPG erzeugen (autonom)
-        run: python .epg/make_epg_tvspielfilm.py
-
       - name: MAC- und Xtream-Listen erzeugen
         run: python .epg/make_lists.py --output-dir .
 
