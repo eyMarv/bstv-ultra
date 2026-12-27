@@ -14,6 +14,7 @@ from datetime import datetime, timedelta, timezone
 from html import unescape
 from pathlib import Path
 from urllib.parse import quote
+from xml.sax.saxutils import escape as xml_escape
 
 import requests
 
@@ -121,7 +122,7 @@ TVSPIELFILM_CHANNELS = {
 
 # tvg-ids die bereits EPG von make_guide.py haben (werden übersprungen)
 EPG_COVERED_IDS = {
-    "37", "38", "39", "40", "41", "42", "43", "44", "452", "46", "468", "47",
+    "37", "38", "39", "40", "41", "42", "43", "452", "46", "468", "47",
     "471", "48", "49", "50", "51", "52", "531", "532", "537", "54", "55",
     "551", "552", "56", "564", "57", "58", "603", "610", "613", "614", "615",
     "625", "626", "627", "633", "64", "659", "66", "70", "71", "757", "759",
@@ -151,7 +152,7 @@ def read_existing_guide(path: Path = EXISTING_GUIDE) -> tuple[str, set[str], str
     """Liest bestehende guide.xml.
 
     Returns: (head, channel_ids, tail)
-    - head: alles vor dem ersten <channel>
+    - head: alles vor dem ersten <channel
     - channel_ids: Set der tvg-ids die bereits EPG haben
     - tail: alles ab dem letzten </programme> (inkl. </tv>)
     """
@@ -160,16 +161,23 @@ def read_existing_guide(path: Path = EXISTING_GUIDE) -> tuple[str, set[str], str
 
     content = path.read_text(encoding="utf-8")
 
-    # Finde alles vor dem ersten <channel
-    head_match = re.match(r"(.*?<tv[^>]*>\n?)", content, re.DOTALL)
+    # Finde alles vor dem ersten <channel>
+    head_match = re.match(r"(.*?<tv[^>]*>\s*)", content, re.DOTALL)
     head = head_match.group(1) if head_match else content
 
     # Finde alle channel-IDs
     channel_ids = set(re.findall(r'<channel id="([^"]+)"', content))
 
-    # Finde alles ab dem letzten </programme>
-    tail_match = re.search(r"(</programme>\s*</tv>\s*)$", content, re.DOTALL)
-    tail = tail_match.group(1) if tail_match else "\n</tv>\n"
+    # Entferne altes </tv> am Ende
+    if content.rstrip().endswith("</tv>"):
+        content = content.rsplit("</tv>", 1)[0]
+
+    # tail ist alles nach dem letzten </programme>
+    last_programme = content.rfind("</programme>")
+    if last_programme >= 0:
+        tail = content[last_programme + len("</programme>"):]
+    else:
+        tail = ""
 
     return head, channel_ids, tail
 
@@ -265,10 +273,6 @@ def fetch_tvspielfilm_broadcasts(channel_name: str, date_str: str) -> list[dict]
     return broadcasts
 
 
-def xml_escape(value: str) -> str:
-    return value.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-
-
 def build_epg_additions(
     playlist_channels: dict[str, str],
     existing_guide_channels: set[str],
@@ -285,11 +289,7 @@ def build_epg_additions(
         if tvg_id not in existing_guide_channels:
             tsv_name = TVSPIELFILM_CHANNELS.get(tvg_id)
             if not tsv_name:
-                clean_name = re.sub(r"\s*\(\d+\)\s*$", "", name)
-                clean_name = re.sub(
-                    r"\s+(HD|HD\+|RAW|BACKUP|FHD|SD|HEVC)$", "", clean_name
-                ).strip()
-                tsv_name = clean_name
+                continue  # Nicht in TV Spielfilm mapping -> kein EPG möglich
             needed_channels[tvg_id] = (name, tsv_name)
 
     print(f"TV Spielfilm EPG: {len(needed_channels)} Sender ohne bestehendes EPG")
@@ -297,8 +297,8 @@ def build_epg_additions(
     for tvg_id, (pl_name, tsv_name) in needed_channels.items():
         print(f"  {tvg_id} = {tsv_name} ({pl_name})")
 
-        lines.append(f'\t<channel id="{tvg_id}">')
-        lines.append(f'\t\t<display-name lang="de">{pl_name}</display-name>')
+        lines.append(f'\t<channel id="{xml_escape(tvg_id)}">')
+        lines.append(f'\t\t<display-name lang="de">{xml_escape(pl_name)}</display-name>')
         lines.append('\t</channel>')
 
         for i in range(days):
@@ -315,7 +315,7 @@ def build_epg_additions(
 
                 lines.append(
                     f'\t<programme start="{prog["start"]} +0000" '
-                    f'stop="{prog["stop"]} +0000" channel="{tvg_id}">'
+                    f'stop="{prog["stop"]} +0000" channel="{xml_escape(tvg_id)}">'
                 )
                 lines.append(f'\t\t<title lang="de">{esc_title}</title>')
                 if esc_desc:
@@ -346,10 +346,7 @@ def main():
         playlist_channels, existing_channels, DAYS_TO_GRAB
     )
 
-    # Kombiniere: head + additions + tail (ohne das alte </tv>)
-    # tail enthält bereits </programme></tv>, wir entfernen das alte </tv>
-    tail = tail.replace("</tv>\n", "").replace("</tv>", "")
-
+    # Kombiniere: head + additions + tail (ohne altes </tv>)
     combined = head + additions + tail + "\n</tv>\n"
 
     GUIDE_OUT.write_text(combined, encoding="utf-8")
