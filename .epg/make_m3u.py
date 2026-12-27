@@ -1,23 +1,22 @@
 #!/usr/bin/env python3
 """Erzeuge tv.m3u aus der deutschen Vavoo-Kanalliste.
 
-Sortierung (in dieser Reihenfolge):
-  1. NORMAL — reguläre TV-Sender (RTL, Sat.1, VOX, DMAX, Eurosport, Kabel 1,
-     Sport1, ServusTV, DF1, Auto Motor Sport, Animal Planet, Discovery,
-     Sky-Sender mit bekannter Sky-ID usw.)
-     - Sky-Sender mit bekannter sid werden nach Sky-Kanalnummer sortiert.
-     - Übrige Normal-Sender alphabetisch.
-  2. SPECIAL — Spezialkanäle (Serie 24/7, Film 24/7 Genres, Sky Box,
-     Sky Select, Sky Premieren, usw.) — alphabetisch.
-  3. SPAM — Vielfältige Duplikate ganz unten (DAZN Event/Bar, Telekom
-     Bundesliga, Magenta Sport, RTL+ Sport Event, Sky Sport 1–10, usw.)
-     — alphabetisch, stören nicht beim Durchzappen.
+Sortierung (deutsche TV-Herangehensweise):
 
-Jeder Sender bekommt:
-  - tvg-id  (bestehende ID aus tv.m3u falls vorhanden, sonst Vavoo ids.tvg)
-  - tvg-logo (lokales Logo falls vorhanden, sonst GitHub-URL, sonst leer)
-  - group-title (kategorie)
-  - Stream: plugin://plugin.video.vavooto/?name=<Name>
+  1. ÖFFENTLICH-RECHTLICH (ARD, ZDF, Dritte, Phoenix, KiKA, Arte, 3sat, etc.)
+  2. PRIVAT DEUTSCHLAND (RTL, Sat.1, ProSieben, VOX, Kabel 1, etc. - wichtigste zuerst)
+  3. DOKUMENTATION (Discovery, History, Nat Geo, Spiegel, etc.)
+  4. FILME & SERIEN (Sky Cinema, WarnerTV, TNT, etc.)
+  5. KINDER (Disney, Nick, KiKA, etc.)
+  6. MUSIK (MTV, Deluxe Music, etc.)
+  7. NACHRICHTEN (Welt, ntv, N24, etc.)
+  8. SPORT (nur Eurosport 1/2, Sport1, Sportdigital, Sky Sport News - keine Duplikate)
+  9. ÖSTERREICH / SCHWEIZ
+  10. SHOPPING
+  11. SPECIAL (Serie 24/7, Film 24/7, Sky Box, Sky Select)
+  12. SPAM (ganz unten)
+
+Alle mehrfachen Sport-Duplikate werden entfernt. Nur ein Eintrag pro Kanal.
 """
 
 import json
@@ -34,7 +33,6 @@ LOGOS_DIR = REPO / "logos"
 TVS_LOGOS_DIR = REPO / "tvs-logos"
 GITHUB_LOGO_BASE = "https://eymarv.github.io/logos/"
 
-# Vavoo / MediaHubMX Endpunkte
 VAV_PING_URL = "https://www.vypn.net/api/app/ping"
 VAV_CHANNELS_URL = "https://geil.to/live/catalog/live/channels.json"
 
@@ -45,7 +43,7 @@ BROWSER_UA = (
 )
 
 # ---------------------------------------------------------------------------
-# Sky-Sender: tvg-id -> Sky-Kanalnummer (sid). Quelle: .epg/make_guide.py
+# Sky-Sender: tvg-id -> Sky-Kanalnummer
 # ---------------------------------------------------------------------------
 SKY_CHANNELS = {
     "471": 127, "56": 1150, "537": 1100, "71": 826, "104": 377, "58": 604,
@@ -65,42 +63,154 @@ SKY_CHANNELS = {
     "37": 1110, "276": 1170, "659": 1130,
 }
 
-# tvg-id -> deutscher Anzeigename (aus bestehender tv.m3u, falls vorhanden)
-EXISTING_NAMES: dict[str, str] = {}
+# Kanonische Sender -> alle Vavoo-Namen, die darauf abgebildet werden
+CANONICAL_MAP = {
+    # Öffentlich-rechtlich
+    "DAS ERSTE": ["DAS ERSTE", "ARD DAS ERSTE", "ARD"],
+    "ZDF": ["ZDF"],
+    "3SAT": ["3SAT", "3 SAT"],
+    "ARD ALPHA": ["ARD ALPHA"],
+    "ARTE": ["ARTE"],
+    "PHOENIX": ["PHOENIX"],
+    "KIKA": ["KIKA", "KiKA"],
+    "BR": ["BR", "BR TV", "BR FERNSEHEN", "BR FERNSEHEN NORD", "BR FERNSEHEN SÜD"],
+    "WDR": ["WDR"],
+    "NDR": ["NDR", "NDR FERNSEHEN"],
+    "SWR": ["SWR", "SWR FERNSEHEN", "SWR BW"],
+    "HR": ["HR", "HR FERNSEHEN", "HR-FERNSEHEN"],
+    "MDR": ["MDR", "MDR FERNSEHEN", "MDR FERNSEHEN SACHSEN-ANHALT"],
+    "RBB": ["RBB"],
+    "DW": ["DW", "DW DEUTSCH", "DW TV"],
+    "ONE": ["ONE", "ONEBY", "ONE 1 MUSIC TV", "ONE MUSIC", "ONE TERRA"],
+    "TAGESSCHAU 24": ["TAGESSCHAU 24", "TAGESSCHAU24"],
+    "EURONEWS": ["EURONEWS", "EURONEWS DEUTSCH", "EURONEWS GERMANY"],
+    # Privatsender
+    "RTL": ["RTL"],
+    "RTL 2": ["RTL 2", "RTL ZWEI", "RTLII"],
+    "SAT 1": ["SAT 1", "SAT.1"],
+    "PRO 7": ["PRO 7", "PROSIEBEN"],
+    "VOX": ["VOX"],
+    "KABEL 1": ["KABEL 1", "KABEL EINS"],
+    "DMAX": ["DMAX"],
+    "NITRO": ["NITRO", "RTL NITRO"],
+    "SIXX": ["SIXX"],
+    "SUPER RTL": ["SUPER RTL"],
+    "TELE 5": ["TELE 5", "TELE5"],
+    "RTL CRIME": ["RTL CRIME"],
+    "RTL PASSION": ["RTL PASSION"],
+    "RTL LIVING": ["RTL LIVING"],
+    "RTL UP": ["RTL UP", "RTLup"],
+    "SAT 1 GOLD": ["SAT 1 GOLD", "SAT.1 GOLD"],
+    "PRO 7 MAXX": ["PRO 7 MAXX", "PROSIEBEN MAXX", "PRO7 MAXX"],
+    "PRO 7 FUN": ["PRO 7 FUN", "PROSIEBEN FUN", "PRO7 FUN"],
+    "VOX UP": ["VOX UP", "VOXUP"],
+    "KABEL 1 CLASSICS": ["KABEL 1 CLASSICS", "KABEL EINS CLASSICS"],
+    "KABEL 1 DOKU": ["KABEL 1 DOKU", "KABEL EINS DOKU"],
+    # Dokumentation
+    "DISCOVERY": ["DISCOVERY", "DISCOVERY CHANNEL"],
+    "HISTORY": ["HISTORY", "HISTORY CHANNEL", "THE HISTORY CHANNEL"],
+    "NAT GEO": ["NAT GEO", "NATIONAL GEOGRAPHIC", "NATGEO"],
+    "NAT GEO WILD": ["NAT GEO WILD", "NATIONAL GEOGRAPHIC WILD"],
+    "SPIEGEL GESCHICHTE": ["SPIEGEL GESCHICHTE"],
+    "ANIMAL PLANET": ["ANIMAL PLANET"],
+    "MOTORVISION": ["MOTORVISION", "MOTORVISION TV"],
+    "WELT DER WUNDER": ["WELT DER WUNDER", "WELT DER WUNDER TV"],
+    # Filme & Serien
+    "SKY CINEMA ACTION": ["SKY CINEMA ACTION", "SKY ACTION"],
+    "SKY CINEMA CLASSICS": ["SKY CINEMA CLASSICS", "SKY CLASSICS", "SKY NOSTALGIE"],
+    "SKY CINEMA FAMILY": ["SKY CINEMA FAMILY"],
+    "SKY CINEMA PREMIEREN": ["SKY CINEMA PREMIEREN", "SKY PREMIEREN"],
+    "SKY CINEMA SPECIAL": ["SKY CINEMA SPECIAL", "SKY SPECIAL"],
+    "SKY ATLANTIC": ["SKY ATLANTIC"],
+    "SKY 1": ["SKY 1", "SKY ONE"],
+    "SKY DOCUMENTARIES": ["SKY DOCUMENTARIES", "SKY CINEMA DOCUMENTARIES"],
+    "SKY KRIMI": ["SKY KRIMI", "SKY CINEMA CRIME"],
+    "SKY NATURE": ["SKY NATURE"],
+    "SKY REPLAY": ["SKY REPLAY", "SKY SERIEN & SHOWS", "SKY SERIEN&SHOWS"],
+    "SKY SHOWCASE": ["SKY SHOWCASE", "SKY CASE"],
+    "SKY FAMILY": ["SKY FAMILY"],
+    "SKY FUN": ["SKY FUN"],
+    "SKY BEST OF": ["SKY BEST OF", "SKY CINEMA HITS", "SKY HITS"],
+    "WARNER TV COMEDY": ["WARNER TV COMEDY", "WARNER COMEDY", "TNT COMEDY"],
+    "WARNER TV FILM": ["WARNER TV FILM", "WARNER FILM", "TNT FILM"],
+    "WARNER TV SERIE": ["WARNER TV SERIE", "WARNER SERIE", "TNT SERIE"],
+    "13TH STREET": ["13TH STREET"],
+    "AXN": ["AXN"],
+    "SYFY": ["SYFY"],
+    "UNIVERSAL TV": ["UNIVERSAL TV"],
+    # Kinder
+    "DISNEY CHANNEL": ["DISNEY CHANNEL", "DISNEY CH."],
+    "DISNEY JUNIOR": ["DISNEY JUNIOR"],
+    "NICK": ["NICK", "NICK JR", "NICKTOONS", "NICKELODEON"],
+    "TOGGO": ["TOGGO", "TOGGO PLUS"],
+    # Musik
+    "MTV": ["MTV", "MTV HITS"],
+    "DELUXE MUSIC": ["DELUXE MUSIC"],
+    # Nachrichten
+    "WELT": ["WELT", "WELT/ N24", "WELT/N24"],
+    "NTV": ["N-TV", "NTV"],
+    "N24 DOKU": ["N24 DOKU"],
+    # Sport (legitim)
+    "EUROSPORT 1": ["EUROSPORT 1", "EUROSPORT 1 DEUTSCHLAND"],
+    "EUROSPORT 2": ["EUROSPORT 2"],
+    "SPORT1": ["SPORT 1", "SPORT1", "SPORT1+"],
+    "SPORTDIGITAL": ["SPORT DIGITAL", "SPORTDIGITAL", "SPORTDIGITAL FUSBALL", "SPORTDIGITAL FUSSBALL"],
+    "SKY SPORT NEWS": ["SKY SPORT NEWS"],
+    # Österreich
+    "ORF 1": ["ORF 1", "ORF1"],
+    "ORF 2": ["ORF 2", "ORF2"],
+    "ORF 3": ["ORF 3", "ORF3", "ORF III"],
+    "ORF SPORT+": ["ORF SPORT", "ORF SPORT+", "ORFSPORTPLUS"],
+    "SERVUS TV": ["SERVUS TV"],
+    "PULS 4": ["PULS 4", "PULS 4 AUSTRIA"],
+    "PULS 24": ["PULS 24", "PULS24"],
+    # Schweiz
+    "SRF": ["SR", "SR FERNSEHEN", "SRF"],
+    # Shopping
+    "QVC": ["QVC", "QVC GERMANY", "QVC LIVE", "QVC ZWEI", "QVC STYLE"],
+    "HSE": ["HSE", "HSE 24 EXTRA", "HSE 24 TREND", "HSE 24 TV", "HSE EXTRA", "HSE24 EXTRA"],
+    "PEARL TV": ["PEARL TV SHOP"],
+    "JUWELO": ["JUWELO TV"],
+}
 
 
-def read_existing_playlist(path: Path = PLAYLIST):
-    """Lies tvg-id -> (name, logo) aus der bestehenden tv.m3u."""
-    global EXISTING_NAMES
-    if not path.exists():
-        return {}
-    mapping = {}
-    for line in path.read_text(encoding="utf-8").splitlines():
-        match = re.match(
-            r'#EXTINF:-1 tvg-id="([^"]+)"[^>]*tvg-logo="([^"]*)",(.*)$', line
-        )
-        if match:
-            tvg_id, logo, name = match.group(1), match.group(2), match.group(3).strip()
-            mapping[tvg_id] = (name, logo)
-            EXISTING_NAMES[tvg_id] = name
-    return mapping
+def slug_name(name: str) -> str:
+    """Extrem normalisierter Name für Duplikat-Erkennung (nur Buchstaben/Zahlen)."""
+    n = name.upper()
+    n = re.sub(r"[^A-Z0-9]", "", n)
+    return n
 
 
-# ---------------------------------------------------------------------------
-# Name-Normalisierung
-# ---------------------------------------------------------------------------
-QUALITY_SUFFIXES = (
-    " HD", " HD+", " RAW", " BACKUP", " BACKUP 2", " BACKUP 3", " FHD",
-    " SD", " HEVC", " (LOCAL)", " (MATCH TIME)", " [LIVE DURING EVENTS ONLY]",
-    " [ONLY DURING EVENTS]", " [SPIELTAG]",
-    " (BACKUP)", " (BACKUP 2)", " (BACKUP 3)",
-    " (1)", " (2)", " (3)", " (4)", " (5)", " (6)", " (7)", " (8)", " (9)", " (10)",
-    " (ONLY DURING EVENTS)", "(MATCH TIME)", "(SPIELTAG)", " []",
-)
+def find_canonical(name: str) -> str | None:
+    """Finde den kanonischen Namen für einen Vavoo-Sendernamen."""
+    upper = name.upper().strip()
+    # Entferne Qualitäts-Suffixe für den Vergleich
+    clean = upper
+    for suf in (" HD", " HD+", " RAW", " BACKUP", " BACKUP 2", " BACKUP 3",
+                " FHD", " SD", " HEVC", " (LOCAL)", " (MATCH TIME)",
+                " [LIVE DURING EVENTS ONLY]", " [ONLY DURING EVENTS]",
+                " [SPIELTAG]", " (BACKUP)", " (BACKUP 2)", " (BACKUP 3)",
+                " (1)", " (2)", " (3)", " (4)", " (5)", " (6)", " (7)",
+                " (8)", " (9)", " (10)", " (ONLY DURING EVENTS)",
+                "(MATCH TIME)", "(SPIELTAG)", " []", " (DE)", " (AT)", " (CH)"):
+        if clean.endswith(suf):
+            clean = clean[: -len(suf)].strip()
+    # Direkter Vergleich
+    for canonical, variants in CANONICAL_MAP.items():
+        for v in variants:
+            if clean == v.upper():
+                return canonical
+    # Fallback: slug-Vergleich
+    clean_slug = slug_name(clean)
+    for canonical, variants in CANONICAL_MAP.items():
+        for v in variants:
+            if clean_slug == slug_name(v):
+                return canonical
+    return None
 
 
 def normalize_name(name: str) -> str:
-    """Entferne Qualitäts-/Duplikat-Suffixe für die Dedup-Gruppierung."""
+    """Entferne Qualitäts-/Duplikat-Suffixe für die Anzeige."""
     n = name
     changed = True
     while changed:
@@ -110,7 +220,13 @@ def normalize_name(name: str) -> str:
             n = m
             changed = True
             continue
-        for suf in QUALITY_SUFFIXES:
+        for suf in (" HD", " HD+", " RAW", " BACKUP", " BACKUP 2", " BACKUP 3",
+                    " FHD", " SD", " HEVC", " (LOCAL)", " (MATCH TIME)",
+                    " [LIVE DURING EVENTS ONLY]", " [ONLY DURING EVENTS]",
+                    " [SPIELTAG]", " (BACKUP)", " (BACKUP 2)", " (BACKUP 3)",
+                    " (1)", " (2)", " (3)", " (4)", " (5)", " (6)", " (7)",
+                    " (8)", " (9)", " (10)", " (ONLY DURING EVENTS)",
+                    "(MATCH TIME)", "(SPIELTAG)", " []"):
             if n.endswith(suf):
                 n = n[: -len(suf)].strip()
                 changed = True
@@ -120,7 +236,6 @@ def normalize_name(name: str) -> str:
 
 
 def display_name(name: str) -> str:
-    """Finale Anzeige: normalisiert, doppelte Leerzeichen entfernt."""
     n = normalize_name(name)
     return re.sub(r"\s+", " ", n).strip()
 
@@ -129,7 +244,6 @@ def display_name(name: str) -> str:
 # Logo-Auflösung
 # ---------------------------------------------------------------------------
 def logo_filename_for(channel_name: str, tvg_id: str | None = None) -> str | None:
-    """Leite einen plausiblen Logodateinamen vom Kanalnamen ab."""
     candidates = []
     if tvg_id:
         base = tvg_id.split(".")[0].lower()
@@ -162,39 +276,44 @@ def logo_url_for(channel_name: str, tvg_id: str | None = None) -> str:
 # ---------------------------------------------------------------------------
 # Kategorisierung
 # ---------------------------------------------------------------------------
-SPAM_PATTERNS = [
-    # DAZN Event / Bar / Match Time / Sport (viele Duplikate)
-    r"^DAZN (EVENT|EVENTS|SPORT|BAR)",
+SPORT_SPAM_PATTERNS = [
+    r"^DAZN (EVENT|EVENTS|SPORT|BAR|EUROSPORT)",
     r"^DAZN \d+ (MATCH TIME|[A-Z])",
-    # Telekom Sport / Bundesliga
     r"^TELEKOM (BUNDESLIGA|3 BUNDESLIGA|BBL SPORT|DEL SPORT)",
-    # Magenta Sport (viele Duplikate)
     r"^MAGENTA SPORT ",
-    # RTL+ Sport Event
     r"^RTL\+ SPORT EVENT",
-    # Sportdeutschland Event
     r"^SPORTDEUTSCHLAND EVENT",
-    # Sky Sport nummeriert (viele Duplikate)
     r"^SKY SPORT \d+",
-    # Sky Sport themenkanäle (außer Sky Sport News)
     r"^SKY SPORT (F1|GOLF|TENNIS|MIX|UHD|AUSTRIA|PREMIER LEAGUE|TOP EVENT)",
-    # Sky Box / Sky Select / Sky Premieren (viele Duplikate)
     r"^SKY (BOX|SELECT|PREMIEREN|PREMIEREN 24)",
 ]
 
 
-def is_spam(name: str) -> bool:
+def is_sport_spam(name: str) -> bool:
     upper = name.upper()
-    for pat in SPAM_PATTERNS:
+    for pat in SPORT_SPAM_PATTERNS:
         if re.match(pat, upper):
             return True
     return False
 
 
+LEGIT_SPORT_KEYWORDS = (
+    "EUROSPORT 1", "EUROSPORT 2", "SPORT1", "SPORT DIGITAL",
+    "SPORTDIGITAL", "SKY SPORT NEWS", "SPORTDIGITAL FUSSBALL",
+    "MORE THAN SPORTS", "EDGESPORT",
+)
+
+
+def is_legit_sport(name: str) -> bool:
+    upper = name.upper()
+    for kw in LEGIT_SPORT_KEYWORDS:
+        if kw in upper:
+            return True
+    return False
+
+
 SPECIAL_PATTERNS = [
-    # Serie 24/7
     r"^SERIE 24/7",
-    # Film 24/7
     r"^FILM 24/7",
 ]
 
@@ -207,46 +326,87 @@ def is_special(name: str) -> bool:
     return False
 
 
-def group_for(name: str, tvg_id: str | None) -> str:
+def group_for(name: str, canonical: str | None, tvg_id: str | None) -> str:
     upper = name.upper()
-    if is_spam(name):
-        return "Spam"
+
+    # Spezial-Sender zuerst
     if is_special(name):
         return "Special"
-    if upper.startswith("SKY "):
-        return "Sky"
-    if upper.startswith(("DAZN", "MAGENTA SPORT", "SKY SPORT", "TELEKOM", "RTL+ SPORT", "SPORTDEUTSCHLAND")):
-        return "Sport"
-    if upper.startswith(("QVC", "HSE", "PEARL TV", "JUWELO")):
-        return "Shopping"
-    if upper.startswith(("ORF ", "SERVUS", "PULS", "ATV")):
-        return "Österreich"
-    if "SCHWEIZ" in upper or (tvg_id and tvg_id.endswith(".ch")):
-        return "Schweiz"
-    if upper.startswith(("ARD", "ZDF", "WDR", "NDR", "SWR", "BR ", "HR ", "MDR ", "RBB", "PHOENIX", "DW ", "TAGES")):
+
+    # Sport-Spam komplett entfernen (wird eh nicht in die Liste aufgenommen)
+    # Aber falls doch: Spam-Kategorie
+    if is_sport_spam(upper) and not is_legit_sport(upper):
+        return "Spam"
+
+    # Öffentlich-rechtlich
+    oeffentlich = ("DAS ERSTE", "ZDF", "3SAT", "ARD ALPHA", "ARTE", "PHOENIX",
+                   "KIKA", "BR", "WDR", "NDR", "SWR", "HR", "MDR", "RBB", "DW",
+                   "ONE", "TAGESSCHAU 24", "EURONEWS")
+    if canonical in oeffentlich:
         return "Öffentlich-rechtlich"
-    if upper.startswith(("RTL", "SAT", "PRO 7", "PROSIEBEN", "VOX", "KABEL", "NITRO", "SIXX", "SUPER RTL")):
-        return "Privates Deutschland"
-    if upper.startswith(("DISNEY", "NICK", "KIKA", "TOGGO", "CARTOON", "JUNIOR")):
-        return "Kinder"
-    if upper.startswith(("HISTORY", "DISCOVERY", "NAT GEO", "NATIONAL GEO", "SPIEGEL", "CURIOSITY", "ANIMAL", "PLANET")):
+
+    # Privates Deutschland
+    privat = ("RTL", "RTL 2", "SAT 1", "PRO 7", "VOX", "KABEL 1", "DMAX",
+              "NITRO", "SIXX", "SUPER RTL", "TELE 5", "RTL CRIME", "RTL PASSION",
+              "RTL LIVING", "RTL UP", "SAT 1 GOLD", "PRO 7 MAXX", "PRO 7 FUN",
+              "VOX UP", "KABEL 1 CLASSICS", "KABEL 1 DOKU")
+    if canonical in privat:
+        return "Privat Deutschland"
+
+    # Dokumentation
+    dokumentation = ("DISCOVERY", "HISTORY", "NAT GEO", "NAT GEO WILD",
+                     "SPIEGEL GESCHICHTE", "ANIMAL PLANET", "MOTORVISION",
+                     "WELT DER WUNDER")
+    if canonical in dokumentation:
         return "Dokumentation"
-    if upper.startswith(("SKY CINEMA", "WARNER", "TNT", "PARAMOUNT", "UNIVERSAL", "SYFY", "13TH", "AXN", "CRIME", "ROMANCE", "FILM")):
+
+    # Filme & Serien
+    filme = ("SKY CINEMA ACTION", "SKY CINEMA CLASSICS", "SKY CINEMA FAMILY",
+             "SKY CINEMA PREMIEREN", "SKY CINEMA SPECIAL", "SKY ATLANTIC",
+             "SKY 1", "SKY DOCUMENTARIES", "SKY KRIMI", "SKY NATURE",
+             "SKY REPLAY", "SKY SHOWCASE", "SKY FAMILY", "SKY FUN",
+             "SKY BEST OF", "WARNER TV COMEDY", "WARNER TV FILM",
+             "WARNER TV SERIE", "13TH STREET", "AXN", "SYFY", "UNIVERSAL TV")
+    if canonical in filme:
         return "Filme & Serien"
-    if upper.startswith(("SPORT", "EUROSPORT", "DAZN", "EQUITIA", "SPORT1", "SPORTDIGITAL")):
-        return "Sport"
-    if upper.startswith(("MTV", "VIVA", "DELUXE", "JUKEBOX", "STINGRAY", "CLASSICA")):
+
+    # Kinder
+    kinder = ("DISNEY CHANNEL", "DISNEY JUNIOR", "NICK", "TOGGO", "KIKA")
+    if canonical in kinder:
+        return "Kinder"
+
+    # Musik
+    musik = ("MTV", "DELUXE MUSIC")
+    if canonical in musik:
         return "Musik"
-    if upper.startswith(("TELE 5", "TELE5")):
-        return "Filme & Serien"
-    return "Normal"
+
+    # Nachrichten
+    nachrichten = ("WELT", "NTV", "N24 DOKU")
+    if canonical in nachrichten:
+        return "Nachrichten"
+
+    # Österreich / Schweiz
+    oesterreich = ("ORF 1", "ORF 2", "ORF 3", "ORF SPORT+", "SERVUS TV", "PULS 4", "PULS 24")
+    schweiz = ("SRF",)
+    if canonical in oesterreich or canonical in schweiz:
+        return "Österreich / Schweiz"
+
+    # Shopping
+    shopping = ("QVC", "HSE", "PEARL TV", "JUWELO")
+    if canonical in shopping:
+        return "Shopping"
+
+    # Sport (legitim)
+    if is_legit_sport(name):
+        return "Sport"
+
+    return "Deutschland"
 
 
 # ---------------------------------------------------------------------------
-# Hauptlogik
+# API-Abruf
 # ---------------------------------------------------------------------------
 def _get_auth_signature() -> str | None:
-    """Holt eine gültige MediaHubMX-Signatur vom Vavoo Ping-Endpoint."""
     payload = {
         "reason": "app-focus", "locale": "en", "theme": "dark",
         "metadata": {
@@ -285,7 +445,6 @@ def _get_auth_signature() -> str | None:
 
 
 def fetch_vavoo_channels() -> list[dict]:
-    """Lädt alle deutschen Vavoo-Kanäle über die MediaHubMX API."""
     sig = _get_auth_signature()
     if not sig:
         raise RuntimeError("Keine Vavoo Auth-Signatur verfügbar.")
@@ -329,18 +488,33 @@ def fetch_vavoo_channels() -> list[dict]:
     return all_items
 
 
+# ---------------------------------------------------------------------------
+# Hauptlogik
+# ---------------------------------------------------------------------------
 def filter_german(items: list[dict]) -> list[dict]:
     return [it for it in items if "Germany" in it.get("tags", [])]
 
 
 def deduplicate(channels: list[dict]) -> list[dict]:
+    """Gruppiere nach kanonischem Namen, entferne Sport-Duplikate."""
     groups: dict[str, list[dict]] = {}
+
     for it in channels:
-        norm = normalize_name(it["name"])
-        groups.setdefault(norm, []).append(it)
+        name = it["name"]
+        upper = name.upper()
+
+        # Sport-Duplikate komplett entfernen (außer legitime Sport-Sender)
+        if is_sport_spam(upper) and not is_legit_sport(upper):
+            continue
+
+        # Nach kanonischem Namen gruppieren
+        canon = find_canonical(name)
+        key = canon if canon else slug_name(name)
+        groups.setdefault(key, []).append(it)
 
     result = []
-    for norm, variants in groups.items():
+    for key, variants in groups.items():
+        # Bevorzuge Variante mit EPG, dann erste
         best = None
         for v in variants:
             if v.get("epg"):
@@ -352,12 +526,32 @@ def deduplicate(channels: list[dict]) -> list[dict]:
     return result
 
 
+EXISTING_NAMES: dict[str, str] = {}
+
+
+def read_existing_playlist(path: Path = PLAYLIST):
+    global EXISTING_NAMES
+    if not path.exists():
+        return {}
+    mapping = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        match = re.match(
+            r'#EXTINF:-1 tvg-id="([^"]+)"[^>]*tvg-logo="([^"]*)",(.*)$', line
+        )
+        if match:
+            tvg_id, logo, name = match.group(1), match.group(2), match.group(3).strip()
+            mapping[tvg_id] = (name, logo)
+            EXISTING_NAMES[tvg_id] = name
+    return mapping
+
+
 def assign_tvg_id(
     channel: dict, existing: dict[str, tuple[str, str]]
 ) -> str | None:
     name = display_name(channel["name"])
+    norm = slug_name(name)
     for tvg_id, (ex_name, _logo) in existing.items():
-        if ex_name and normalize_name(ex_name) == normalize_name(name):
+        if slug_name(ex_name) == norm:
             return tvg_id
     tvg = channel.get("ids", {}).get("tvg")
     if tvg:
@@ -366,50 +560,85 @@ def assign_tvg_id(
     return slug or None
 
 
+CATEGORY_ORDER = [
+    "Öffentlich-rechtlich",
+    "Privat Deutschland",
+    "Dokumentation",
+    "Filme & Serien",
+    "Kinder",
+    "Musik",
+    "Nachrichten",
+    "Sport",
+    "Österreich / Schweiz",
+    "Shopping",
+    "Deutschland",
+    "Special",
+    "Spam",
+]
+
+# Priorität der wichtigsten Privatsender (niedrigere Zahl = früher)
+PRIVAT_PRIORITY = {
+    "RTL": 1, "RTL 2": 2, "SAT 1": 3, "PRO 7": 4, "VOX": 5, "KABEL 1": 6,
+    "DMAX": 7, "NITRO": 8, "SIXX": 9, "SUPER RTL": 10, "TELE 5": 11,
+    "RTL CRIME": 12, "RTL PASSION": 13, "RTL LIVING": 14, "RTL UP": 15,
+    "SAT 1 GOLD": 16, "PRO 7 MAXX": 17, "PRO 7 FUN": 18, "VOX UP": 19,
+    "KABEL 1 CLASSICS": 20, "KABEL 1 DOKU": 21,
+}
+
+# Priorität der öffentlich-rechtlichen Sender
+OEFFENTLICH_PRIORITY = {
+    "DAS ERSTE": 1, "ARD": 2, "ZDF": 3, "3SAT": 4, "ARD ALPHA": 5,
+    "BR": 6, "WDR": 7, "NDR": 8, "SWR": 9, "HR": 10, "MDR": 11, "RBB": 12,
+    "PHOENIX": 13, "KIKA": 14, "ARTE": 15, "ONE": 16, "TAGESSCHAU 24": 17,
+    "DW": 18, "EURONEWS": 19,
+}
+
+
+def sort_key_for(name: str, canonical: str | None, tvg_id: str | None) -> tuple:
+    """Sortierschlüssel: wichtigste Sender zuerst, dann alphabetisch."""
+    if canonical:
+        if canonical in OEFFENTLICH_PRIORITY:
+            return (0, OEFFENTLICH_PRIORITY[canonical], name)
+        if canonical in PRIVAT_PRIORITY:
+            return (0, PRIVAT_PRIORITY[canonical], name)
+    if tvg_id and tvg_id in SKY_CHANNELS:
+        return (0, 100 + SKY_CHANNELS[tvg_id], name)
+    return (1, 0, name)
+
+
 def build_m3u(channels: list[dict], existing: dict[str, tuple[str, str]]) -> str:
-    normal_sky: list[tuple[int, dict, str | None]] = []
-    normal_alpha: list[tuple[str, dict, str | None]] = []
-    special: list[tuple[str, dict, str | None]] = []
-    spam: list[tuple[str, dict, str | None]] = []
+    categorized: dict[str, list[tuple]] = {cat: [] for cat in CATEGORY_ORDER}
 
     for ch in channels:
         name = display_name(ch["name"])
         tvg_id = assign_tvg_id(ch, existing)
+        canon = find_canonical(ch["name"])
+        group = group_for(name, canon, tvg_id)
 
-        if is_spam(name):
-            spam.append((name, ch, tvg_id))
-        elif is_special(name):
-            special.append((name, ch, tvg_id))
-        elif tvg_id and tvg_id in SKY_CHANNELS:
-            normal_sky.append((SKY_CHANNELS[tvg_id], ch, tvg_id))
-        elif name.upper().startswith("SKY "):
-            normal_sky.append((100000, ch, tvg_id))
-        else:
-            normal_alpha.append((name, ch, tvg_id))
+        if group not in categorized:
+            categorized[group] = []
 
-    # Sortieren
-    normal_sky.sort(key=lambda x: (x[0], x[1]["name"]))
-    normal_alpha.sort(key=lambda x: x[0])
-    special.sort(key=lambda x: x[0])
-    spam.sort(key=lambda x: x[0])
+        categorized[group].append((sort_key_for(name, canon, tvg_id), ch, tvg_id))
 
-    ordered = normal_sky + normal_alpha + special + spam
+    # Jede Kategorie sortieren
+    for cat in categorized:
+        categorized[cat].sort(key=lambda x: x[0])
 
     lines = ["#EXTM3U"]
-    for _, ch, tvg_id in ordered:
-        name = display_name(ch["name"])
-        logo = logo_url_for(name, tvg_id)
-        group = group_for(name, tvg_id)
+    for cat in CATEGORY_ORDER:
+        for _, ch, tvg_id in categorized[cat]:
+            name = display_name(ch["name"])
+            logo = logo_url_for(name, tvg_id)
 
-        stream_name = quote(display_name(ch["name"]), safe="")
-        stream_url = f"plugin://plugin.video.vavooto/?name={stream_name}&type=vavoo"
+            stream_name = quote(display_name(ch["name"]), safe="")
+            stream_url = f"plugin://plugin.video.vavooto/?name={stream_name}&type=vavoo"
 
-        tvg_id_attr = f'tvg-id="{tvg_id}"' if tvg_id else 'tvg-id=""'
-        logo_attr = f'tvg-logo="{logo}"' if logo else 'tvg-logo=""'
-        lines.append(
-            f'#EXTINF:-1 {tvg_id_attr} group-title="{group}" {logo_attr},{name}'
-        )
-        lines.append(stream_url)
+            tvg_id_attr = f'tvg-id="{tvg_id}"' if tvg_id else 'tvg-id=""'
+            logo_attr = f'tvg-logo="{logo}"' if logo else 'tvg-logo=""'
+            lines.append(
+                f'#EXTINF:-1 {tvg_id_attr} group-title="{cat}" {logo_attr},{name}'
+            )
+            lines.append(stream_url)
 
     return "\n".join(lines) + "\n"
 
@@ -425,7 +654,7 @@ def main():
     print(f"Deutsche Sender: {len(german)}")
 
     deduped = deduplicate(german)
-    print(f"Nach Dedup: {len(deduped)} eindeutige Sender")
+    print(f"Nach Dedup (Sport-Duplikate entfernt): {len(deduped)} eindeutige Sender")
 
     with_epg = sum(1 for c in deduped if c.get("epg"))
     print(f"Davon mit EPG: {with_epg}")
