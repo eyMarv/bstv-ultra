@@ -164,6 +164,8 @@ CANONICAL_MAP = {
     "HSE": ["HSE", "HSE 24 EXTRA", "HSE 24 TREND", "HSE 24 TV", "HSE EXTRA", "HSE24 EXTRA"],
     "PEARL TV": ["PEARL TV SHOP"],
     "JUWELO": ["JUWELO TV"],
+    "AUTO MOTOR SPORT": ["AUTO MOTOR SPORT", "AUTO MOTO SPORT"],
+    "TERRA MATER WILD": ["TERRA MATER WILD"],
 }
 
 
@@ -293,6 +295,45 @@ def is_sky_sport_1(name: str) -> bool:
     return upper == "SKY SPORT 1" or upper.startswith("SKY SPORT 1 ")
 
 
+# Mainstream-Sender: wichtige Sender, die als eigene Gruppe über den Spezialsendern stehen
+MAINSTREAM_PRIORITY = {
+    "RTL": 1, "RTL 2": 2, "SAT 1": 3, "VOX": 4, "KABEL 1": 5, "DMAX": 6,
+    "PRO 7": 7, "SERVUS TV": 8, "DISCOVERY": 9, "ANIMAL PLANET": 10,
+    "HISTORY": 11, "AUTO MOTOR SPORT": 12, "TERRA MATER WILD": 13,
+}
+
+MAINSTREAM_NAMES = {
+    "RTL", "RTL 2", "SAT 1", "VOX", "KABEL 1", "DMAX", "PRO 7",
+    "SERVUS TV", "DISCOVERY", "ANIMAL PLANET", "HISTORY",
+    "AUTO MOTOR SPORT", "TERRA MATER WILD",
+}
+
+
+def is_mainstream(name: str, canonical: str | None) -> bool:
+    if canonical in MAINSTREAM_NAMES:
+        return True
+    upper = name.upper()
+    for suf in (" HD", " HD+", " RAW", " BACKUP", " BACKUP 2", " BACKUP 3",
+                " FHD", " SD", " HEVC", " (LOCAL)", " (MATCH TIME)",
+                " [LIVE DURING EVENTS ONLY]", " [ONLY DURING EVENTS]",
+                " [SPIELTAG]", " (BACKUP)", " (BACKUP 2)", " (BACKUP 3)",
+                " (1)", " (2)", " (3)", " (4)", " (5)", " (6)", " (7)",
+                " (8)", " (9)", " (10)", " (ONLY DURING EVENTS)",
+                "(MATCH TIME)", "(SPIELTAG)", " []", " (DE)", " (AT)", " (CH)"):
+        if upper.endswith(suf):
+            upper = upper[: -len(suf)].strip()
+    for suf in (" HD", " HD+", " RAW", " BACKUP", " BACKUP 2", " BACKUP 3",
+                " FHD", " SD", " HEVC", " (LOCAL)", " (MATCH TIME)",
+                " [LIVE DURING EVENTS ONLY]", " [ONLY DURING EVENTS]",
+                " [SPIELTAG]", " (BACKUP)", " (BACKUP 2)", " (BACKUP 3)",
+                " (1)", " (2)", " (3)", " (4)", " (5)", " (6)", " (7)",
+                " (8)", " (9)", " (10)", " (ONLY DURING EVENTS)",
+                "(MATCH TIME)", "(SPIELTAG)", " []", " (DE)", " (AT)", " (CH)"):
+        if upper.endswith(suf):
+            upper = upper[: -len(suf)].strip()
+    return slug_name(upper) in {slug_name(s) for s in MAINSTREAM_NAMES}
+
+
 def is_special(name: str) -> bool:
     upper = name.upper()
     return upper.startswith("SERIE 24/7") or upper.startswith("FILM 24/7")
@@ -300,6 +341,9 @@ def is_special(name: str) -> bool:
 
 def group_for(name: str, canonical: str | None, tvg_id: str | None) -> str:
     upper = name.upper()
+
+    if is_mainstream(name, canonical):
+        return "Mainstream"
 
     if is_special(name):
         if upper.startswith("FILM 24/7"):
@@ -552,6 +596,7 @@ CATEGORY_ORDER = [
     "Kinder",
     "Musik",
     "Nachrichten",
+    "Mainstream",
     "Film 24/7",
     "Serie 24/7",
     "Sport",
@@ -584,6 +629,8 @@ def sort_key_for(name: str, canonical: str | None, tvg_id: str | None) -> tuple:
             return (0, OEFFENTLICH_PRIORITY[canonical], name)
         if canonical in PRIVAT_PRIORITY:
             return (0, PRIVAT_PRIORITY[canonical], name)
+        if canonical in MAINSTREAM_PRIORITY:
+            return (0, MAINSTREAM_PRIORITY[canonical], name)
     if tvg_id and tvg_id in SKY_CHANNELS:
         return (0, 100 + SKY_CHANNELS[tvg_id], name)
     return (1, 0, name)
