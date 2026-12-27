@@ -755,8 +755,9 @@ def build_m3u(channels: list[dict], existing: dict[str, tuple[str, str]]) -> str
                 display = display_name(ch["name"])
             logo = logo_url_for(display, tvg_id)
 
-            # Stream-URL nutzt den ursprünglichen Vavoo-Namen
-            stream_name = quote(ch["name"], safe="")
+            # Stream-URL nutzt den normalisierten Namen (ohne Suffixe), damit
+            # das Vavoo-Add-on den Kanal im Cache findet.
+            stream_name = quote(display_name(ch["name"]), safe="")
             stream_url = f"plugin://plugin.video.vavooto/?name={stream_name}&type=vavoo"
 
             tvg_id_attr = f'tvg-id="{tvg_id}"' if tvg_id else 'tvg-id=""'
