@@ -286,13 +286,13 @@ ENTFERNT_PATTERNS = [
     r"^BLUE SPORT",
     r"^BLUETV ",
     r"^DELUXE RAP",
-    # r"^GEO TELEVISION",  # Geo Television soll bei Mainstream bleiben
     r"^SKY SPORT \d+",
     r"^SKY SPORT (F1|GOLF|TENNIS|MIX|UHD|AUSTRIA|PREMIER LEAGUE|TOP EVENT)",
     r"^SKY (BOX|SELECT|PREMIEREN|PREMIEREN 24)",
     r"^MAGENTA SPORT ",
     r"^RTL\+ SPORT EVENT",
     r"^SPORTDEUTSCHLAND EVENT",
+    r"^BBC TOP GEAR GERMANY",  # kein Stream verfügbar
 ]
 
 
