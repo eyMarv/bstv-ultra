@@ -284,13 +284,31 @@ def build_epg_additions(
 
     lines = []
 
+def build_epg_additions(
+    playlist_channels: dict[str, str],
+    existing_guide_channels: set[str],
+    days: int,
+) -> str:
+    """Erzeugt EPG-XML für Sender die noch keine EPG haben."""
+    now = datetime.now(timezone.utc)
+    today = datetime(now.year, now.month, now.day, tzinfo=timezone.utc)
+
+    lines = []
+
     needed_channels = {}
     for tvg_id, name in playlist_channels.items():
-        if tvg_id not in existing_guide_channels:
-            tsv_name = TVSPIELFILM_CHANNELS.get(tvg_id)
-            if not tsv_name:
-                continue  # Nicht in TV Spielfilm mapping -> kein EPG möglich
-            needed_channels[tvg_id] = (name, tsv_name)
+        if tvg_id in EPG_COVERED_IDS:
+            continue  # Hat bereits EPG von make_guide.py
+        # Versuche TV Spielfilm Channel-Namen zu finden
+        tsv_name = TVSPIELFILM_CHANNELS.get(tvg_id)
+        if not tsv_name:
+            # Versuch: Anzeigename als Channel-Namen nutzen (Suffixes entfernen)
+            clean_name = re.sub(r"\s*\(\d+\)\s*$", "", name)
+            clean_name = re.sub(
+                r"\s+(HD|HD\+|RAW|BACKUP|FHD|SD|HEVC)$", "", clean_name
+            ).strip()
+            tsv_name = clean_name
+        needed_channels[tvg_id] = (name, tsv_name)
 
     print(f"TV Spielfilm EPG: {len(needed_channels)} Sender ohne bestehendes EPG")
 
@@ -339,11 +357,12 @@ def main():
     playlist_channels = read_playlist_channels()
     print(f"tv.m3u: {len(playlist_channels)} Sender mit tvg-id")
 
-    head, existing_channels, tail = read_existing_guide(EXISTING_GUIDE)
-    print(f"Bestehende guide.xml: {len(existing_channels)} Sender mit EPG")
+    # Bestehende guide.xml nur zum Kopieren des Headers lesen
+    head, _, tail = read_existing_guide(EXISTING_GUIDE)
+    print(f"Bestehende guide.xml: {len(_)} Sender mit EPG")
 
     additions = build_epg_additions(
-        playlist_channels, existing_channels, DAYS_TO_GRAB
+        playlist_channels, set(), DAYS_TO_GRAB
     )
 
     # Kombiniere: head + additions + tail (ohne altes </tv>)
