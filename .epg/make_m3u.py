@@ -24,6 +24,7 @@ import json
 import re
 import time
 from pathlib import Path
+from urllib.parse import quote
 
 import requests
 
@@ -400,8 +401,8 @@ def build_m3u(channels: list[dict], existing: dict[str, tuple[str, str]]) -> str
         logo = logo_url_for(name, tvg_id)
         group = group_for(name, tvg_id)
 
-        stream_name = ch["name"].replace(" ", "+")
-        stream_url = f"plugin://plugin.video.vavooto/?name={stream_name}"
+        stream_name = quote(display_name(ch["name"]), safe="")
+        stream_url = f"plugin://plugin.video.vavooto/?name={stream_name}&type=vavoo"
 
         tvg_id_attr = f'tvg-id="{tvg_id}"' if tvg_id else 'tvg-id=""'
         logo_attr = f'tvg-logo="{logo}"' if logo else 'tvg-logo=""'
