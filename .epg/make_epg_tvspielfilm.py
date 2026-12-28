@@ -3,8 +3,6 @@
 
 Liest die bestehende guide.xml (von make_guide.py mit Sky/TV Digital/Magenta)
 und fügt für Sender ohne EPG Programm-Daten von TV Spielfilm hinzu.
-
-Schreibt die kombinierte guide.xml + guide.xml.gz im XMLTV-Format.
 """
 
 import gzip
@@ -41,10 +39,10 @@ HEADERS = {
     "Referer": "https://www.tvspielfilm.de/",
 }
 
-DAYS_TO_GRAB = 3
-REQUEST_DELAY = 0.2
+DAYS_TO_GRAB = 2
+REQUEST_DELAY = 0.15
 
-# tvg-id -> TV Spielfilm channel-Name
+# tvg-id -> TV Spielfilm channel-Name (nur Sender die TV Spielfilm abdeckt)
 TVSPIELFILM_CHANNELS = {
     "37": "ZDF",
     "38": "RTL",
@@ -120,9 +118,9 @@ TVSPIELFILM_CHANNELS = {
     "PULS24": "PULS 24",
 }
 
-# tvg-ids die bereits EPG von make_guide.py haben (werden übersprungen)
+# tvg-ids die bereits EPG von make_guide.py haben
 EPG_COVERED_IDS = {
-    "37", "38", "39", "40", "41", "42", "43", "452", "46", "468", "47",
+    "37", "38", "39", "40", "41", "42", "43", "44", "452", "46", "468", "47",
     "471", "48", "49", "50", "51", "52", "531", "532", "537", "54", "55",
     "551", "552", "56", "564", "57", "58", "603", "610", "613", "614", "615",
     "625", "626", "627", "633", "64", "659", "66", "70", "71", "757", "759",
@@ -149,30 +147,20 @@ def read_playlist_channels(path: Path = PLAYLIST) -> dict[str, str]:
 
 
 def read_existing_guide(path: Path = EXISTING_GUIDE) -> tuple[str, set[str], str]:
-    """Liest bestehende guide.xml.
-
-    Returns: (head, channel_ids, tail)
-    - head: alles vor dem ersten <channel
-    - channel_ids: Set der tvg-ids die bereits EPG haben
-    - tail: alles ab dem letzten </programme> (inkl. </tv>)
-    """
+    """Liest bestehende guide.xml."""
     if not path.exists():
-        return "", set(), ""
+        return '<?xml version="1.0" encoding="UTF-8" ?>\n<!DOCTYPE tv SYSTEM "xmltv.dtd">\n<tv>\n', set(), ""
 
     content = path.read_text(encoding="utf-8")
 
-    # Finde alles vor dem ersten <channel>
     head_match = re.match(r"(.*?<tv[^>]*>\s*)", content, re.DOTALL)
     head = head_match.group(1) if head_match else content
 
-    # Finde alle channel-IDs
     channel_ids = set(re.findall(r'<channel id="([^"]+)"', content))
 
-    # Entferne altes </tv> am Ende
     if content.rstrip().endswith("</tv>"):
         content = content.rsplit("</tv>", 1)[0]
 
-    # tail ist alles nach dem letzten </programme>
     last_programme = content.rfind("</programme>")
     if last_programme >= 0:
         tail = content[last_programme + len("</programme>"):]
@@ -186,7 +174,7 @@ def fetch_tvspielfilm_broadcasts(channel_name: str, date_str: str) -> list[dict]
     """Holt Sendungen für einen Sender an einem Tag von TV Spielfilm."""
     url = TVSPIELFILM_URL.format(date=date_str, channel=quote(channel_name))
     try:
-        r = requests.get(url, headers=HEADERS, timeout=30)
+        r = requests.get(url, headers=HEADERS, timeout=15)
         if r.status_code != 200:
             return []
         text = r.text
@@ -195,36 +183,27 @@ def fetch_tvspielfilm_broadcasts(channel_name: str, date_str: str) -> list[dict]
         return []
 
     broadcasts = []
-
     tr_pattern = re.compile(r'<tr class="hover">.*?</tr>', re.DOTALL)
     for tr in tr_pattern.finditer(text):
         tr_html = tr.group(0)
-
         time_match = re.search(
             r'<strong>\s*(\d{2}:\d{2})\s*-\s*(\d{2}:\d{2})\s*</strong>', tr_html
         )
         if not time_match:
             continue
         start_time_str, end_time_str = time_match.group(1), time_match.group(2)
-
         title_match = re.search(
             r'<a[^>]*title="([^"]+)"[^>]*target="_blank"', tr_html
         )
         title = title_match.group(1) if title_match else ""
-
         if not title:
             continue
-
         data_info_match = re.search(r'data-info="(\d+):(\d+)"', tr_html)
         if data_info_match:
             start_ts = int(data_info_match.group(1))
             end_ts = int(data_info_match.group(2))
-            start = datetime.fromtimestamp(start_ts, timezone.utc).strftime(
-                "%Y%m%d%H%M%S"
-            )
-            stop = datetime.fromtimestamp(end_ts, timezone.utc).strftime(
-                "%Y%m%d%H%M%S"
-            )
+            start = datetime.fromtimestamp(start_ts, timezone.utc).strftime("%Y%m%d%H%M%S")
+            stop = datetime.fromtimestamp(end_ts, timezone.utc).strftime("%Y%m%d%H%M%S")
         else:
             try:
                 sh, sm = map(int, start_time_str.split(":"))
@@ -241,17 +220,13 @@ def fetch_tvspielfilm_broadcasts(channel_name: str, date_str: str) -> list[dict]
                     continue
             except Exception:
                 continue
-
         desc_match = re.search(r'<p[^>]*>([^<]*)</p>', tr_html)
         description = desc_match.group(1).strip() if desc_match else ""
         description = unescape(description)
-
         fsk_match = re.search(r"ab\s+(\d+)\s+Jahren", tr_html)
         age_rating = fsk_match.group(1) if fsk_match else ""
-
         jahr_match = re.search(r"\b(19|20)\d{2}\b", tr_html)
         year = jahr_match.group(0) if jahr_match else ""
-
         genre_match = re.search(
             r"\b(Komödie|Spielfilm|Dokumentation|Serie|Show|Nachrichten|Sport|Krimi|"
             r"Action|Abenteuer|Fantasy|Horror|Western|Thriller|Mystery|"
@@ -259,7 +234,6 @@ def fetch_tvspielfilm_broadcasts(channel_name: str, date_str: str) -> list[dict]
             tr_html,
         )
         genre = genre_match.group(0) if genre_match else ""
-
         broadcasts.append({
             "start": start,
             "stop": stop,
@@ -269,20 +243,12 @@ def fetch_tvspielfilm_broadcasts(channel_name: str, date_str: str) -> list[dict]
             "year": year,
             "age_rating": age_rating,
         })
-
     return broadcasts
 
 
-def build_epg_additions(
-    playlist_channels: dict[str, str],
-    existing_guide_channels: set[str],
-    days: int,
-) -> str:
-    """Erzeugt EPG-XML für Sender die noch keine EPG haben."""
-    now = datetime.now(timezone.utc)
-    today = datetime(now.year, now.month, now.day, tzinfo=timezone.utc)
+def xml_escape(value: str) -> str:
+    return value.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
-    lines = []
 
 def build_epg_additions(
     playlist_channels: dict[str, str],
@@ -292,29 +258,21 @@ def build_epg_additions(
     """Erzeugt EPG-XML für Sender die noch keine EPG haben."""
     now = datetime.now(timezone.utc)
     today = datetime(now.year, now.month, now.day, tzinfo=timezone.utc)
-
     lines = []
 
     needed_channels = {}
     for tvg_id, name in playlist_channels.items():
         if tvg_id in EPG_COVERED_IDS:
-            continue  # Hat bereits EPG von make_guide.py
-        # Versuche TV Spielfilm Channel-Namen zu finden
+            continue
         tsv_name = TVSPIELFILM_CHANNELS.get(tvg_id)
         if not tsv_name:
-            # Versuch: Anzeigename als Channel-Namen nutzen (Suffixes entfernen)
-            clean_name = re.sub(r"\s*\(\d+\)\s*$", "", name)
-            clean_name = re.sub(
-                r"\s+(HD|HD\+|RAW|BACKUP|FHD|SD|HEVC)$", "", clean_name
-            ).strip()
-            tsv_name = clean_name
+            continue
         needed_channels[tvg_id] = (name, tsv_name)
 
-    print(f"TV Spielfilm EPG: {len(needed_channels)} Sender ohne bestehendes EPG")
+    print(f"TV Spielfilm EPG: {len(needed_channels)} Sender ohne EPG")
 
     for tvg_id, (pl_name, tsv_name) in needed_channels.items():
         print(f"  {tvg_id} = {tsv_name} ({pl_name})")
-
         lines.append(f'\t<channel id="{xml_escape(tvg_id)}">')
         lines.append(f'\t\t<display-name lang="de">{xml_escape(pl_name)}</display-name>')
         lines.append('\t</channel>')
@@ -323,14 +281,12 @@ def build_epg_additions(
             day = today + timedelta(days=i)
             date_str = day.strftime("%Y-%m-%d")
             broadcasts = fetch_tvspielfilm_broadcasts(tsv_name, date_str)
-
             for prog in broadcasts:
                 esc_title = xml_escape(prog["title"])
                 esc_desc = xml_escape(prog["description"]) or "No Program Information available"
                 esc_genre = xml_escape(prog["genre"])
                 esc_year = xml_escape(prog["year"])
                 esc_rating = xml_escape(prog["age_rating"])
-
                 lines.append(
                     f'\t<programme start="{prog["start"]} +0000" '
                     f'stop="{prog["stop"]} +0000" channel="{xml_escape(tvg_id)}">'
@@ -347,7 +303,6 @@ def build_epg_additions(
                     lines.append(f'\t\t\t<value>{esc_rating}</value>')
                     lines.append('\t\t</rating>')
                 lines.append('\t</programme>')
-
             time.sleep(REQUEST_DELAY)
 
     return "\n".join(lines) + "\n"
@@ -357,16 +312,18 @@ def main():
     playlist_channels = read_playlist_channels()
     print(f"tv.m3u: {len(playlist_channels)} Sender mit tvg-id")
 
-    # Bestehende guide.xml nur zum Kopieren des Headers lesen
-    head, _, tail = read_existing_guide(EXISTING_GUIDE)
-    print(f"Bestehende guide.xml: {len(_)} Sender mit EPG")
+    head, existing_channels, tail = read_existing_guide(EXISTING_GUIDE)
+    print(f"Bestehende guide.xml: {len(existing_channels)} Sender mit EPG")
 
     additions = build_epg_additions(
-        playlist_channels, set(), DAYS_TO_GRAB
+        playlist_channels, existing_channels, DAYS_TO_GRAB
     )
 
-    # Kombiniere: head + additions + tail (ohne altes </tv>)
-    combined = head + additions + tail + "\n</tv>\n"
+    tail_clean = tail.rstrip()
+    if tail_clean.endswith("</tv>"):
+        tail_clean = tail_clean[:-len("</tv>")].rstrip()
+
+    combined = head + additions + tail_clean + "\n</tv>\n"
 
     GUIDE_OUT.write_text(combined, encoding="utf-8")
     print(f"Geschrieben: {GUIDE_OUT}")
