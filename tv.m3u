@@ -19,6 +19,8 @@ plugin://plugin.video.vavooto/?name=SWR&type=vavoo
 plugin://plugin.video.vavooto/?name=HR&type=vavoo
 #EXTINF:-1 tvg-id="48" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/mdr.png",MDR
 plugin://plugin.video.vavooto/?name=MDR&type=vavoo
+#EXTINF:-1 tvg-id="52" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/rbb.png",RBB
+plugin://plugin.video.vavooto/?name=RBB&type=vavoo
 #EXTINF:-1 tvg-id="194" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/phoenix.png",PHOENIX
 plugin://plugin.video.vavooto/?name=PHOENIX&type=vavoo
 #EXTINF:-1 tvg-id="KiKA.de" group-title="Öffentlich-rechtlich" tvg-logo="https://eymarv.github.io/logos/kika.png",KIKA
@@ -43,8 +45,8 @@ plugin://plugin.video.vavooto/?name=SAT%201&type=vavoo
 plugin://plugin.video.vavooto/?name=PRO%207&type=vavoo
 #EXTINF:-1 tvg-id="42" group-title="Privat Deutschland" tvg-logo="https://eymarv.github.io/logos/vox.png",VOX
 plugin://plugin.video.vavooto/?name=VOX&type=vavoo
-#EXTINF:-1 tvg-id="Kabel1.de" group-title="Privat Deutschland" tvg-logo="https://eymarv.github.io/logos/kabel1.png",KABEL 1
-plugin://plugin.video.vavooto/?name=KABEL%201&type=vavoo
+#EXTINF:-1 tvg-id="kabeleins.de" group-title="Privat Deutschland" tvg-logo="",KABEL EINS
+plugin://plugin.video.vavooto/?name=KABEL%20EINS&type=vavoo
 #EXTINF:-1 tvg-id="507" group-title="Privat Deutschland" tvg-logo="https://eymarv.github.io/logos/dmax.png",DMAX
 plugin://plugin.video.vavooto/?name=DMAX&type=vavoo
 #EXTINF:-1 tvg-id="Nitro.de" group-title="Privat Deutschland" tvg-logo="https://eymarv.github.io/logos/nitro.png",NITRO
@@ -69,8 +71,6 @@ plugin://plugin.video.vavooto/?name=SAT%201%20GOLD&type=vavoo
 plugin://plugin.video.vavooto/?name=PRO%207%20MAXX&type=vavoo
 #EXTINF:-1 tvg-id="Pro7Fun.de" group-title="Privat Deutschland" tvg-logo="https://eymarv.github.io/logos/pro7fun.png",PRO 7 FUN
 plugin://plugin.video.vavooto/?name=PRO%207%20FUN&type=vavoo
-#EXTINF:-1 tvg-id="Voxup.de" group-title="Privat Deutschland" tvg-logo="https://eymarv.github.io/logos/voxup.png",VOX UP
-plugin://plugin.video.vavooto/?name=VOX%20UP&type=vavoo
 #EXTINF:-1 tvg-id="kabel1.de" group-title="Privat Deutschland" tvg-logo="https://eymarv.github.io/logos/kabel1.png",KABEL 1 CLASSICS
 plugin://plugin.video.vavooto/?name=KABEL%201%20CLASSICS&type=vavoo
 #EXTINF:-1 tvg-id="kabeleinsDoku.de" group-title="Privat Deutschland" tvg-logo="",KABEL EINS DOKU
@@ -103,8 +103,6 @@ plugin://plugin.video.vavooto/?name=SKY%20ACTION&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20ATLANTIC&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaClassics.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/skycinemaclassics.png",SKY CINEMA CLASSICS
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20CLASSICS&type=vavoo
-#EXTINF:-1 tvg-id="SkyCinemaDocumentaries.de" group-title="Filme & Serien" tvg-logo="",SKY CINEMA DOCUMENTARIES
-plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20DOCUMENTARIES&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaFamily.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/skycinemafamily.png",SKY CINEMA FAMILY
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20FAMILY&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaBestOf.de" group-title="Filme & Serien" tvg-logo="",SKY CINEMA HITS
@@ -113,6 +111,8 @@ plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20HITS&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20PREMIEREN&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaSpecial.de" group-title="Filme & Serien" tvg-logo="",SKY CINEMA SPECIAL
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20SPECIAL&type=vavoo
+#EXTINF:-1 tvg-id="SkyDocumentaries.de" group-title="Filme & Serien" tvg-logo="https://eymarv.github.io/logos/skydocumentaries.png",SKY DOCUMENTARIES
+plugin://plugin.video.vavooto/?name=SKY%20DOCUMENTARIES&type=vavoo
 #EXTINF:-1 tvg-id="SkyFamily.de" group-title="Filme & Serien" tvg-logo="",SKY FAMILY
 plugin://plugin.video.vavooto/?name=SKY%20FAMILY&type=vavoo
 #EXTINF:-1 tvg-id="SkyFun.de" group-title="Filme & Serien" tvg-logo="",SKY FUN
@@ -141,8 +141,8 @@ plugin://plugin.video.vavooto/?name=DISNEY%20CHANNEL&type=vavoo
 plugin://plugin.video.vavooto/?name=DISNEY%20JUNIOR&type=vavoo
 #EXTINF:-1 tvg-id="NickJr.de" group-title="Kinder" tvg-logo="",NICK JR
 plugin://plugin.video.vavooto/?name=NICK%20JR&type=vavoo
-#EXTINF:-1 tvg-id="Toggo.de" group-title="Kinder" tvg-logo="",TOGGO
-plugin://plugin.video.vavooto/?name=TOGGO&type=vavoo
+#EXTINF:-1 tvg-id="TOGGOplus.de" group-title="Kinder" tvg-logo="https://eymarv.github.io/logos/toggoplus.png",TOGGO PLUS
+plugin://plugin.video.vavooto/?name=TOGGO%20PLUS&type=vavoo
 #EXTINF:-1 tvg-id="70" group-title="Musik" tvg-logo="https://eymarv.github.io/logos/mtv.png",MTV
 plugin://plugin.video.vavooto/?name=MTV&type=vavoo
 #EXTINF:-1 tvg-id="511" group-title="Musik" tvg-logo="https://eymarv.github.io/logos/deluxemusic.png",DELUXE MUSIC
@@ -157,8 +157,6 @@ plugin://plugin.video.vavooto/?name=N24%20DOKU&type=vavoo
 plugin://plugin.video.vavooto/?name=DAZN%20EUROSPORT%201&type=vavoo
 #EXTINF:-1 tvg-id="DaznEurosport2.de" group-title="Sport" tvg-logo="",DAZN EUROSPORT 2
 plugin://plugin.video.vavooto/?name=DAZN%20EUROSPORT%202&type=vavoo
-#EXTINF:-1 tvg-id="DaznSportdigital.de" group-title="Sport" tvg-logo="",DAZN SPORTDIGITAL
-plugin://plugin.video.vavooto/?name=DAZN%20SPORTDIGITAL&type=vavoo
 #EXTINF:-1 tvg-id="EdgeSport.de" group-title="Sport" tvg-logo="",EDGESPORT
 plugin://plugin.video.vavooto/?name=EDGESPORT&type=vavoo
 #EXTINF:-1 tvg-id="Eurosport1LiveDuringEventsOnly.de" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/eurosport1.png",EUROSPORT 1
@@ -173,8 +171,10 @@ plugin://plugin.video.vavooto/?name=EUROSPORT%201&type=vavoo
 plugin://plugin.video.vavooto/?name=EUROSPORT%201&type=vavoo
 #EXTINF:-1 tvg-id="Eurosport1LiveDuringEventsOnly.de" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/eurosport1.png",EUROSPORT 1
 plugin://plugin.video.vavooto/?name=EUROSPORT%201&type=vavoo
-#EXTINF:-1 tvg-id="Eurosport1Deutschland.de" group-title="Sport" tvg-logo="",EUROSPORT 1 DEUTSCHLAND
-plugin://plugin.video.vavooto/?name=EUROSPORT%201%20DEUTSCHLAND&type=vavoo
+#EXTINF:-1 tvg-id="Eurosport1LiveDuringEventsOnly.de" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/eurosport1.png",EUROSPORT 1
+plugin://plugin.video.vavooto/?name=EUROSPORT%201&type=vavoo
+#EXTINF:-1 tvg-id="Eurosport1LiveDuringEventsOnly.de" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/eurosport1.png",EUROSPORT 1
+plugin://plugin.video.vavooto/?name=EUROSPORT%201&type=vavoo
 #EXTINF:-1 tvg-id="Eurosport.2.dk" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/eurosport2.png",EUROSPORT 2
 plugin://plugin.video.vavooto/?name=EUROSPORT%202&type=vavoo
 #EXTINF:-1 tvg-id="Eurosport.2.dk" group-title="Sport" tvg-logo="https://eymarv.github.io/logos/eurosport2.png",EUROSPORT 2
@@ -255,8 +255,6 @@ plugin://plugin.video.vavooto/?name=PULS%2024&type=vavoo
 plugin://plugin.video.vavooto/?name=ORF%20III&type=vavoo
 #EXTINF:-1 tvg-id="ORFSportPlus.at" group-title="Österreich / Schweiz" tvg-logo="https://eymarv.github.io/logos/orfsportplus.png",ORF SPORT
 plugin://plugin.video.vavooto/?name=ORF%20SPORT&type=vavoo
-#EXTINF:-1 tvg-id="Puls4Austria.de" group-title="Österreich / Schweiz" tvg-logo="",PULS 4 AUSTRIA
-plugin://plugin.video.vavooto/?name=PULS%204%20AUSTRIA&type=vavoo
 #EXTINF:-1 tvg-id="ServusTV.at" group-title="Österreich / Schweiz" tvg-logo="https://eymarv.github.io/logos/servustv.png",SERVUS TV
 plugin://plugin.video.vavooto/?name=SERVUS%20TV&type=vavoo
 #EXTINF:-1 tvg-id="SRFernsehen.de" group-title="Österreich / Schweiz" tvg-logo="",SR FERNSEHEN
@@ -277,6 +275,12 @@ plugin://plugin.video.vavooto/?name=TLC&type=vavoo
 plugin://plugin.video.vavooto/?name=TLC&type=vavoo
 #EXTINF:-1 tvg-id="4003" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/tlc.png",TLC
 plugin://plugin.video.vavooto/?name=TLC&type=vavoo
+#EXTINF:-1 tvg-id="4003" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/tlc.png",TLC
+plugin://plugin.video.vavooto/?name=TLC&type=vavoo
+#EXTINF:-1 tvg-id="4003" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/tlc.png",TLC
+plugin://plugin.video.vavooto/?name=TLC&type=vavoo
+#EXTINF:-1 tvg-id="4004" group-title="Deutschland" tvg-logo="",CRIME & INVESTIGATION
+plugin://plugin.video.vavooto/?name=CRIME%20%26%20INVESTIGATION&type=vavoo
 #EXTINF:-1 tvg-id="4004" group-title="Deutschland" tvg-logo="",CRIME + INVESTIGATION
 plugin://plugin.video.vavooto/?name=CRIME%20%2B%20INVESTIGATION&type=vavoo
 #EXTINF:-1 tvg-id="4004" group-title="Deutschland" tvg-logo="",CRIME INVESTIGATION
@@ -365,8 +369,6 @@ plugin://plugin.video.vavooto/?name=ORF%201&type=vavoo
 plugin://plugin.video.vavooto/?name=ORF1&type=vavoo
 #EXTINF:-1 tvg-id="55" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/orf2.png",ORF 2
 plugin://plugin.video.vavooto/?name=ORF%202&type=vavoo
-#EXTINF:-1 tvg-id="55" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/orf2.png",ORF 2
-plugin://plugin.video.vavooto/?name=ORF%202&type=vavoo
 #EXTINF:-1 tvg-id="507" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/dmax.png",DMAX
 plugin://plugin.video.vavooto/?name=DMAX&type=vavoo
 #EXTINF:-1 tvg-id="507" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/dmax.png",DMAX
@@ -397,6 +399,8 @@ plugin://plugin.video.vavooto/?name=13TH%20STREET&type=vavoo
 plugin://plugin.video.vavooto/?name=3%20SAT&type=vavoo
 #EXTINF:-1 tvg-id="6eren.dk" group-title="Deutschland" tvg-logo="",6EREN
 plugin://plugin.video.vavooto/?name=6EREN&type=vavoo
+#EXTINF:-1 tvg-id="AlexBerlin.de" group-title="Deutschland" tvg-logo="",ALEX BERLIN
+plugin://plugin.video.vavooto/?name=ALEX%20BERLIN&type=vavoo
 #EXTINF:-1 tvg-id="Allgau.de" group-title="Deutschland" tvg-logo="",ALLGAU
 plugin://plugin.video.vavooto/?name=ALLGAU&type=vavoo
 #EXTINF:-1 tvg-id="AllgauTV.de" group-title="Deutschland" tvg-logo="",ALLGAU TV
@@ -413,8 +417,6 @@ plugin://plugin.video.vavooto/?name=AMAZON%20PRIME&type=vavoo
 plugin://plugin.video.vavooto/?name=AMAZON%20PRIME%20SPORT%20%5BNUR%20LIVE%20STREAMING%5D&type=vavoo
 #EXTINF:-1 tvg-id="AmazonPrimeVideo1.de" group-title="Deutschland" tvg-logo="",AMAZON PRIME VIDEO 1
 plugin://plugin.video.vavooto/?name=AMAZON%20PRIME%20VIDEO%201&type=vavoo
-#EXTINF:-1 tvg-id="AmazonPrimeVideo2.de" group-title="Deutschland" tvg-logo="",AMAZON PRIME VIDEO 2
-plugin://plugin.video.vavooto/?name=AMAZON%20PRIME%20VIDEO%202&type=vavoo
 #EXTINF:-1 tvg-id="AnimalPlanet.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/animalplanet.png",ANIMAL PLANET
 plugin://plugin.video.vavooto/?name=ANIMAL%20PLANET&type=vavoo
 #EXTINF:-1 tvg-id="AnimalPlanet.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/animalplanet.png",ANIMAL PLANET
@@ -445,8 +447,6 @@ plugin://plugin.video.vavooto/?name=ARTE&type=vavoo
 plugin://plugin.video.vavooto/?name=ARTE&type=vavoo
 #EXTINF:-1 tvg-id="arte.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/arte.png",ARTE
 plugin://plugin.video.vavooto/?name=ARTE&type=vavoo
-#EXTINF:-1 tvg-id="Atv1.de" group-title="Deutschland" tvg-logo="",ATV 1
-plugin://plugin.video.vavooto/?name=ATV%201&type=vavoo
 #EXTINF:-1 tvg-id="ATV2.at" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/atv2.png",ATV 2
 plugin://plugin.video.vavooto/?name=ATV%202&type=vavoo
 #EXTINF:-1 tvg-id="Augsburg.de" group-title="Deutschland" tvg-logo="",AUGSBURG
@@ -461,20 +461,20 @@ plugin://plugin.video.vavooto/?name=AUTO%20MOTOR%20SPORT&type=vavoo
 plugin://plugin.video.vavooto/?name=AUTO%20MOTOR%20SPORT&type=vavoo
 #EXTINF:-1 tvg-id="AutoMotorSport.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/automotorsport.png",AUTO MOTOR SPORT
 plugin://plugin.video.vavooto/?name=AUTO%20MOTOR%20SPORT&type=vavoo
+#EXTINF:-1 tvg-id="AutoMotorSport.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/automotorsport.png",AUTO MOTOR SPORT
+plugin://plugin.video.vavooto/?name=AUTO%20MOTOR%20SPORT&type=vavoo
 #EXTINF:-1 tvg-id="Axn.de" group-title="Deutschland" tvg-logo="",AXN
 plugin://plugin.video.vavooto/?name=AXN&type=vavoo
 #EXTINF:-1 tvg-id="Axn.de" group-title="Deutschland" tvg-logo="",AXN
 plugin://plugin.video.vavooto/?name=AXN&type=vavoo
+#EXTINF:-1 tvg-id="AXNBlack.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/axnblack.png",AXN BLACK
+plugin://plugin.video.vavooto/?name=AXN%20BLACK&type=vavoo
 #EXTINF:-1 tvg-id="BabyTv.de" group-title="Deutschland" tvg-logo="",BABY TV
 plugin://plugin.video.vavooto/?name=BABY%20TV&type=vavoo
 #EXTINF:-1 tvg-id="BadenTV.de" group-title="Deutschland" tvg-logo="",BADEN TV
 plugin://plugin.video.vavooto/?name=BADEN%20TV&type=vavoo
 #EXTINF:-1 tvg-id="BadenTV.de" group-title="Deutschland" tvg-logo="",BADEN TV
 plugin://plugin.video.vavooto/?name=BADEN%20TV&type=vavoo
-#EXTINF:-1 tvg-id="BadenTVSud.de" group-title="Deutschland" tvg-logo="",BADEN TV SÜD
-plugin://plugin.video.vavooto/?name=BADEN%20TV%20S%C3%9CD&type=vavoo
-#EXTINF:-1 tvg-id="BauersuchtFrau.de" group-title="Deutschland" tvg-logo="",BAUER SUCHT FRAU
-plugin://plugin.video.vavooto/?name=BAUER%20SUCHT%20FRAU&type=vavoo
 #EXTINF:-1 tvg-id="BbcTopGearGermany.de" group-title="Deutschland" tvg-logo="",BBC TOP GEAR GERMANY
 plugin://plugin.video.vavooto/?name=BBC%20TOP%20GEAR%20GERMANY&type=vavoo
 #EXTINF:-1 tvg-id="Bergblick.de" group-title="Deutschland" tvg-logo="",BERGBLICK
@@ -493,132 +493,8 @@ plugin://plugin.video.vavooto/?name=BIBEL%20TV%20MUSIK&type=vavoo
 plugin://plugin.video.vavooto/?name=BIG%20BROTHER&type=vavoo
 #EXTINF:-1 tvg-id="BildTv.de" group-title="Deutschland" tvg-logo="",BILD TV
 plugin://plugin.video.vavooto/?name=BILD%20TV&type=vavoo
-#EXTINF:-1 tvg-id="BLKRegionalTV.de" group-title="Deutschland" tvg-logo="",BLK REGIONAL TV
-plugin://plugin.video.vavooto/?name=BLK%20REGIONAL%20TV&type=vavoo
 #EXTINF:-1 tvg-id="BloombergOriginals.de" group-title="Deutschland" tvg-logo="",BLOOMBERG ORIGINALS
 plugin://plugin.video.vavooto/?name=BLOOMBERG%20ORIGINALS&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport1.ch" group-title="Deutschland" tvg-logo="",BLUE SPORT 1
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%201&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport1Hdr.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 1 UHD HDR
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%201%20UHD%20HDR&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport10.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 10
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%2010&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport11.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 11
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%2011&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport12.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 12
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%2012&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport13.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 13
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%2013&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport14.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 14
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%2014&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport15.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 15
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%2015&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport2.ch" group-title="Deutschland" tvg-logo="",BLUE SPORT 2
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%202&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport2Hdr.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 2 UHD HDR
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%202%20UHD%20HDR&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport3.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 3
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%203&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport3Hdr.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 3 UHD HDR
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%203%20UHD%20HDR&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport4.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 4
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%204&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport4Hdr.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 4 UHD HDR
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%204%20UHD%20HDR&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport5.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 5
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%205&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport6.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 6
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%206&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport7.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 7
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%207&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport8.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 8
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%208&type=vavoo
-#EXTINF:-1 tvg-id="BlueSport9.de" group-title="Deutschland" tvg-logo="",BLUE SPORT 9
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%209&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect1.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 1
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%201&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect1Hdr.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 1 UHD HDR
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%201%20UHD%20HDR&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect10.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 10
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%2010&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect11.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 11
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%2011&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect15.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 15
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%2015&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect3Hdr.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 3 UHD HDR
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%203%20UHD%20HDR&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect4.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 4
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%204&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect4Hdr.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 4 UHD HDR
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%204%20UHD%20HDR&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect5.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 5
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%205&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect6.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 6
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%206&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect7.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 7
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%207&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect8.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 8
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%208&type=vavoo
-#EXTINF:-1 tvg-id="BlueSportDirect9.de" group-title="Deutschland" tvg-logo="",BLUE SPORT DIRECT 9
-plugin://plugin.video.vavooto/?name=BLUE%20SPORT%20DIRECT%209&type=vavoo
-#EXTINF:-1 tvg-id="BluetvAbenteuer.de" group-title="Deutschland" tvg-logo="",BLUETV 4K ABENTEUER
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20ABENTEUER&type=vavoo
-#EXTINF:-1 tvg-id="BluetvAction.de" group-title="Deutschland" tvg-logo="",BLUETV 4K ACTION
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20ACTION&type=vavoo
-#EXTINF:-1 tvg-id="BluetvBollywood.de" group-title="Deutschland" tvg-logo="",BLUETV 4K BOLLYWOOD
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20BOLLYWOOD&type=vavoo
-#EXTINF:-1 tvg-id="BluetvDrama.de" group-title="Deutschland" tvg-logo="",BLUETV 4K DRAMA
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20DRAMA&type=vavoo
-#EXTINF:-1 tvg-id="BluetvFamilie.de" group-title="Deutschland" tvg-logo="",BLUETV 4K FAMILIE
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20FAMILIE&type=vavoo
-#EXTINF:-1 tvg-id="BluetvFantasy.de" group-title="Deutschland" tvg-logo="",BLUETV 4K FANTASY
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20FANTASY&type=vavoo
-#EXTINF:-1 tvg-id="BluetvHorror.de" group-title="Deutschland" tvg-logo="",BLUETV 4K HORROR
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20HORROR&type=vavoo
-#EXTINF:-1 tvg-id="BluetvKomDie.de" group-title="Deutschland" tvg-logo="",BLUETV 4K KOM DIE
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20KOM%20DIE&type=vavoo
-#EXTINF:-1 tvg-id="BluetvKrimi.de" group-title="Deutschland" tvg-logo="",BLUETV 4K KRIMI
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20KRIMI&type=vavoo
-#EXTINF:-1 tvg-id="BluetvLiebesfilm.de" group-title="Deutschland" tvg-logo="",BLUETV 4K LIEBESFILM
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20LIEBESFILM&type=vavoo
-#EXTINF:-1 tvg-id="BluetvMystery.de" group-title="Deutschland" tvg-logo="",BLUETV 4K MYSTERY
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20MYSTERY&type=vavoo
-#EXTINF:-1 tvg-id="BluetvThriller.de" group-title="Deutschland" tvg-logo="",BLUETV 4K THRILLER
-plugin://plugin.video.vavooto/?name=BLUETV%204K%20THRILLER&type=vavoo
-#EXTINF:-1 tvg-id="BluetvAbenteuer.de" group-title="Deutschland" tvg-logo="",BLUETV ABENTEUER ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20ABENTEUER%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvAction1.de" group-title="Deutschland" tvg-logo="",BLUETV ACTION 1 ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20ACTION%201%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvAction2.de" group-title="Deutschland" tvg-logo="",BLUETV ACTION 2 ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20ACTION%202%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvAction3.de" group-title="Deutschland" tvg-logo="",BLUETV ACTION 3 ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20ACTION%203%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvBollywood.de" group-title="Deutschland" tvg-logo="",BLUETV BOLLYWOOD ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20BOLLYWOOD%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvDoku.de" group-title="Deutschland" tvg-logo="",BLUETV DOKU ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20DOKU%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvDrama.de" group-title="Deutschland" tvg-logo="",BLUETV DRAMA ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20DRAMA%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvFamilie1.de" group-title="Deutschland" tvg-logo="",BLUETV FAMILIE 1 ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20FAMILIE%201%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvFamilie2.de" group-title="Deutschland" tvg-logo="",BLUETV FAMILIE 2 ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20FAMILIE%202%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvHistorie.de" group-title="Deutschland" tvg-logo="",BLUETV HISTORIE ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20HISTORIE%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvHorror1.de" group-title="Deutschland" tvg-logo="",BLUETV HORROR 1 ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20HORROR%201%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvKomodie.de" group-title="Deutschland" tvg-logo="",BLUETV KOMODIE ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20KOMODIE%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvKrimi.de" group-title="Deutschland" tvg-logo="",BLUETV KRIMI ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20KRIMI%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvLiebesfilm1.de" group-title="Deutschland" tvg-logo="",BLUETV LIEBESFILM 1 ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20LIEBESFILM%201%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvMystery.de" group-title="Deutschland" tvg-logo="",BLUETV MYSTERY ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20MYSTERY%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvSciencefiction.de" group-title="Deutschland" tvg-logo="",BLUETV SCIENCE-FICTION ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20SCIENCE-FICTION%20%CA%9C%E1%B4%85&type=vavoo
-#EXTINF:-1 tvg-id="BluetvThriller.de" group-title="Deutschland" tvg-logo="",BLUETV THRILLER ʜᴅ
-plugin://plugin.video.vavooto/?name=BLUETV%20THRILLER%20%CA%9C%E1%B4%85&type=vavoo
 #EXTINF:-1 tvg-id="BonGusto.de" group-title="Deutschland" tvg-logo="",BON GUSTO
 plugin://plugin.video.vavooto/?name=BON%20GUSTO&type=vavoo
 #EXTINF:-1 tvg-id="Boomerang.de" group-title="Deutschland" tvg-logo="",BOOMERANG
@@ -629,10 +505,10 @@ plugin://plugin.video.vavooto/?name=BOOMERANG&type=vavoo
 plugin://plugin.video.vavooto/?name=BOOMERANG&type=vavoo
 #EXTINF:-1 tvg-id="Boomerang.de" group-title="Deutschland" tvg-logo="",BOOMERANG
 plugin://plugin.video.vavooto/?name=BOOMERANG&type=vavoo
-#EXTINF:-1 tvg-id="Boomerang.de" group-title="Deutschland" tvg-logo="",BOOMERANG
-plugin://plugin.video.vavooto/?name=BOOMERANG&type=vavoo
 #EXTINF:-1 tvg-id="BrFernsehenSud.de" group-title="Deutschland" tvg-logo="",BR FERNSEHEN SUD
 plugin://plugin.video.vavooto/?name=BR%20FERNSEHEN%20SUD&type=vavoo
+#EXTINF:-1 tvg-id="crimeplusinvestigation.de" group-title="Deutschland" tvg-logo="",C+I
+plugin://plugin.video.vavooto/?name=C%2BI&type=vavoo
 #EXTINF:-1 tvg-id="Canal9.ch" group-title="Deutschland" tvg-logo="",CANAL 9
 plugin://plugin.video.vavooto/?name=CANAL%209&type=vavoo
 #EXTINF:-1 tvg-id="CanalAction.de" group-title="Deutschland" tvg-logo="",CANAL+ ACTION
@@ -663,20 +539,28 @@ plugin://plugin.video.vavooto/?name=CINEDOME%20007&type=vavoo
 plugin://plugin.video.vavooto/?name=CINEDOME%20ACTION&type=vavoo
 #EXTINF:-1 tvg-id="CinedomeAnimation.de" group-title="Deutschland" tvg-logo="",CINEDOME ANIMATION
 plugin://plugin.video.vavooto/?name=CINEDOME%20ANIMATION&type=vavoo
+#EXTINF:-1 tvg-id="CinedomeCinema.de" group-title="Deutschland" tvg-logo="",CINEDOME CINEMA
+plugin://plugin.video.vavooto/?name=CINEDOME%20CINEMA&type=vavoo
 #EXTINF:-1 tvg-id="CinedomeDcMovies.de" group-title="Deutschland" tvg-logo="",CINEDOME DC MOVIES
 plugin://plugin.video.vavooto/?name=CINEDOME%20DC%20MOVIES&type=vavoo
-#EXTINF:-1 tvg-id="CinedomeFilmaxArnoldSchwarzenegger.de" group-title="Deutschland" tvg-logo="",CINEDOME FILMAX ARNOLD SCHWARZENEGGER
-plugin://plugin.video.vavooto/?name=CINEDOME%20FILMAX%20ARNOLD%20SCHWARZENEGGER&type=vavoo
-#EXTINF:-1 tvg-id="CinedomeFilmaxHarryPotter.de" group-title="Deutschland" tvg-logo="",CINEDOME FILMAX HARRY POTTER
-plugin://plugin.video.vavooto/?name=CINEDOME%20FILMAX%20HARRY%20POTTER&type=vavoo
-#EXTINF:-1 tvg-id="CinedomeFilmaxKurtRussell.de" group-title="Deutschland" tvg-logo="",CINEDOME FILMAX KURT RUSSELL
-plugin://plugin.video.vavooto/?name=CINEDOME%20FILMAX%20KURT%20RUSSELL&type=vavoo
+#EXTINF:-1 tvg-id="CinedomeFamilie.de" group-title="Deutschland" tvg-logo="",CINEDOME FAMILIE
+plugin://plugin.video.vavooto/?name=CINEDOME%20FAMILIE&type=vavoo
+#EXTINF:-1 tvg-id="CinedomeFilmaxAnimation.de" group-title="Deutschland" tvg-logo="",CINEDOME FILMAX ANIMATION
+plugin://plugin.video.vavooto/?name=CINEDOME%20FILMAX%20ANIMATION&type=vavoo
+#EXTINF:-1 tvg-id="CinedomeFilmaxBollywood2.de" group-title="Deutschland" tvg-logo="",CINEDOME FILMAX BOLLYWOOD 2
+plugin://plugin.video.vavooto/?name=CINEDOME%20FILMAX%20BOLLYWOOD%202&type=vavoo
+#EXTINF:-1 tvg-id="CinedomeFilmaxDenzelWashington.de" group-title="Deutschland" tvg-logo="",CINEDOME FILMAX DENZEL WASHINGTON
+plugin://plugin.video.vavooto/?name=CINEDOME%20FILMAX%20DENZEL%20WASHINGTON&type=vavoo
+#EXTINF:-1 tvg-id="CinedomeFilmaxFamily.de" group-title="Deutschland" tvg-logo="",CINEDOME FILMAX FAMILY
+plugin://plugin.video.vavooto/?name=CINEDOME%20FILMAX%20FAMILY&type=vavoo
+#EXTINF:-1 tvg-id="CinedomeFilmaxLeonardoDicaprio.de" group-title="Deutschland" tvg-logo="",CINEDOME FILMAX LEONARDO DICAPRIO
+plugin://plugin.video.vavooto/?name=CINEDOME%20FILMAX%20LEONARDO%20DICAPRIO&type=vavoo
 #EXTINF:-1 tvg-id="CinedomeFilmaxMarvel.de" group-title="Deutschland" tvg-logo="",CINEDOME FILMAX MARVEL
 plugin://plugin.video.vavooto/?name=CINEDOME%20FILMAX%20MARVEL&type=vavoo
 #EXTINF:-1 tvg-id="CinedomeFilmaxSylvesterStallone.de" group-title="Deutschland" tvg-logo="",CINEDOME FILMAX SYLVESTER STALLONE
 plugin://plugin.video.vavooto/?name=CINEDOME%20FILMAX%20SYLVESTER%20STALLONE&type=vavoo
-#EXTINF:-1 tvg-id="CinedomeHits.de" group-title="Deutschland" tvg-logo="",CINEDOME HITS
-plugin://plugin.video.vavooto/?name=CINEDOME%20HITS&type=vavoo
+#EXTINF:-1 tvg-id="CinedomeFilmaxTheFastTheFurious.de" group-title="Deutschland" tvg-logo="",CINEDOME FILMAX THE FAST & THE FURIOUS
+plugin://plugin.video.vavooto/?name=CINEDOME%20FILMAX%20THE%20FAST%20%26%20THE%20FURIOUS&type=vavoo
 #EXTINF:-1 tvg-id="CinedomeHorror.de" group-title="Deutschland" tvg-logo="",CINEDOME HORROR
 plugin://plugin.video.vavooto/?name=CINEDOME%20HORROR&type=vavoo
 #EXTINF:-1 tvg-id="classica.de" group-title="Deutschland" tvg-logo="",CLASSICA
@@ -757,6 +641,10 @@ plugin://plugin.video.vavooto/?name=DAZN%208&type=vavoo
 plugin://plugin.video.vavooto/?name=DAZN%209&type=vavoo
 #EXTINF:-1 tvg-id="DAZNFAST.de" group-title="Deutschland" tvg-logo="",DAZN FAST+
 plugin://plugin.video.vavooto/?name=DAZN%20FAST%2B&type=vavoo
+#EXTINF:-1 tvg-id="DaznLfcTv.de" group-title="Deutschland" tvg-logo="",DAZN LFC TV
+plugin://plugin.video.vavooto/?name=DAZN%20LFC%20TV&type=vavoo
+#EXTINF:-1 tvg-id="DaznMbl.de" group-title="Deutschland" tvg-logo="",DAZN MBL
+plugin://plugin.video.vavooto/?name=DAZN%20MBL&type=vavoo
 #EXTINF:-1 tvg-id="DaznNba.de" group-title="Deutschland" tvg-logo="",DAZN NBA
 plugin://plugin.video.vavooto/?name=DAZN%20NBA&type=vavoo
 #EXTINF:-1 tvg-id="DaznNflNetwork.de" group-title="Deutschland" tvg-logo="",DAZN NFL NETWORK
@@ -785,6 +673,8 @@ plugin://plugin.video.vavooto/?name=DB%20LIGA%204&type=vavoo
 plugin://plugin.video.vavooto/?name=DB%20LIGA%204&type=vavoo
 #EXTINF:-1 tvg-id="skybundesliga5.de" group-title="Deutschland" tvg-logo="",DB LIGA 5
 plugin://plugin.video.vavooto/?name=DB%20LIGA%205&type=vavoo
+#EXTINF:-1 tvg-id="skybundesliga5.de" group-title="Deutschland" tvg-logo="",DB LIGA 5
+plugin://plugin.video.vavooto/?name=DB%20LIGA%205&type=vavoo
 #EXTINF:-1 tvg-id="DbLiga6.de" group-title="Deutschland" tvg-logo="",DB LIGA 6
 plugin://plugin.video.vavooto/?name=DB%20LIGA%206&type=vavoo
 #EXTINF:-1 tvg-id="DbLiga6.de" group-title="Deutschland" tvg-logo="",DB LIGA 6
@@ -803,12 +693,6 @@ plugin://plugin.video.vavooto/?name=DB%20LIGA%209&type=vavoo
 plugin://plugin.video.vavooto/?name=DB%20LIGA%209&type=vavoo
 #EXTINF:-1 tvg-id="DeluxeDance.de" group-title="Deutschland" tvg-logo="",DELUXE DANCE
 plugin://plugin.video.vavooto/?name=DELUXE%20DANCE&type=vavoo
-#EXTINF:-1 tvg-id="DeluxeLounge.de" group-title="Deutschland" tvg-logo="",DELUXE LOUNGE
-plugin://plugin.video.vavooto/?name=DELUXE%20LOUNGE&type=vavoo
-#EXTINF:-1 tvg-id="DeluxeRap.de" group-title="Deutschland" tvg-logo="",DELUXE RAP
-plugin://plugin.video.vavooto/?name=DELUXE%20RAP&type=vavoo
-#EXTINF:-1 tvg-id="DerAktionRTv.de" group-title="Deutschland" tvg-logo="",DER AKTION R TV
-plugin://plugin.video.vavooto/?name=DER%20AKTION%20R%20TV&type=vavoo
 #EXTINF:-1 tvg-id="DerAktionRTv.de" group-title="Deutschland" tvg-logo="",DER AKTION R TV
 plugin://plugin.video.vavooto/?name=DER%20AKTION%20R%20TV&type=vavoo
 #EXTINF:-1 tvg-id="DerKleinePrinz.de" group-title="Deutschland" tvg-logo="",DER KLEINE PRINZ
@@ -819,6 +703,8 @@ plugin://plugin.video.vavooto/?name=DER%20KLEINE%20RITTER%20TRENK&type=vavoo
 plugin://plugin.video.vavooto/?name=DEUTSCHE%20SINEMA&type=vavoo
 #EXTINF:-1 tvg-id="DeutscheSport.de" group-title="Deutschland" tvg-logo="",DEUTSCHE SPORT
 plugin://plugin.video.vavooto/?name=DEUTSCHE%20SPORT&type=vavoo
+#EXTINF:-1 tvg-id="DeutschesMusikFernsehen.de" group-title="Deutschland" tvg-logo="",DEUTSCHES MUSIK FERNSEHEN
+plugin://plugin.video.vavooto/?name=DEUTSCHES%20MUSIK%20FERNSEHEN&type=vavoo
 #EXTINF:-1 tvg-id="DeutschesMusikFernsehen.de" group-title="Deutschland" tvg-logo="",DEUTSCHES MUSIK FERNSEHEN
 plugin://plugin.video.vavooto/?name=DEUTSCHES%20MUSIK%20FERNSEHEN&type=vavoo
 #EXTINF:-1 tvg-id="Df1Tv.de" group-title="Deutschland" tvg-logo="",DF1 TV
@@ -853,14 +739,14 @@ plugin://plugin.video.vavooto/?name=DISNEY%20CHANNEL&type=vavoo
 plugin://plugin.video.vavooto/?name=DISNEY%20CINEMAGIC&type=vavoo
 #EXTINF:-1 tvg-id="DisneyJunior.de" group-title="Deutschland" tvg-logo="",DISNEY JUNIOR
 plugin://plugin.video.vavooto/?name=DISNEY%20JUNIOR&type=vavoo
+#EXTINF:-1 tvg-id="DisneyJunior.de" group-title="Deutschland" tvg-logo="",DISNEY JUNIOR
+plugin://plugin.video.vavooto/?name=DISNEY%20JUNIOR&type=vavoo
 #EXTINF:-1 tvg-id="DisneyXd.de" group-title="Deutschland" tvg-logo="",DISNEY XD
 plugin://plugin.video.vavooto/?name=DISNEY%20XD&type=vavoo
 #EXTINF:-1 tvg-id="dk4.dk" group-title="Deutschland" tvg-logo="",DK4
 plugin://plugin.video.vavooto/?name=DK4&type=vavoo
 #EXTINF:-1 tvg-id="Dokumentation.de" group-title="Deutschland" tvg-logo="",DOKUMENTATION
 plugin://plugin.video.vavooto/?name=DOKUMENTATION&type=vavoo
-#EXTINF:-1 tvg-id="Dokusat.de" group-title="Deutschland" tvg-logo="",DOKUSAT
-plugin://plugin.video.vavooto/?name=DOKUSAT&type=vavoo
 #EXTINF:-1 tvg-id="DR.Ramasjang.dk" group-title="Deutschland" tvg-logo="",DR RAMASJANG
 plugin://plugin.video.vavooto/?name=DR%20RAMASJANG&type=vavoo
 #EXTINF:-1 tvg-id="DR1.dk" group-title="Deutschland" tvg-logo="",DR1
@@ -873,10 +759,18 @@ plugin://plugin.video.vavooto/?name=DYN%20SPORT%201&type=vavoo
 plugin://plugin.video.vavooto/?name=DYN%20SPORT%201&type=vavoo
 #EXTINF:-1 tvg-id="DynSport1.de" group-title="Deutschland" tvg-logo="",DYN SPORT 1
 plugin://plugin.video.vavooto/?name=DYN%20SPORT%201&type=vavoo
+#EXTINF:-1 tvg-id="DynSport10.de" group-title="Deutschland" tvg-logo="",DYN SPORT 10
+plugin://plugin.video.vavooto/?name=DYN%20SPORT%2010&type=vavoo
+#EXTINF:-1 tvg-id="DynSport10.de" group-title="Deutschland" tvg-logo="",DYN SPORT 10
+plugin://plugin.video.vavooto/?name=DYN%20SPORT%2010&type=vavoo
 #EXTINF:-1 tvg-id="DynSport11.de" group-title="Deutschland" tvg-logo="",DYN SPORT 11
 plugin://plugin.video.vavooto/?name=DYN%20SPORT%2011&type=vavoo
 #EXTINF:-1 tvg-id="DynSport12.de" group-title="Deutschland" tvg-logo="",DYN SPORT 12
 plugin://plugin.video.vavooto/?name=DYN%20SPORT%2012&type=vavoo
+#EXTINF:-1 tvg-id="DynSport18.de" group-title="Deutschland" tvg-logo="",DYN SPORT 18
+plugin://plugin.video.vavooto/?name=DYN%20SPORT%2018&type=vavoo
+#EXTINF:-1 tvg-id="DynSport19.de" group-title="Deutschland" tvg-logo="",DYN SPORT 19
+plugin://plugin.video.vavooto/?name=DYN%20SPORT%2019&type=vavoo
 #EXTINF:-1 tvg-id="DynSport2.de" group-title="Deutschland" tvg-logo="",DYN SPORT 2
 plugin://plugin.video.vavooto/?name=DYN%20SPORT%202&type=vavoo
 #EXTINF:-1 tvg-id="DynSport2.de" group-title="Deutschland" tvg-logo="",DYN SPORT 2
@@ -885,8 +779,6 @@ plugin://plugin.video.vavooto/?name=DYN%20SPORT%202&type=vavoo
 plugin://plugin.video.vavooto/?name=DYN%20SPORT%202&type=vavoo
 #EXTINF:-1 tvg-id="DynSport21.de" group-title="Deutschland" tvg-logo="",DYN SPORT 21
 plugin://plugin.video.vavooto/?name=DYN%20SPORT%2021&type=vavoo
-#EXTINF:-1 tvg-id="DynSport22.de" group-title="Deutschland" tvg-logo="",DYN SPORT 22
-plugin://plugin.video.vavooto/?name=DYN%20SPORT%2022&type=vavoo
 #EXTINF:-1 tvg-id="DynSport23.de" group-title="Deutschland" tvg-logo="",DYN SPORT 23
 plugin://plugin.video.vavooto/?name=DYN%20SPORT%2023&type=vavoo
 #EXTINF:-1 tvg-id="DynSport25.de" group-title="Deutschland" tvg-logo="",DYN SPORT 25
@@ -901,8 +793,6 @@ plugin://plugin.video.vavooto/?name=DYN%20SPORT%204&type=vavoo
 plugin://plugin.video.vavooto/?name=DYN%20SPORT%204&type=vavoo
 #EXTINF:-1 tvg-id="DynSport5.de" group-title="Deutschland" tvg-logo="",DYN SPORT 5
 plugin://plugin.video.vavooto/?name=DYN%20SPORT%205&type=vavoo
-#EXTINF:-1 tvg-id="DynSport6.de" group-title="Deutschland" tvg-logo="",DYN SPORT 6
-plugin://plugin.video.vavooto/?name=DYN%20SPORT%206&type=vavoo
 #EXTINF:-1 tvg-id="DynSport6.de" group-title="Deutschland" tvg-logo="",DYN SPORT 6
 plugin://plugin.video.vavooto/?name=DYN%20SPORT%206&type=vavoo
 #EXTINF:-1 tvg-id="DynSport7.de" group-title="Deutschland" tvg-logo="",DYN SPORT 7
@@ -967,14 +857,8 @@ plugin://plugin.video.vavooto/?name=EAGLE%20PJ%20MASKS&type=vavoo
 plugin://plugin.video.vavooto/?name=EB%20COLLECTION%20KUNG%20FU%20PANDA&type=vavoo
 #EXTINF:-1 tvg-id="Ebs.de" group-title="Deutschland" tvg-logo="",EBS+
 plugin://plugin.video.vavooto/?name=EBS%2B&type=vavoo
-#EXTINF:-1 tvg-id="EchtJetzt.de" group-title="Deutschland" tvg-logo="",ECHT JETZT
-plugin://plugin.video.vavooto/?name=ECHT%20JETZT&type=vavoo
-#EXTINF:-1 tvg-id="Egofm.de" group-title="Deutschland" tvg-logo="",EGOFM
-plugin://plugin.video.vavooto/?name=EGOFM&type=vavoo
 #EXTINF:-1 tvg-id="Eldotv.de" group-title="Deutschland" tvg-logo="",ELDO.TV
 plugin://plugin.video.vavooto/?name=ELDO.TV&type=vavoo
-#EXTINF:-1 tvg-id="emsTVLingen.de" group-title="Deutschland" tvg-logo="",EMS TV LINGEN
-plugin://plugin.video.vavooto/?name=EMS%20TV%20LINGEN&type=vavoo
 #EXTINF:-1 tvg-id="ErzTVStollberg.de" group-title="Deutschland" tvg-logo="",ERZ TV STOLLBERG
 plugin://plugin.video.vavooto/?name=ERZ%20TV%20STOLLBERG&type=vavoo
 #EXTINF:-1 tvg-id="eSports1.de" group-title="Deutschland" tvg-logo="",ESPORTS 1
@@ -987,16 +871,10 @@ plugin://plugin.video.vavooto/?name=ESPORTS%201&type=vavoo
 plugin://plugin.video.vavooto/?name=EURONEWS%20DEUTSCH&type=vavoo
 #EXTINF:-1 tvg-id="euronews.de" group-title="Deutschland" tvg-logo="",EURONEWS GERMANY
 plugin://plugin.video.vavooto/?name=EURONEWS%20GERMANY&type=vavoo
-#EXTINF:-1 tvg-id="Eurosport36013.de" group-title="Deutschland" tvg-logo="",EUROSPORT 360 HD 13
-plugin://plugin.video.vavooto/?name=EUROSPORT%20360%20HD%2013&type=vavoo
+#EXTINF:-1 tvg-id="Eurosport36012.de" group-title="Deutschland" tvg-logo="",EUROSPORT 360 HD 12
+plugin://plugin.video.vavooto/?name=EUROSPORT%20360%20HD%2012&type=vavoo
 #EXTINF:-1 tvg-id="eurosport3602.de" group-title="Deutschland" tvg-logo="",EUROSPORT 360 HD 2
 plugin://plugin.video.vavooto/?name=EUROSPORT%20360%20HD%202&type=vavoo
-#EXTINF:-1 tvg-id="Eurosport3608.de" group-title="Deutschland" tvg-logo="",EUROSPORT 360 HD 8
-plugin://plugin.video.vavooto/?name=EUROSPORT%20360%20HD%208&type=vavoo
-#EXTINF:-1 tvg-id="Eurosport3609.de" group-title="Deutschland" tvg-logo="",EUROSPORT 360 HD 9
-plugin://plugin.video.vavooto/?name=EUROSPORT%20360%20HD%209&type=vavoo
-#EXTINF:-1 tvg-id="Fashiontv.de" group-title="Deutschland" tvg-logo="",FASHIONTV
-plugin://plugin.video.vavooto/?name=FASHIONTV&type=vavoo
 #EXTINF:-1 tvg-id="FcBayern.de" group-title="Deutschland" tvg-logo="",FC BAYERN
 plugin://plugin.video.vavooto/?name=FC%20BAYERN&type=vavoo
 #EXTINF:-1 tvg-id="FcBayern.de" group-title="Deutschland" tvg-logo="",FC BAYERN
@@ -1039,12 +917,8 @@ plugin://plugin.video.vavooto/?name=FRANKEN%20PLUS&type=vavoo
 plugin://plugin.video.vavooto/?name=FS1&type=vavoo
 #EXTINF:-1 tvg-id="FussballTv.de" group-title="Deutschland" tvg-logo="",FUSSBALL TV
 plugin://plugin.video.vavooto/?name=FUSSBALL%20TV&type=vavoo
-#EXTINF:-1 tvg-id="FUSSBALLTV1.de" group-title="Deutschland" tvg-logo="",FUSSBALL TV 1
-plugin://plugin.video.vavooto/?name=FUSSBALL%20TV%201&type=vavoo
 #EXTINF:-1 tvg-id="FUSSBALLTV2.de" group-title="Deutschland" tvg-logo="",FUSSBALL TV 2 UHD
 plugin://plugin.video.vavooto/?name=FUSSBALL%20TV%202%20UHD&type=vavoo
-#EXTINF:-1 tvg-id="FUSSBALLTV3.de" group-title="Deutschland" tvg-logo="",FUSSBALL TV 3 UHD
-plugin://plugin.video.vavooto/?name=FUSSBALL%20TV%203%20UHD&type=vavoo
 #EXTINF:-1 tvg-id="geotelevision.de" group-title="Deutschland" tvg-logo="",GEO
 plugin://plugin.video.vavooto/?name=GEO&type=vavoo
 #EXTINF:-1 tvg-id="GEOTelevision.de" group-title="Deutschland" tvg-logo="",GEO TELEVISION
@@ -1133,12 +1007,12 @@ plugin://plugin.video.vavooto/?name=GERMANY%20KIDS%20FILME%208&type=vavoo
 plugin://plugin.video.vavooto/?name=GERMANY%20KIDS%20FILME%209&type=vavoo
 #EXTINF:-1 tvg-id="GermanyKonigFilme1.de" group-title="Deutschland" tvg-logo="",GERMANY KONIG FILME 1
 plugin://plugin.video.vavooto/?name=GERMANY%20KONIG%20FILME%201&type=vavoo
-#EXTINF:-1 tvg-id="Goldstar.de" group-title="Deutschland" tvg-logo="",GOLDSTAR
-plugin://plugin.video.vavooto/?name=GOLDSTAR&type=vavoo
 #EXTINF:-1 tvg-id="GoldstarTV.de" group-title="Deutschland" tvg-logo="",GOLDSTAR TV
 plugin://plugin.video.vavooto/?name=GOLDSTAR%20TV&type=vavoo
 #EXTINF:-1 tvg-id="GuteLauneTV.de" group-title="Deutschland" tvg-logo="",GUTE LAUNE TV
 plugin://plugin.video.vavooto/?name=GUTE%20LAUNE%20TV&type=vavoo
+#EXTINF:-1 tvg-id="Hamburg1.de" group-title="Deutschland" tvg-logo="",HAMBURG 1
+plugin://plugin.video.vavooto/?name=HAMBURG%201&type=vavoo
 #EXTINF:-1 tvg-id="Handystar.de" group-title="Deutschland" tvg-logo="",HANDYSTAR
 plugin://plugin.video.vavooto/?name=HANDYSTAR&type=vavoo
 #EXTINF:-1 tvg-id="HealthTV.de" group-title="Deutschland" tvg-logo="",HEALTH TV
@@ -1185,14 +1059,10 @@ plugin://plugin.video.vavooto/?name=JUKEBOX&type=vavoo
 plugin://plugin.video.vavooto/?name=JUKEBOX&type=vavoo
 #EXTINF:-1 tvg-id="Jukebox.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/jukebox.png",JUKEBOX
 plugin://plugin.video.vavooto/?name=JUKEBOX&type=vavoo
-#EXTINF:-1 tvg-id="Jukebox.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/jukebox.png",JUKEBOX
-plugin://plugin.video.vavooto/?name=JUKEBOX&type=vavoo
 #EXTINF:-1 tvg-id="Junior.de" group-title="Deutschland" tvg-logo="",JUNIOR
 plugin://plugin.video.vavooto/?name=JUNIOR&type=vavoo
 #EXTINF:-1 tvg-id="JustFishing.de" group-title="Deutschland" tvg-logo="",JUST FISHING
 plugin://plugin.video.vavooto/?name=JUST%20FISHING&type=vavoo
-#EXTINF:-1 tvg-id="Juwelo.de" group-title="Deutschland" tvg-logo="",JUWELO
-plugin://plugin.video.vavooto/?name=JUWELO&type=vavoo
 #EXTINF:-1 tvg-id="KTV.de" group-title="Deutschland" tvg-logo="",K-TV
 plugin://plugin.video.vavooto/?name=K-TV&type=vavoo
 #EXTINF:-1 tvg-id="Kabel1.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/kabel1.png",KABEL 1
@@ -1219,8 +1089,8 @@ plugin://plugin.video.vavooto/?name=KABEL%20EINS%20DOKU&type=vavoo
 plugin://plugin.video.vavooto/?name=KABEL%20EINS%20DOKU&type=vavoo
 #EXTINF:-1 tvg-id="Kanal.4.dk" group-title="Deutschland" tvg-logo="",KANAL 4
 plugin://plugin.video.vavooto/?name=KANAL%204&type=vavoo
-#EXTINF:-1 tvg-id="Kanal12SprembergTV.de" group-title="Deutschland" tvg-logo="",KANAL12 SPREMBERG TV
-plugin://plugin.video.vavooto/?name=KANAL12%20SPREMBERG%20TV&type=vavoo
+#EXTINF:-1 tvg-id="Kanal.5.dk" group-title="Deutschland" tvg-logo="",KANAL 5
+plugin://plugin.video.vavooto/?name=KANAL%205&type=vavoo
 #EXTINF:-1 tvg-id="KartoonChannel.de" group-title="Deutschland" tvg-logo="",KARTOON CHANNEL
 plugin://plugin.video.vavooto/?name=KARTOON%20CHANNEL&type=vavoo
 #EXTINF:-1 tvg-id="KaufBeiTV.de" group-title="Deutschland" tvg-logo="",KAUFBEI TV
@@ -1245,12 +1115,12 @@ plugin://plugin.video.vavooto/?name=KINOWELTTV&type=vavoo
 plugin://plugin.video.vavooto/?name=KRONE%20HIT%20TV&type=vavoo
 #EXTINF:-1 tvg-id="KulturMD.de" group-title="Deutschland" tvg-logo="",KULTUR MD
 plugin://plugin.video.vavooto/?name=KULTUR%20MD&type=vavoo
-#EXTINF:-1 tvg-id="LTV.de" group-title="Deutschland" tvg-logo="",L-TV
-plugin://plugin.video.vavooto/?name=L-TV&type=vavoo
 #EXTINF:-1 tvg-id="labor14.de" group-title="Deutschland" tvg-logo="",LABOR14
 plugin://plugin.video.vavooto/?name=LABOR14&type=vavoo
 #EXTINF:-1 tvg-id="Lausitzwelle.de" group-title="Deutschland" tvg-logo="",LAUSITZWELLE
 plugin://plugin.video.vavooto/?name=LAUSITZWELLE&type=vavoo
+#EXTINF:-1 tvg-id="LeipzigFernsehen.de" group-title="Deutschland" tvg-logo="",LEIPZIG FERNSEHEN
+plugin://plugin.video.vavooto/?name=LEIPZIG%20FERNSEHEN&type=vavoo
 #EXTINF:-1 tvg-id="LightChannel.de" group-title="Deutschland" tvg-logo="",LIGHT CHANNEL
 plugin://plugin.video.vavooto/?name=LIGHT%20CHANNEL&type=vavoo
 #EXTINF:-1 tvg-id="LightChannel.de" group-title="Deutschland" tvg-logo="",LIGHT CHANNEL
@@ -1269,8 +1139,12 @@ plugin://plugin.video.vavooto/?name=MAGENTA%20FUSSBALL%2012&type=vavoo
 plugin://plugin.video.vavooto/?name=MAGENTA%20FUSSBALL%2013&type=vavoo
 #EXTINF:-1 tvg-id="MagentaFussball14.de" group-title="Deutschland" tvg-logo="",MAGENTA FUSSBALL 14
 plugin://plugin.video.vavooto/?name=MAGENTA%20FUSSBALL%2014&type=vavoo
+#EXTINF:-1 tvg-id="MagentaFussball15.de" group-title="Deutschland" tvg-logo="",MAGENTA FUSSBALL 15
+plugin://plugin.video.vavooto/?name=MAGENTA%20FUSSBALL%2015&type=vavoo
 #EXTINF:-1 tvg-id="MagentaFussball16.de" group-title="Deutschland" tvg-logo="",MAGENTA FUSSBALL 16
 plugin://plugin.video.vavooto/?name=MAGENTA%20FUSSBALL%2016&type=vavoo
+#EXTINF:-1 tvg-id="MagentaFussball17.de" group-title="Deutschland" tvg-logo="",MAGENTA FUSSBALL 17
+plugin://plugin.video.vavooto/?name=MAGENTA%20FUSSBALL%2017&type=vavoo
 #EXTINF:-1 tvg-id="MagentaFussball18.de" group-title="Deutschland" tvg-logo="",MAGENTA FUSSBALL 18
 plugin://plugin.video.vavooto/?name=MAGENTA%20FUSSBALL%2018&type=vavoo
 #EXTINF:-1 tvg-id="MagentaFussball2.de" group-title="Deutschland" tvg-logo="",MAGENTA FUSSBALL 2
@@ -1289,6 +1163,8 @@ plugin://plugin.video.vavooto/?name=MAGENTA%20FUSSBALL%207&type=vavoo
 plugin://plugin.video.vavooto/?name=MAGENTA%20FUSSBALL%208&type=vavoo
 #EXTINF:-1 tvg-id="MagentaFussball9.de" group-title="Deutschland" tvg-logo="",MAGENTA FUSSBALL 9
 plugin://plugin.video.vavooto/?name=MAGENTA%20FUSSBALL%209&type=vavoo
+#EXTINF:-1 tvg-id="MagentaMusik1.de" group-title="Deutschland" tvg-logo="",MAGENTA MUSIK 1
+plugin://plugin.video.vavooto/?name=MAGENTA%20MUSIK%201&type=vavoo
 #EXTINF:-1 tvg-id="MagentaMusik2.de" group-title="Deutschland" tvg-logo="",MAGENTA MUSIK 2
 plugin://plugin.video.vavooto/?name=MAGENTA%20MUSIK%202&type=vavoo
 #EXTINF:-1 tvg-id="MarcoPoloTV.de" group-title="Deutschland" tvg-logo="",MARCO POLO TV
@@ -1305,8 +1181,6 @@ plugin://plugin.video.vavooto/?name=MAX%20KINO%202&type=vavoo
 plugin://plugin.video.vavooto/?name=MAX%20KINO%203&type=vavoo
 #EXTINF:-1 tvg-id="MaxKinoCollection.de" group-title="Deutschland" tvg-logo="",MAX KINO COLLECTION
 plugin://plugin.video.vavooto/?name=MAX%20KINO%20COLLECTION&type=vavoo
-#EXTINF:-1 tvg-id="MDF1.de" group-title="Deutschland" tvg-logo="",MDF 1
-plugin://plugin.video.vavooto/?name=MDF%201&type=vavoo
 #EXTINF:-1 tvg-id="Miraculous.de" group-title="Deutschland" tvg-logo="",MIRACULOUS
 plugin://plugin.video.vavooto/?name=MIRACULOUS&type=vavoo
 #EXTINF:-1 tvg-id="MotorsportTv.de" group-title="Deutschland" tvg-logo="",MOTORSPORT TV
@@ -1319,22 +1193,34 @@ plugin://plugin.video.vavooto/?name=MOTORVISION%20TV&type=vavoo
 plugin://plugin.video.vavooto/?name=MOVIEDOME&type=vavoo
 #EXTINF:-1 tvg-id="MoviedomeFamily.de" group-title="Deutschland" tvg-logo="",MOVIEDOME FAMILY
 plugin://plugin.video.vavooto/?name=MOVIEDOME%20FAMILY&type=vavoo
+#EXTINF:-1 tvg-id="MrBean.de" group-title="Deutschland" tvg-logo="",MR. BEAN
+plugin://plugin.video.vavooto/?name=MR.%20BEAN&type=vavoo
 #EXTINF:-1 tvg-id="MSGOLF2.de" group-title="Deutschland" tvg-logo="",MS GOLF 2
 plugin://plugin.video.vavooto/?name=MS%20GOLF%202&type=vavoo
-#EXTINF:-1 tvg-id="MtvMusic24.de" group-title="Deutschland" tvg-logo="",MTV MUSIC 24
-plugin://plugin.video.vavooto/?name=MTV%20MUSIC%2024&type=vavoo
+#EXTINF:-1 tvg-id="MSSport.de" group-title="Deutschland" tvg-logo="",MS SPORT
+plugin://plugin.video.vavooto/?name=MS%20SPORT&type=vavoo
+#EXTINF:-1 tvg-id="MSSport.de" group-title="Deutschland" tvg-logo="",MS SPORT
+plugin://plugin.video.vavooto/?name=MS%20SPORT&type=vavoo
+#EXTINF:-1 tvg-id="MtvHits.de" group-title="Deutschland" tvg-logo="",MTV HITS
+plugin://plugin.video.vavooto/?name=MTV%20HITS&type=vavoo
 #EXTINF:-1 tvg-id="Musik.de" group-title="Deutschland" tvg-logo="",MUSIK
 plugin://plugin.video.vavooto/?name=MUSIK&type=vavoo
 #EXTINF:-1 tvg-id="Myteamtv1.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 1
 plugin://plugin.video.vavooto/?name=MYTEAMTV%201&type=vavoo
-#EXTINF:-1 tvg-id="Myteamtv10.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 10
-plugin://plugin.video.vavooto/?name=MYTEAMTV%2010&type=vavoo
 #EXTINF:-1 tvg-id="Myteamtv11.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 11
 plugin://plugin.video.vavooto/?name=MYTEAMTV%2011&type=vavoo
+#EXTINF:-1 tvg-id="Myteamtv13.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 13
+plugin://plugin.video.vavooto/?name=MYTEAMTV%2013&type=vavoo
 #EXTINF:-1 tvg-id="Myteamtv16.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 16
 plugin://plugin.video.vavooto/?name=MYTEAMTV%2016&type=vavoo
 #EXTINF:-1 tvg-id="Myteamtv18.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 18
 plugin://plugin.video.vavooto/?name=MYTEAMTV%2018&type=vavoo
+#EXTINF:-1 tvg-id="Myteamtv2.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 2
+plugin://plugin.video.vavooto/?name=MYTEAMTV%202&type=vavoo
+#EXTINF:-1 tvg-id="Myteamtv3.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 3
+plugin://plugin.video.vavooto/?name=MYTEAMTV%203&type=vavoo
+#EXTINF:-1 tvg-id="Myteamtv4.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 4
+plugin://plugin.video.vavooto/?name=MYTEAMTV%204&type=vavoo
 #EXTINF:-1 tvg-id="Myteamtv5.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 5
 plugin://plugin.video.vavooto/?name=MYTEAMTV%205&type=vavoo
 #EXTINF:-1 tvg-id="Myteamtv6.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 6
@@ -1345,8 +1231,6 @@ plugin://plugin.video.vavooto/?name=MYTEAMTV%207&type=vavoo
 plugin://plugin.video.vavooto/?name=MYTEAMTV%208&type=vavoo
 #EXTINF:-1 tvg-id="Myteamtv9.de" group-title="Deutschland" tvg-logo="",MYTEAMTV 9
 plugin://plugin.video.vavooto/?name=MYTEAMTV%209&type=vavoo
-#EXTINF:-1 tvg-id="MunchenTV.de" group-title="Deutschland" tvg-logo="",MÜNCHEN TV
-plugin://plugin.video.vavooto/?name=M%C3%9CNCHEN%20TV&type=vavoo
 #EXTINF:-1 tvg-id="n24doku.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/n24doku.png",N24 DOCU
 plugin://plugin.video.vavooto/?name=N24%20DOCU&type=vavoo
 #EXTINF:-1 tvg-id="N24DokuAustria.at" group-title="Deutschland" tvg-logo="",N24 DOKU AUSTRIA
@@ -1421,32 +1305,28 @@ plugin://plugin.video.vavooto/?name=OBERLAUSITZ%20TV&type=vavoo
 plugin://plugin.video.vavooto/?name=OBERPFALZ%20TV&type=vavoo
 #EXTINF:-1 tvg-id="OberpfalzTV.de" group-title="Deutschland" tvg-logo="",OBERPFALZ TV
 plugin://plugin.video.vavooto/?name=OBERPFALZ%20TV&type=vavoo
-#EXTINF:-1 tvg-id="OFTVOffenbach.de" group-title="Deutschland" tvg-logo="",OF TV OFFENBACH
-plugin://plugin.video.vavooto/?name=OF%20TV%20OFFENBACH&type=vavoo
 #EXTINF:-1 tvg-id="OffenerKanalMagdeburg.de" group-title="Deutschland" tvg-logo="",OFFENER KANAL MAGDEBURG
 plugin://plugin.video.vavooto/?name=OFFENER%20KANAL%20MAGDEBURG&type=vavoo
-#EXTINF:-1 tvg-id="OKDessau.de" group-title="Deutschland" tvg-logo="",OK DESSAU
-plugin://plugin.video.vavooto/?name=OK%20DESSAU&type=vavoo
+#EXTINF:-1 tvg-id="OK54.de" group-title="Deutschland" tvg-logo="",OK 54
+plugin://plugin.video.vavooto/?name=OK%2054&type=vavoo
 #EXTINF:-1 tvg-id="OKDessau.de" group-title="Deutschland" tvg-logo="",OK DESSAU
 plugin://plugin.video.vavooto/?name=OK%20DESSAU&type=vavoo
 #EXTINF:-1 tvg-id="OKFlensburg.de" group-title="Deutschland" tvg-logo="",OK FLENSBURG
 plugin://plugin.video.vavooto/?name=OK%20FLENSBURG&type=vavoo
-#EXTINF:-1 tvg-id="OKKaiserslautern.de" group-title="Deutschland" tvg-logo="",OK KAISERSLAUTERN
-plugin://plugin.video.vavooto/?name=OK%20KAISERSLAUTERN&type=vavoo
+#EXTINF:-1 tvg-id="OKKassel.de" group-title="Deutschland" tvg-logo="",OK KASSEL
+plugin://plugin.video.vavooto/?name=OK%20KASSEL&type=vavoo
 #EXTINF:-1 tvg-id="OKKiel.de" group-title="Deutschland" tvg-logo="",OK KIEL
 plugin://plugin.video.vavooto/?name=OK%20KIEL&type=vavoo
 #EXTINF:-1 tvg-id="OkMerseburg.de" group-title="Deutschland" tvg-logo="",OK MERSEBURG
 plugin://plugin.video.vavooto/?name=OK%20MERSEBURG&type=vavoo
-#EXTINF:-1 tvg-id="OKSalzwedel.de" group-title="Deutschland" tvg-logo="",OK SALZWEDEL
-plugin://plugin.video.vavooto/?name=OK%20SALZWEDEL&type=vavoo
 #EXTINF:-1 tvg-id="OKStendal.de" group-title="Deutschland" tvg-logo="",OK STENDAL
 plugin://plugin.video.vavooto/?name=OK%20STENDAL&type=vavoo
 #EXTINF:-1 tvg-id="OKWeinstrasseNeustadt.de" group-title="Deutschland" tvg-logo="",OK WEINSTRASSE
 plugin://plugin.video.vavooto/?name=OK%20WEINSTRASSE&type=vavoo
 #EXTINF:-1 tvg-id="OKWernigerode.de" group-title="Deutschland" tvg-logo="",OK WERNIGERODE
 plugin://plugin.video.vavooto/?name=OK%20WERNIGERODE&type=vavoo
-#EXTINF:-1 tvg-id="Okd.de" group-title="Deutschland" tvg-logo="",OKD
-plugin://plugin.video.vavooto/?name=OKD&type=vavoo
+#EXTINF:-1 tvg-id="OK4.de" group-title="Deutschland" tvg-logo="",OK4
+plugin://plugin.video.vavooto/?name=OK4&type=vavoo
 #EXTINF:-1 tvg-id="orf3.at" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/orf3.png",ORF 3
 plugin://plugin.video.vavooto/?name=ORF%203&type=vavoo
 #EXTINF:-1 tvg-id="ORFSportPlus.at" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/orfsportplus.png",ORF SPORT+
@@ -1459,12 +1339,18 @@ plugin://plugin.video.vavooto/?name=PARAMOUNT%20NETWORK&type=vavoo
 plugin://plugin.video.vavooto/?name=PARANORMAL&type=vavoo
 #EXTINF:-1 tvg-id="PeerTvSdtirol.de" group-title="Deutschland" tvg-logo="",PEER TV SÜDTIROL
 plugin://plugin.video.vavooto/?name=PEER%20TV%20S%C3%9CDTIROL&type=vavoo
+#EXTINF:-1 tvg-id="PjMasks.de" group-title="Deutschland" tvg-logo="",PJ MASKS
+plugin://plugin.video.vavooto/?name=PJ%20MASKS&type=vavoo
 #EXTINF:-1 tvg-id="Planet.de" group-title="Deutschland" tvg-logo="",PLANET
 plugin://plugin.video.vavooto/?name=PLANET&type=vavoo
 #EXTINF:-1 tvg-id="Planet.de" group-title="Deutschland" tvg-logo="",PLANET
 plugin://plugin.video.vavooto/?name=PLANET&type=vavoo
 #EXTINF:-1 tvg-id="PlutoTvMtv.de" group-title="Deutschland" tvg-logo="",PLUTO TV MTV
 plugin://plugin.video.vavooto/?name=PLUTO%20TV%20MTV&type=vavoo
+#EXTINF:-1 tvg-id="PlutoTvN24Doku.de" group-title="Deutschland" tvg-logo="",PLUTO TV N24 DOKU
+plugin://plugin.video.vavooto/?name=PLUTO%20TV%20N24%20DOKU&type=vavoo
+#EXTINF:-1 tvg-id="PlutoTvNick.de" group-title="Deutschland" tvg-logo="",PLUTO TV NICK
+plugin://plugin.video.vavooto/?name=PLUTO%20TV%20NICK&type=vavoo
 #EXTINF:-1 tvg-id="PopcornSelect1.de" group-title="Deutschland" tvg-logo="",POPCORN SELECT 1
 plugin://plugin.video.vavooto/?name=POPCORN%20SELECT%201&type=vavoo
 #EXTINF:-1 tvg-id="PopcornSelect3.de" group-title="Deutschland" tvg-logo="",POPCORN SELECT 3
@@ -1499,8 +1385,6 @@ plugin://plugin.video.vavooto/?name=PRO7%20MAXX&type=vavoo
 plugin://plugin.video.vavooto/?name=PRO7%20MAXX&type=vavoo
 #EXTINF:-1 tvg-id="Pro7Maxx.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/pro7maxx.png",PRO7 MAXX
 plugin://plugin.video.vavooto/?name=PRO7%20MAXX&type=vavoo
-#EXTINF:-1 tvg-id="Pro7MaxxAustria.de" group-title="Deutschland" tvg-logo="",PRO7 MAXX AUSTRIA
-plugin://plugin.video.vavooto/?name=PRO7%20MAXX%20AUSTRIA&type=vavoo
 #EXTINF:-1 tvg-id="ProSieben.de" group-title="Deutschland" tvg-logo="",PROSIEBEN
 plugin://plugin.video.vavooto/?name=PROSIEBEN&type=vavoo
 #EXTINF:-1 tvg-id="ProSieben.de" group-title="Deutschland" tvg-logo="",PROSIEBEN
@@ -1513,20 +1397,18 @@ plugin://plugin.video.vavooto/?name=PROSIEBEN%20FUN&type=vavoo
 plugin://plugin.video.vavooto/?name=PROSIEBEN%20MAXX&type=vavoo
 #EXTINF:-1 tvg-id="Punktum.de" group-title="Deutschland" tvg-logo="",PUNKTUM
 plugin://plugin.video.vavooto/?name=PUNKTUM&type=vavoo
-#EXTINF:-1 tvg-id="Punktum.de" group-title="Deutschland" tvg-logo="",PUNKTUM
-plugin://plugin.video.vavooto/?name=PUNKTUM&type=vavoo
+#EXTINF:-1 tvg-id="qvc.de" group-title="Deutschland" tvg-logo="",QVC LIVE
+plugin://plugin.video.vavooto/?name=QVC%20LIVE&type=vavoo
 #EXTINF:-1 tvg-id="RadioBremenFernsehen.de" group-title="Deutschland" tvg-logo="",RADIO BREMEN FERNSEHEN
 plugin://plugin.video.vavooto/?name=RADIO%20BREMEN%20FERNSEHEN&type=vavoo
 #EXTINF:-1 tvg-id="RadioWaserTvBremen.de" group-title="Deutschland" tvg-logo="",RADIO WASER TV BREMEN
 plugin://plugin.video.vavooto/?name=RADIO%20WASER%20TV%20BREMEN&type=vavoo
 #EXTINF:-1 tvg-id="RakutenTvActionMoviesGermany.de" group-title="Deutschland" tvg-logo="",RAKUTEN TV ACTION MOVIES GERMANY
 plugin://plugin.video.vavooto/?name=RAKUTEN%20TV%20ACTION%20MOVIES%20GERMANY&type=vavoo
-#EXTINF:-1 tvg-id="RakutenTvThrillersGermany.de" group-title="Deutschland" tvg-logo="",RAKUTEN TV THRILLERS GERMANY
-plugin://plugin.video.vavooto/?name=RAKUTEN%20TV%20THRILLERS%20GERMANY&type=vavoo
+#EXTINF:-1 tvg-id="RakutenTvComedyMoviesGermany.de" group-title="Deutschland" tvg-logo="",RAKUTEN TV COMEDY MOVIES GERMANY
+plugin://plugin.video.vavooto/?name=RAKUTEN%20TV%20COMEDY%20MOVIES%20GERMANY&type=vavoo
 #EXTINF:-1 tvg-id="RakutenTvTopMoviesGermany.de" group-title="Deutschland" tvg-logo="",RAKUTEN TV TOP MOVIES GERMANY
 plugin://plugin.video.vavooto/?name=RAKUTEN%20TV%20TOP%20MOVIES%20GERMANY&type=vavoo
-#EXTINF:-1 tvg-id="RAN1.de" group-title="Deutschland" tvg-logo="",RAN 1
-plugin://plugin.video.vavooto/?name=RAN%201&type=vavoo
 #EXTINF:-1 tvg-id="RBW.de" group-title="Deutschland" tvg-logo="",RBW
 plugin://plugin.video.vavooto/?name=RBW&type=vavoo
 #EXTINF:-1 tvg-id="RedBullTV.at" group-title="Deutschland" tvg-logo="",RED BULL TV
@@ -1541,22 +1423,18 @@ plugin://plugin.video.vavooto/?name=REGIO%20TV%20BODENSEE&type=vavoo
 plugin://plugin.video.vavooto/?name=REGIO%20TV%20STUTTGART&type=vavoo
 #EXTINF:-1 tvg-id="RennsteigTV.de" group-title="Deutschland" tvg-logo="",RENNSTEIG TV
 plugin://plugin.video.vavooto/?name=RENNSTEIG%20TV&type=vavoo
-#EXTINF:-1 tvg-id="RFH.de" group-title="Deutschland" tvg-logo="",RFH
-plugin://plugin.video.vavooto/?name=RFH&type=vavoo
 #EXTINF:-1 tvg-id="RfhTv.de" group-title="Deutschland" tvg-logo="",RFH TV
 plugin://plugin.video.vavooto/?name=RFH%20TV&type=vavoo
-#EXTINF:-1 tvg-id="RFO.de" group-title="Deutschland" tvg-logo="",RFO
-plugin://plugin.video.vavooto/?name=RFO&type=vavoo
 #EXTINF:-1 tvg-id="RFO.de" group-title="Deutschland" tvg-logo="",RFO
 plugin://plugin.video.vavooto/?name=RFO&type=vavoo
 #EXTINF:-1 tvg-id="RfoRosenheim.de" group-title="Deutschland" tvg-logo="",RFO ROSENHEIM
 plugin://plugin.video.vavooto/?name=RFO%20ROSENHEIM&type=vavoo
 #EXTINF:-1 tvg-id="RheinMainTV.de" group-title="Deutschland" tvg-logo="",RHEINMAIN TV
 plugin://plugin.video.vavooto/?name=RHEINMAIN%20TV&type=vavoo
+#EXTINF:-1 tvg-id="RiC.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/ric.png",RIC
+plugin://plugin.video.vavooto/?name=RIC&type=vavoo
 #EXTINF:-1 tvg-id="RiverMonsters.de" group-title="Deutschland" tvg-logo="",RIVER MONSTERS
 plugin://plugin.video.vavooto/?name=RIVER%20MONSTERS&type=vavoo
-#EXTINF:-1 tvg-id="RockAntenne.de" group-title="Deutschland" tvg-logo="",ROCK ANTENNE
-plugin://plugin.video.vavooto/?name=ROCK%20ANTENNE&type=vavoo
 #EXTINF:-1 tvg-id="RockyChannel.de" group-title="Deutschland" tvg-logo="",ROCKY CHANNEL
 plugin://plugin.video.vavooto/?name=ROCKY%20CHANNEL&type=vavoo
 #EXTINF:-1 tvg-id="RomanceTV.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/romancetv.png",ROMANCE TV
@@ -1587,6 +1465,8 @@ plugin://plugin.video.vavooto/?name=RTL%20LIVING&type=vavoo
 plugin://plugin.video.vavooto/?name=RTL%20LIVING&type=vavoo
 #EXTINF:-1 tvg-id="RtlLuxembourg.de" group-title="Deutschland" tvg-logo="",RTL LUXEMBOURG
 plugin://plugin.video.vavooto/?name=RTL%20LUXEMBOURG&type=vavoo
+#EXTINF:-1 tvg-id="RtlLuxembourg2.de" group-title="Deutschland" tvg-logo="",RTL LUXEMBOURG 2
+plugin://plugin.video.vavooto/?name=RTL%20LUXEMBOURG%202&type=vavoo
 #EXTINF:-1 tvg-id="Nitro.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/nitro.png",RTL NITRO
 plugin://plugin.video.vavooto/?name=RTL%20NITRO&type=vavoo
 #EXTINF:-1 tvg-id="RTLPassion.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/rtlpassion.png",RTL PASSION
@@ -1595,8 +1475,6 @@ plugin://plugin.video.vavooto/?name=RTL%20PASSION&type=vavoo
 plugin://plugin.video.vavooto/?name=RTL%20PLUS%20AUSTRIA&type=vavoo
 #EXTINF:-1 tvg-id="RtlShine.de" group-title="Deutschland" tvg-logo="",RTL SHINE
 plugin://plugin.video.vavooto/?name=RTL%20SHINE&type=vavoo
-#EXTINF:-1 tvg-id="RtlShoppingQueen.de" group-title="Deutschland" tvg-logo="",RTL SHOPPING QUEEN
-plugin://plugin.video.vavooto/?name=RTL%20SHOPPING%20QUEEN&type=vavoo
 #EXTINF:-1 tvg-id="RTLup.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/rtlup.png",RTL UP
 plugin://plugin.video.vavooto/?name=RTL%20UP&type=vavoo
 #EXTINF:-1 tvg-id="RTLZwei.de" group-title="Deutschland" tvg-logo="",RTL ZWEI
@@ -1607,12 +1485,8 @@ plugin://plugin.video.vavooto/?name=RTL%2B%20EVENT%201&type=vavoo
 plugin://plugin.video.vavooto/?name=RTL%2B%20EVENT%2010&type=vavoo
 #EXTINF:-1 tvg-id="RtlEvent2.de" group-title="Deutschland" tvg-logo="",RTL+ EVENT 2
 plugin://plugin.video.vavooto/?name=RTL%2B%20EVENT%202&type=vavoo
-#EXTINF:-1 tvg-id="RtlEvent3.de" group-title="Deutschland" tvg-logo="",RTL+ EVENT 3
-plugin://plugin.video.vavooto/?name=RTL%2B%20EVENT%203&type=vavoo
 #EXTINF:-1 tvg-id="RtlEvent5.de" group-title="Deutschland" tvg-logo="",RTL+ EVENT 5
 plugin://plugin.video.vavooto/?name=RTL%2B%20EVENT%205&type=vavoo
-#EXTINF:-1 tvg-id="RtlEvent6.de" group-title="Deutschland" tvg-logo="",RTL+ EVENT 6
-plugin://plugin.video.vavooto/?name=RTL%2B%20EVENT%206&type=vavoo
 #EXTINF:-1 tvg-id="RtlEvent7.de" group-title="Deutschland" tvg-logo="",RTL+ EVENT 7
 plugin://plugin.video.vavooto/?name=RTL%2B%20EVENT%207&type=vavoo
 #EXTINF:-1 tvg-id="RtlEvent8.de" group-title="Deutschland" tvg-logo="",RTL+ EVENT 8
@@ -1635,8 +1509,6 @@ plugin://plugin.video.vavooto/?name=RTL%2B%20LIVE%206&type=vavoo
 plugin://plugin.video.vavooto/?name=RTL2%20AUSTRIA&type=vavoo
 #EXTINF:-1 tvg-id="rtl2.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/rtl2.png",RTLII
 plugin://plugin.video.vavooto/?name=RTLII&type=vavoo
-#EXTINF:-1 tvg-id="RWEErfurt.de" group-title="Deutschland" tvg-logo="",RWE ERFURT
-plugin://plugin.video.vavooto/?name=RWE%20ERFURT&type=vavoo
 #EXTINF:-1 tvg-id="SkySport1.de" group-title="Deutschland" tvg-logo="",S. SPORT 1
 plugin://plugin.video.vavooto/?name=S.%20SPORT%201&type=vavoo
 #EXTINF:-1 tvg-id="SkySport1.de" group-title="Deutschland" tvg-logo="",S. SPORT 1
@@ -1645,6 +1517,8 @@ plugin://plugin.video.vavooto/?name=S.%20SPORT%201&type=vavoo
 plugin://plugin.video.vavooto/?name=S.%20SPORT%2010&type=vavoo
 #EXTINF:-1 tvg-id="SkySport10.de" group-title="Deutschland" tvg-logo="",S. SPORT 10
 plugin://plugin.video.vavooto/?name=S.%20SPORT%2010&type=vavoo
+#EXTINF:-1 tvg-id="SSport11.de" group-title="Deutschland" tvg-logo="",S. SPORT 11
+plugin://plugin.video.vavooto/?name=S.%20SPORT%2011&type=vavoo
 #EXTINF:-1 tvg-id="skysport2.de" group-title="Deutschland" tvg-logo="",S. SPORT 2
 plugin://plugin.video.vavooto/?name=S.%20SPORT%202&type=vavoo
 #EXTINF:-1 tvg-id="skysport2.de" group-title="Deutschland" tvg-logo="",S. SPORT 2
@@ -1659,14 +1533,22 @@ plugin://plugin.video.vavooto/?name=S.%20SPORT%204&type=vavoo
 plugin://plugin.video.vavooto/?name=S.%20SPORT%204&type=vavoo
 #EXTINF:-1 tvg-id="SkySport5.de" group-title="Deutschland" tvg-logo="",S. SPORT 5
 plugin://plugin.video.vavooto/?name=S.%20SPORT%205&type=vavoo
+#EXTINF:-1 tvg-id="SkySport5.de" group-title="Deutschland" tvg-logo="",S. SPORT 5
+plugin://plugin.video.vavooto/?name=S.%20SPORT%205&type=vavoo
 #EXTINF:-1 tvg-id="skysport7.de" group-title="Deutschland" tvg-logo="",S. SPORT 7
 plugin://plugin.video.vavooto/?name=S.%20SPORT%207&type=vavoo
+#EXTINF:-1 tvg-id="skysport7.de" group-title="Deutschland" tvg-logo="",S. SPORT 7
+plugin://plugin.video.vavooto/?name=S.%20SPORT%207&type=vavoo
+#EXTINF:-1 tvg-id="SkySport8.de" group-title="Deutschland" tvg-logo="",S. SPORT 8
+plugin://plugin.video.vavooto/?name=S.%20SPORT%208&type=vavoo
 #EXTINF:-1 tvg-id="SkySport8.de" group-title="Deutschland" tvg-logo="",S. SPORT 8
 plugin://plugin.video.vavooto/?name=S.%20SPORT%208&type=vavoo
 #EXTINF:-1 tvg-id="SkySport9.de" group-title="Deutschland" tvg-logo="",S. SPORT 9
 plugin://plugin.video.vavooto/?name=S.%20SPORT%209&type=vavoo
 #EXTINF:-1 tvg-id="SkySport9.de" group-title="Deutschland" tvg-logo="",S. SPORT 9
 plugin://plugin.video.vavooto/?name=S.%20SPORT%209&type=vavoo
+#EXTINF:-1 tvg-id="SSportGolf.de" group-title="Deutschland" tvg-logo="",S. SPORT GOLF
+plugin://plugin.video.vavooto/?name=S.%20SPORT%20GOLF&type=vavoo
 #EXTINF:-1 tvg-id="skysport1.de" group-title="Deutschland" tvg-logo="",S. SPORT LIGA UHD
 plugin://plugin.video.vavooto/?name=S.%20SPORT%20LIGA%20UHD&type=vavoo
 #EXTINF:-1 tvg-id="skysportmix.de" group-title="Deutschland" tvg-logo="",S. SPORT MIX
@@ -1689,8 +1571,6 @@ plugin://plugin.video.vavooto/?name=S.%20SPORT%20TOP%20EVENT&type=vavoo
 plugin://plugin.video.vavooto/?name=S.%20SPORT%20TOP%20EVENT&type=vavoo
 #EXTINF:-1 tvg-id="SaarlandFernsehen1.de" group-title="Deutschland" tvg-logo="",SAARLAND FERNSEHEN 1
 plugin://plugin.video.vavooto/?name=SAARLAND%20FERNSEHEN%201&type=vavoo
-#EXTINF:-1 tvg-id="SaarlandFernsehen2.de" group-title="Deutschland" tvg-logo="",SAARLAND FERNSEHEN 2
-plugin://plugin.video.vavooto/?name=SAARLAND%20FERNSEHEN%202&type=vavoo
 #EXTINF:-1 tvg-id="SachsenEins.de" group-title="Deutschland" tvg-logo="",SACHSEN EINS
 plugin://plugin.video.vavooto/?name=SACHSEN%20EINS&type=vavoo
 #EXTINF:-1 tvg-id="SachsenFernsehen.de" group-title="Deutschland" tvg-logo="",SACHSEN FERNSEHEN
@@ -1699,6 +1579,8 @@ plugin://plugin.video.vavooto/?name=SACHSEN%20FERNSEHEN&type=vavoo
 plugin://plugin.video.vavooto/?name=SACHSEN%20FERNSEHEN&type=vavoo
 #EXTINF:-1 tvg-id="SachsenEins.de" group-title="Deutschland" tvg-logo="",SACHSENEINS
 plugin://plugin.video.vavooto/?name=SACHSENEINS&type=vavoo
+#EXTINF:-1 tvg-id="SalveTV.de" group-title="Deutschland" tvg-logo="",SALVE TV
+plugin://plugin.video.vavooto/?name=SALVE%20TV&type=vavoo
 #EXTINF:-1 tvg-id="SalveTV.de" group-title="Deutschland" tvg-logo="",SALVE TV
 plugin://plugin.video.vavooto/?name=SALVE%20TV&type=vavoo
 #EXTINF:-1 tvg-id="SAT1.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/sat1.png",SAT 1
@@ -1735,6 +1617,8 @@ plugin://plugin.video.vavooto/?name=SENDER%20NEU%20JERUSALEM&type=vavoo
 plugin://plugin.video.vavooto/?name=SERVUS%20TV&type=vavoo
 #EXTINF:-1 tvg-id="ServusTV.at" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/servustv.png",SERVUS TV
 plugin://plugin.video.vavooto/?name=SERVUS%20TV&type=vavoo
+#EXTINF:-1 tvg-id="ServusTvMotorsport.de" group-title="Deutschland" tvg-logo="",SERVUS TV MOTORSPORT
+plugin://plugin.video.vavooto/?name=SERVUS%20TV%20MOTORSPORT&type=vavoo
 #EXTINF:-1 tvg-id="ServusTVDeutschland.de" group-title="Deutschland" tvg-logo="",SERVUSTV DEUTSCHLAND
 plugin://plugin.video.vavooto/?name=SERVUSTV%20DEUTSCHLAND&type=vavoo
 #EXTINF:-1 tvg-id="ServustvOesterreich.de" group-title="Deutschland" tvg-logo="",SERVUSTV OESTERREICH
@@ -1753,8 +1637,6 @@ plugin://plugin.video.vavooto/?name=SIXX&type=vavoo
 plugin://plugin.video.vavooto/?name=SIXX&type=vavoo
 #EXTINF:-1 tvg-id="sixx.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/sixx.png",SIXX
 plugin://plugin.video.vavooto/?name=SIXX&type=vavoo
-#EXTINF:-1 tvg-id="sixxAustria.at" group-title="Deutschland" tvg-logo="",SIXX AUSTRIA
-plugin://plugin.video.vavooto/?name=SIXX%20AUSTRIA&type=vavoo
 #EXTINF:-1 tvg-id="Sky1.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/sky1.png",SKY 1
 plugin://plugin.video.vavooto/?name=SKY%201&type=vavoo
 #EXTINF:-1 tvg-id="Sky1.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/sky1.png",SKY 1
@@ -1793,6 +1675,8 @@ plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%201&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%201&type=vavoo
 #EXTINF:-1 tvg-id="SkySportBundesliga1.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 1
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%201&type=vavoo
+#EXTINF:-1 tvg-id="SkySportBundesliga1.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 1
+plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%201&type=vavoo
 #EXTINF:-1 tvg-id="SkyBundesliga10.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 10
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%2010&type=vavoo
 #EXTINF:-1 tvg-id="SkyBundesliga10.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 10
@@ -1833,6 +1717,8 @@ plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%203&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%203&type=vavoo
 #EXTINF:-1 tvg-id="SkySportBundesliga3.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 3
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%203&type=vavoo
+#EXTINF:-1 tvg-id="SkySportBundesliga4.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 4
+plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%204&type=vavoo
 #EXTINF:-1 tvg-id="SkySportBundesliga4.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 4
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%204&type=vavoo
 #EXTINF:-1 tvg-id="SkySportBundesliga4.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 4
@@ -1857,6 +1743,8 @@ plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%205&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%205&type=vavoo
 #EXTINF:-1 tvg-id="SkySportBundesliga5.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 5
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%205&type=vavoo
+#EXTINF:-1 tvg-id="SkySportBundesliga5.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 5
+plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%205&type=vavoo
 #EXTINF:-1 tvg-id="SkySportBundesliga6.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 6
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%206&type=vavoo
 #EXTINF:-1 tvg-id="SkySportBundesliga6.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 6
@@ -1887,6 +1775,10 @@ plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%207&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%207&type=vavoo
 #EXTINF:-1 tvg-id="SkyBundesliga7.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 7
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%207&type=vavoo
+#EXTINF:-1 tvg-id="SkyBundesliga7.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 7
+plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%207&type=vavoo
+#EXTINF:-1 tvg-id="skysportbundesligauhd.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 8
+plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%208&type=vavoo
 #EXTINF:-1 tvg-id="skysportbundesligauhd.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 8
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%208&type=vavoo
 #EXTINF:-1 tvg-id="skysportbundesligauhd.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 8
@@ -1907,8 +1799,6 @@ plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%209&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%209&type=vavoo
 #EXTINF:-1 tvg-id="SkyBundesliga9Spieltag.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA 9
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%209&type=vavoo
-#EXTINF:-1 tvg-id="SkySportBundesliga.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA UHD
-plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%20UHD&type=vavoo
 #EXTINF:-1 tvg-id="SkyBundesligaHdr.de" group-title="Deutschland" tvg-logo="",SKY BUNDESLIGA UHD HDR
 plugin://plugin.video.vavooto/?name=SKY%20BUNDESLIGA%20UHD%20HDR&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaPremieren.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skycinemapremieren.png",SKY CINEMA
@@ -1933,8 +1823,6 @@ plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20BEST%20OF&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20BEST%20OF&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaBestOf.de" group-title="Deutschland" tvg-logo="",SKY CINEMA BEST OF
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20BEST%20OF&type=vavoo
-#EXTINF:-1 tvg-id="SkyCinemaBestOf.de" group-title="Deutschland" tvg-logo="",SKY CINEMA BEST OF
-plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20BEST%20OF&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaBlockbuster.de" group-title="Deutschland" tvg-logo="",SKY CINEMA BLOCKBUSTER
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20BLOCKBUSTER&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaClassics.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skycinemaclassics.png",SKY CINEMA CLASSICS
@@ -1943,8 +1831,6 @@ plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20CLASSICS&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20EMOTION&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaEmotion.de" group-title="Deutschland" tvg-logo="",SKY CINEMA EMOTION
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20EMOTION&type=vavoo
-#EXTINF:-1 tvg-id="SkyCinemaEmotion.de" group-title="Deutschland" tvg-logo="",SKY CINEMA EMOTION
-plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20EMOTION&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaFamily.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skycinemafamily.png",SKY CINEMA FAMILY
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20FAMILY&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaFamily.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skycinemafamily.png",SKY CINEMA FAMILY
@@ -1961,8 +1847,6 @@ plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20FUN&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20FUN&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaFun.de" group-title="Deutschland" tvg-logo="",SKY CINEMA FUN
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20FUN&type=vavoo
-#EXTINF:-1 tvg-id="SkyCinemaClassics.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skycinemaclassics.png",SKY CINEMA NOSTALGIE
-plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20NOSTALGIE&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaPremieren.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skycinemapremieren.png",SKY CINEMA PREMIEREN
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20PREMIEREN&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaPremieren.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skycinemapremieren.png",SKY CINEMA PREMIEREN
@@ -1999,8 +1883,8 @@ plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20THRILLER&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20THRILLER&type=vavoo
 #EXTINF:-1 tvg-id="SkyCinemaThriller.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skycinemathriller.png",SKY CINEMA THRILLER
 plugin://plugin.video.vavooto/?name=SKY%20CINEMA%20THRILLER&type=vavoo
-#EXTINF:-1 tvg-id="SkyCinemaFun.de" group-title="Deutschland" tvg-logo="",SKY COMEDY
-plugin://plugin.video.vavooto/?name=SKY%20COMEDY&type=vavoo
+#EXTINF:-1 tvg-id="SkyCrime.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skycrime.png",SKY CRIME
+plugin://plugin.video.vavooto/?name=SKY%20CRIME&type=vavoo
 #EXTINF:-1 tvg-id="SkyCrime.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skycrime.png",SKY CRIME
 plugin://plugin.video.vavooto/?name=SKY%20CRIME&type=vavoo
 #EXTINF:-1 tvg-id="SkyCrime.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skycrime.png",SKY CRIME
@@ -2019,8 +1903,6 @@ plugin://plugin.video.vavooto/?name=SKY%20FAMILY&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20FORMULA%201&type=vavoo
 #EXTINF:-1 tvg-id="SkyFormula1.de" group-title="Deutschland" tvg-logo="",SKY FORMULA 1 UHD
 plugin://plugin.video.vavooto/?name=SKY%20FORMULA%201%20UHD&type=vavoo
-#EXTINF:-1 tvg-id="SkyJunior.de" group-title="Deutschland" tvg-logo="",SKY JUNIOR
-plugin://plugin.video.vavooto/?name=SKY%20JUNIOR&type=vavoo
 #EXTINF:-1 tvg-id="SkyKrimi.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skykrimi.png",SKY KRIMI
 plugin://plugin.video.vavooto/?name=SKY%20KRIMI&type=vavoo
 #EXTINF:-1 tvg-id="SkyKrimi.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skykrimi.png",SKY KRIMI
@@ -2049,8 +1931,12 @@ plugin://plugin.video.vavooto/?name=SKY%20POPCORN%20SELECT%204&type=vavoo
 plugin://plugin.video.vavooto/?name=SKY%20POPCORN%20SELECT%205&type=vavoo
 #EXTINF:-1 tvg-id="SkyReplay.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skyreplay.png",SKY REPLAY
 plugin://plugin.video.vavooto/?name=SKY%20REPLAY&type=vavoo
+#EXTINF:-1 tvg-id="SkyReplay.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skyreplay.png",SKY REPLAY HD (FOX)
+plugin://plugin.video.vavooto/?name=SKY%20REPLAY%20HD%20%28FOX%29&type=vavoo
 #EXTINF:-1 tvg-id="SkyReplay.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skyreplay.png",SKY REPLAY RAW (FOX)
 plugin://plugin.video.vavooto/?name=SKY%20REPLAY%20RAW%20%28FOX%29&type=vavoo
+#EXTINF:-1 tvg-id="SkyReplay.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skyreplay.png",SKY SERIEN & SHOWS
+plugin://plugin.video.vavooto/?name=SKY%20SERIEN%20%26%20SHOWS&type=vavoo
 #EXTINF:-1 tvg-id="SkyShowcase.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/skyshowcase.png",SKY SHOWCASE
 plugin://plugin.video.vavooto/?name=SKY%20SHOWCASE&type=vavoo
 #EXTINF:-1 tvg-id="SkySpecial.de" group-title="Deutschland" tvg-logo="",SKY SPECIAL
@@ -2067,8 +1953,8 @@ plugin://plugin.video.vavooto/?name=SONLIFE%20%28ENG%29&type=vavoo
 plugin://plugin.video.vavooto/?name=SONNENKLAR%20TV&type=vavoo
 #EXTINF:-1 tvg-id="SonnenklarTV.de" group-title="Deutschland" tvg-logo="",SONNENKLAR TV
 plugin://plugin.video.vavooto/?name=SONNENKLAR%20TV&type=vavoo
-#EXTINF:-1 tvg-id="anixe.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/anixe.png",SONY ANIXE
-plugin://plugin.video.vavooto/?name=SONY%20ANIXE&type=vavoo
+#EXTINF:-1 tvg-id="SonnenklarTV.de" group-title="Deutschland" tvg-logo="",SONNENKLAR TV
+plugin://plugin.video.vavooto/?name=SONNENKLAR%20TV&type=vavoo
 #EXTINF:-1 tvg-id="anixe.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/anixe.png",SONY ANIXE
 plugin://plugin.video.vavooto/?name=SONY%20ANIXE&type=vavoo
 #EXTINF:-1 tvg-id="SonyAxn.de" group-title="Deutschland" tvg-logo="",SONY AXN
@@ -2117,14 +2003,10 @@ plugin://plugin.video.vavooto/?name=STAR%20WARS%20CHANNEL&type=vavoo
 plugin://plugin.video.vavooto/?name=STINGRAY%20CLASSICA&type=vavoo
 #EXTINF:-1 tvg-id="StingrayClassica.de" group-title="Deutschland" tvg-logo="",STINGRAY CLASSICA
 plugin://plugin.video.vavooto/?name=STINGRAY%20CLASSICA&type=vavoo
-#EXTINF:-1 tvg-id="StingrayClassica.de" group-title="Deutschland" tvg-logo="",STINGRAY CLASSICA
-plugin://plugin.video.vavooto/?name=STINGRAY%20CLASSICA&type=vavoo
 #EXTINF:-1 tvg-id="StingrayDjazz.de" group-title="Deutschland" tvg-logo="",STINGRAY DJAZZ
 plugin://plugin.video.vavooto/?name=STINGRAY%20DJAZZ&type=vavoo
 #EXTINF:-1 tvg-id="StingrayIconcerts.de" group-title="Deutschland" tvg-logo="",STINGRAY ICONCERTS
 plugin://plugin.video.vavooto/?name=STINGRAY%20ICONCERTS&type=vavoo
-#EXTINF:-1 tvg-id="Studio47.de" group-title="Deutschland" tvg-logo="",STUDIO 47
-plugin://plugin.video.vavooto/?name=STUDIO%2047&type=vavoo
 #EXTINF:-1 tvg-id="RTLSuper.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/superrtl.png",SUPER RTL
 plugin://plugin.video.vavooto/?name=SUPER%20RTL&type=vavoo
 #EXTINF:-1 tvg-id="RTLSuper.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/superrtl.png",SUPER RTL
@@ -2147,8 +2029,6 @@ plugin://plugin.video.vavooto/?name=SYFY&type=vavoo
 plugin://plugin.video.vavooto/?name=SYFY&type=vavoo
 #EXTINF:-1 tvg-id="tagesschau24.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/tagesschau24.png",TAGESSCHAU24
 plugin://plugin.video.vavooto/?name=TAGESSCHAU24&type=vavoo
-#EXTINF:-1 tvg-id="Tastemade.de" group-title="Deutschland" tvg-logo="",TASTEMADE
-plugin://plugin.video.vavooto/?name=TASTEMADE&type=vavoo
 #EXTINF:-1 tvg-id="Teen.de" group-title="Deutschland" tvg-logo="",TEEN
 plugin://plugin.video.vavooto/?name=TEEN&type=vavoo
 #EXTINF:-1 tvg-id="TELE5.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/tele5.png",TELE 5
@@ -2173,8 +2053,6 @@ plugin://plugin.video.vavooto/?name=TNT%20COMEDY&type=vavoo
 plugin://plugin.video.vavooto/?name=TNT%20FILM&type=vavoo
 #EXTINF:-1 tvg-id="WarnerTVSerie.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/warnertvserie.png",TNT SERIE
 plugin://plugin.video.vavooto/?name=TNT%20SERIE&type=vavoo
-#EXTINF:-1 tvg-id="TOGGOplus.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/toggoplus.png",TOGGO PLUS
-plugin://plugin.video.vavooto/?name=TOGGO%20PLUS&type=vavoo
 #EXTINF:-1 tvg-id="TopFilme.de" group-title="Deutschland" tvg-logo="",TOP FILME
 plugin://plugin.video.vavooto/?name=TOP%20FILME&type=vavoo
 #EXTINF:-1 tvg-id="TOPSERIEN.de" group-title="Deutschland" tvg-logo="",TOP SERIEN
@@ -2195,28 +2073,22 @@ plugin://plugin.video.vavooto/?name=TV%202%20%2F%20SYD&type=vavoo
 plugin://plugin.video.vavooto/?name=TV%202%20%2F%20%C3%98ST&type=vavoo
 #EXTINF:-1 tvg-id="Tv2Stjylland.de" group-title="Deutschland" tvg-logo="",TV 2 / ØSTJYLLAND
 plugin://plugin.video.vavooto/?name=TV%202%20%2F%20%C3%98STJYLLAND&type=vavoo
-#EXTINF:-1 tvg-id="TV.2.Charlie.dk" group-title="Deutschland" tvg-logo="",TV 2 CHARLIE
-plugin://plugin.video.vavooto/?name=TV%202%20CHARLIE&type=vavoo
-#EXTINF:-1 tvg-id="TV.2.Fri.dk" group-title="Deutschland" tvg-logo="",TV 2 FRI
-plugin://plugin.video.vavooto/?name=TV%202%20FRI&type=vavoo
 #EXTINF:-1 tvg-id="TV.2.News.dk" group-title="Deutschland" tvg-logo="",TV 2 NEWS
 plugin://plugin.video.vavooto/?name=TV%202%20NEWS&type=vavoo
 #EXTINF:-1 tvg-id="TV.2.Sport.dk" group-title="Deutschland" tvg-logo="",TV 2 SPORT
 plugin://plugin.video.vavooto/?name=TV%202%20SPORT&type=vavoo
 #EXTINF:-1 tvg-id="TVIngolstadt.de" group-title="Deutschland" tvg-logo="",TV INGOLSTADT
 plugin://plugin.video.vavooto/?name=TV%20INGOLSTADT&type=vavoo
-#EXTINF:-1 tvg-id="TVIngolstadt.de" group-title="Deutschland" tvg-logo="",TV INGOLSTADT
-plugin://plugin.video.vavooto/?name=TV%20INGOLSTADT&type=vavoo
 #EXTINF:-1 tvg-id="TVMainfranken.de" group-title="Deutschland" tvg-logo="",TV MAINFRANKEN
 plugin://plugin.video.vavooto/?name=TV%20MAINFRANKEN&type=vavoo
+#EXTINF:-1 tvg-id="TVOberfranken.de" group-title="Deutschland" tvg-logo="",TV OBERFRANKEN
+plugin://plugin.video.vavooto/?name=TV%20OBERFRANKEN&type=vavoo
 #EXTINF:-1 tvg-id="TVOberfranken.de" group-title="Deutschland" tvg-logo="",TV OBERFRANKEN
 plugin://plugin.video.vavooto/?name=TV%20OBERFRANKEN&type=vavoo
 #EXTINF:-1 tvg-id="TV3+.dk" group-title="Deutschland" tvg-logo="",TV3
 plugin://plugin.video.vavooto/?name=TV3&type=vavoo
 #EXTINF:-1 tvg-id="TV3.MAX.dk" group-title="Deutschland" tvg-logo="",TV3 MAX
 plugin://plugin.video.vavooto/?name=TV3%20MAX&type=vavoo
-#EXTINF:-1 tvg-id="TV3.Puls.dk" group-title="Deutschland" tvg-logo="",TV3 PULS
-plugin://plugin.video.vavooto/?name=TV3%20PULS&type=vavoo
 #EXTINF:-1 tvg-id="TV3.SPORT.dk" group-title="Deutschland" tvg-logo="",TV3 SPORT
 plugin://plugin.video.vavooto/?name=TV3%20SPORT&type=vavoo
 #EXTINF:-1 tvg-id="TVA.de" group-title="Deutschland" tvg-logo="",TVA OSTBAYERN
@@ -2229,12 +2101,10 @@ plugin://plugin.video.vavooto/?name=UNIVERSAL%20TV&type=vavoo
 plugin://plugin.video.vavooto/?name=UNIVERSAL%20TV&type=vavoo
 #EXTINF:-1 tvg-id="UniversalTV.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/universaltv.png",UNIVERSAL TV
 plugin://plugin.video.vavooto/?name=UNIVERSAL%20TV&type=vavoo
+#EXTINF:-1 tvg-id="V.film.family.dk" group-title="Deutschland" tvg-logo="",V FILM FAMILY
+plugin://plugin.video.vavooto/?name=V%20FILM%20FAMILY&type=vavoo
 #EXTINF:-1 tvg-id="V.film.hits.dk" group-title="Deutschland" tvg-logo="",V FILM HITS
 plugin://plugin.video.vavooto/?name=V%20FILM%20HITS&type=vavoo
-#EXTINF:-1 tvg-id="V.film.premiere.dk" group-title="Deutschland" tvg-logo="",V FILM PREMIERE
-plugin://plugin.video.vavooto/?name=V%20FILM%20PREMIERE&type=vavoo
-#EXTINF:-1 tvg-id="V.series.dk" group-title="Deutschland" tvg-logo="",V SERIES
-plugin://plugin.video.vavooto/?name=V%20SERIES&type=vavoo
 #EXTINF:-1 tvg-id="V.sport.golf.dk" group-title="Deutschland" tvg-logo="",V SPORT GOLF
 plugin://plugin.video.vavooto/?name=V%20SPORT%20GOLF&type=vavoo
 #EXTINF:-1 tvg-id="discoverychannel.de" group-title="Deutschland" tvg-logo="",VF: DE: DISCOVERY
@@ -2249,16 +2119,12 @@ plugin://plugin.video.vavooto/?name=VH1%20CLASSIC&type=vavoo
 plugin://plugin.video.vavooto/?name=VH1%20CLASSIC&type=vavoo
 #EXTINF:-1 tvg-id="Viasat.Explore.dk" group-title="Deutschland" tvg-logo="",VIASAT EXPLORE
 plugin://plugin.video.vavooto/?name=VIASAT%20EXPLORE&type=vavoo
-#EXTINF:-1 tvg-id="Viasat.History.dk" group-title="Deutschland" tvg-logo="",VIASAT HISTORY
-plugin://plugin.video.vavooto/?name=VIASAT%20HISTORY&type=vavoo
 #EXTINF:-1 tvg-id="Viasat.Nature.dk" group-title="Deutschland" tvg-logo="",VIASAT NATURE
 plugin://plugin.video.vavooto/?name=VIASAT%20NATURE&type=vavoo
 #EXTINF:-1 tvg-id="VolksmusikTV.de" group-title="Deutschland" tvg-logo="",VOLKSMUSIK TV
 plugin://plugin.video.vavooto/?name=VOLKSMUSIK%20TV&type=vavoo
 #EXTINF:-1 tvg-id="vox.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/vox.png",VOX AUSTRIA
 plugin://plugin.video.vavooto/?name=VOX%20AUSTRIA&type=vavoo
-#EXTINF:-1 tvg-id="Voxup.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/voxup.png",VOXUP
-plugin://plugin.video.vavooto/?name=VOXUP&type=vavoo
 #EXTINF:-1 tvg-id="Waidwerk.de" group-title="Deutschland" tvg-logo="",WAIDWERK
 plugin://plugin.video.vavooto/?name=WAIDWERK&type=vavoo
 #EXTINF:-1 tvg-id="WaidwerkTV.at" group-title="Deutschland" tvg-logo="",WAIDWERK TV
@@ -2283,14 +2149,8 @@ plugin://plugin.video.vavooto/?name=WARNER%20SERIE&type=vavoo
 plugin://plugin.video.vavooto/?name=WARNER%20SERIE&type=vavoo
 #EXTINF:-1 tvg-id="WDR1Live.de" group-title="Deutschland" tvg-logo="",WDR 1 LIVE
 plugin://plugin.video.vavooto/?name=WDR%201%20LIVE&type=vavoo
-#EXTINF:-1 tvg-id="WdrFernsehenBielefeld.de" group-title="Deutschland" tvg-logo="",WDR FERNSEHEN BIELEFELD
-plugin://plugin.video.vavooto/?name=WDR%20FERNSEHEN%20BIELEFELD&type=vavoo
 #EXTINF:-1 tvg-id="WdrFernsehenDsseldorf.de" group-title="Deutschland" tvg-logo="",WDR FERNSEHEN DÜSSELDORF
 plugin://plugin.video.vavooto/?name=WDR%20FERNSEHEN%20D%C3%9CSSELDORF&type=vavoo
-#EXTINF:-1 tvg-id="WdrFernsehenSiegen.de" group-title="Deutschland" tvg-logo="",WDR FERNSEHEN SIEGEN
-plugin://plugin.video.vavooto/?name=WDR%20FERNSEHEN%20SIEGEN&type=vavoo
-#EXTINF:-1 tvg-id="WdrFernsehenWuppertal.de" group-title="Deutschland" tvg-logo="",WDR FERNSEHEN WUPPERTAL
-plugin://plugin.video.vavooto/?name=WDR%20FERNSEHEN%20WUPPERTAL&type=vavoo
 #EXTINF:-1 tvg-id="WedoMovies.de" group-title="Deutschland" tvg-logo="",WEDO MOVIES
 plugin://plugin.video.vavooto/?name=WEDO%20MOVIES&type=vavoo
 #EXTINF:-1 tvg-id="WedoSports.de" group-title="Deutschland" tvg-logo="",WEDO SPORTS
@@ -2311,8 +2171,6 @@ plugin://plugin.video.vavooto/?name=WWE&type=vavoo
 plugin://plugin.video.vavooto/?name=XITE&type=vavoo
 #EXTINF:-1 tvg-id="Xite.de" group-title="Deutschland" tvg-logo="",XITE
 plugin://plugin.video.vavooto/?name=XITE&type=vavoo
-#EXTINF:-1 tvg-id="YakariTv.de" group-title="Deutschland" tvg-logo="",YAKARI TV
-plugin://plugin.video.vavooto/?name=YAKARI%20TV&type=vavoo
 #EXTINF:-1 tvg-id="Yugioh.de" group-title="Deutschland" tvg-logo="",YU-GI-OH!
 plugin://plugin.video.vavooto/?name=YU-GI-OH%21&type=vavoo
 #EXTINF:-1 tvg-id="ZDFinfo.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/zdfinfo.png",ZDF INFO
@@ -2333,6 +2191,8 @@ plugin://plugin.video.vavooto/?name=ZDF%20NEO&type=vavoo
 plugin://plugin.video.vavooto/?name=ZDF%20NEO&type=vavoo
 #EXTINF:-1 tvg-id="ZDFneo.de" group-title="Deutschland" tvg-logo="https://eymarv.github.io/logos/zdfneo.png",ZDF NEO
 plugin://plugin.video.vavooto/?name=ZDF%20NEO&type=vavoo
+#EXTINF:-1 tvg-id="TelekomSport.de" group-title="Deutschland" tvg-logo="",[[[ TELEKOM SPORT ]]]
+plugin://plugin.video.vavooto/?name=%5B%5B%5B%20TELEKOM%20SPORT%20%5D%5D%5D&type=vavoo
 #EXTINF:-1 tvg-id="Film247Action.de" group-title="Special" tvg-logo="",FILM 24/7 ACTION
 plugin://plugin.video.vavooto/?name=FILM%2024%2F7%20ACTION&type=vavoo
 #EXTINF:-1 tvg-id="Film247ArnoldSchwarzenegger.de" group-title="Special" tvg-logo="",FILM 24/7 ARNOLD SCHWARZENEGGER
@@ -2341,6 +2201,8 @@ plugin://plugin.video.vavooto/?name=FILM%2024%2F7%20ARNOLD%20SCHWARZENEGGER&type
 plugin://plugin.video.vavooto/?name=FILM%2024%2F7%20ASTERIX&type=vavoo
 #EXTINF:-1 tvg-id="Film247DieWildenKerle.de" group-title="Special" tvg-logo="",FILM 24/7 DIE WILDEN KERLE
 plugin://plugin.video.vavooto/?name=FILM%2024%2F7%20DIE%20WILDEN%20KERLE&type=vavoo
+#EXTINF:-1 tvg-id="Film247Filme202351.de" group-title="Special" tvg-logo="",FILM 24/7 FILME 2023 5.1
+plugin://plugin.video.vavooto/?name=FILM%2024%2F7%20FILME%202023%205.1&type=vavoo
 #EXTINF:-1 tvg-id="Film247FinalDestination.de" group-title="Special" tvg-logo="",FILM 24/7 FINAL DESTINATION
 plugin://plugin.video.vavooto/?name=FILM%2024%2F7%20FINAL%20DESTINATION&type=vavoo
 #EXTINF:-1 tvg-id="Film247JasonStatham.de" group-title="Special" tvg-logo="",FILM 24/7 JASON STATHAM
